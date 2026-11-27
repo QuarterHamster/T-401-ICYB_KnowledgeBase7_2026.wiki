@@ -4,5 +4,5 @@ Readme introduction
 
 ## Knowledgebase
 Small introduction blablabla
-Lecture Notes - asdkfjaæsldkfjaædk
+[Lecture Notes](Lecture-Notes) - asdkfjaæsldkfjaædk
 Terminary Glossary - a´sdklfjaælsk
