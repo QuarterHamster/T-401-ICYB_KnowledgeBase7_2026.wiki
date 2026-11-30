@@ -9,7 +9,7 @@ The Terminology Glossary page
 - **Related Concepts:** 
 - **Source:** 
 
-## Example of a completed entry
+Example of a completed entry below:
 
 ### Attack Surface (Template)
 
