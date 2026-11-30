@@ -1,5 +1,7 @@
 The Terminology Glossary page
 
+(How should the terms be grouped?)
+
 ## Terminology Glossary template:
 
 ### Term Name
