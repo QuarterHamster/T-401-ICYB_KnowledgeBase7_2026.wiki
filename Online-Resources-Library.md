@@ -13,7 +13,9 @@ Online Resources Library page
 
 ---
 
-## Example of filled out online resource template
+Example of filled-out online resources
+
+## National Vulnerability Database (NVD)
 
 - **URL:** [Link to resource]
 - **Brief Description:** 
