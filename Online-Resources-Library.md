@@ -12,3 +12,12 @@ Online Resources Library page
 - **Keywords/Tags:** `Tag 1`, `Tag 2`, `Tag 3`
 
 ---
+
+## Example of filled out online resource template
+
+- **URL:** [Link to resource]
+- **Brief Description:** 
+  [A vulnerability database maintained by the National Institute of Standards and Technology (NIST). It provides information about publicly disclosed vulnerabilities, severity scores and affected software.]
+- **Relevance to the Course:** 
+  [Useful for identifying known software vulnerabilities, understanding CVE identifiers and interpreting CVSS severity scores.]
+- **Keywords/Tags:** `CVE`, `CVSS`, `NIST`, `Vulnerabilities`, `Risk Assessment`
