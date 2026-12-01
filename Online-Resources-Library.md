@@ -19,7 +19,7 @@ Example of filled-out online resources
 
 - **URL:** [Link to resource]
 - **Brief Description:** 
-  [A vulnerability database maintained by the National Institute of Standards and Technology (NIST). It provides information about publicly disclosed vulnerabilities, severity scores and affected software.]
+  A vulnerability database maintained by the National Institute of Standards and Technology (NIST). It provides information about publicly disclosed vulnerabilities, severity scores and affected software.
 - **Relevance to the Course:** 
-  [Useful for identifying known software vulnerabilities, understanding CVE identifiers and interpreting CVSS severity scores.]
+  Useful for identifying known software vulnerabilities, understanding CVE identifiers and interpreting CVSS severity scores.
 - **Keywords/Tags:** `CVE`, `CVSS`, `NIST`, `Vulnerabilities`, `Risk Assessment`
