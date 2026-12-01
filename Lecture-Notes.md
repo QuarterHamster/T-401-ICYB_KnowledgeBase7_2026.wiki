@@ -1,13 +1,12 @@
 Lecture note page
 
-
 Lecture page template
 
 Short summary:
-<Insert short summary of the lecture and the assignment>
+Insert short summary of the lecture and the assignment
 
-
-Lecture: <Insert lecture name here>
+Lecture: 
+Insert lecture name here
 
 Terminology/Concepts:
 Insert terminology/concept bullet points here
