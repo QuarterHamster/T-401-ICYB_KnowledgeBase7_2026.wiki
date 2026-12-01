@@ -19,3 +19,23 @@ Example of a completed entry below:
 - **Context/Example:** A web server's attack surface may include exposed ports, login interfaces, APIs and installed software.
 - **Related Concepts:** Vulnerability, Exploit.
 - **Source:** Lecture 01: Introduction to Cyber Security.
+
+
+
+### Rootkit
+- **Definition:** 
+    Malware that operates with high privileges (root / kernel mode)
+    Typically used to conceal the malware from the user (hiding it from logs and system utilities task manager / ps)
+    Can also be used to provide persistence beyond the capabilities of anything else.
+    Can sit with elevated privileges in user mode, in kernel mode, on hypervisors  or even on firmware.
+    A rootkit sitting on firmware can persist beyond a full fresh operating system install requiring specialized software to detect and remove.
+
+- **Context/Example:** 
+    Stuxnet (Used kernel drivers signed with stolen keys)
+    Pegasus (Sat outside the IOS / android sandbox disabling security measures)
+
+- **Related Concepts:** 
+
+- **Source:** 
+        
+
