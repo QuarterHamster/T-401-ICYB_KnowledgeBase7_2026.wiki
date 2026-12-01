@@ -5,7 +5,7 @@ Lecture page template
 
 ## Table of contents below
 
-# Lecture: <Insert lecture name here>
+Lecture: <Insert lecture name here>
 
 Terminology/Concepts
 <Insert terminology/concept bullet points here>
