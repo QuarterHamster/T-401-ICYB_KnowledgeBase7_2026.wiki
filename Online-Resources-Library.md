@@ -4,7 +4,7 @@ Online Resources Library page
 
 ## [Resource Name] (Template)
 
-- **URL:** [Link to resource](URL)
+- **URL:** [Link to resource]
 - **Brief Description:** 
   [Explain what the resource contains and what it is used for.]
 - **Relevance to the Course:** 
