@@ -6,7 +6,8 @@ short explanation of the command
 - flag 1
 - flag 2
 
-# Compendium
+Compendium
+---
 
 ## ssh
 lets you securely log into a remote machine and execute commands over an encrypted network connection. Example `ssh -N -L 14173:127.0.0.1:14173 -l <username> 130.208.246.187`
