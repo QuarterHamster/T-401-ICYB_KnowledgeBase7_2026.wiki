@@ -14,6 +14,12 @@ In today's assignment we scanned a network for IP number, for which at vital too
 
 ## Tools:
 - mosquito_sub
+- gobuster
+- nman
+- curl
+- telnet
+- ftp
+- smbclient
 - grep
 - ls
 
