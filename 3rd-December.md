@@ -1,7 +1,6 @@
 This is a template of lecture notes. 
 
 # 3rd December Topic: AI Security
-<date> <month>: <Lecture Name>
 
 ## Short summary: (SHORT 3-6 lines)
 Insert a short summary of the lecture and the assignment. First about the lecture's topic, then about the objective of the assignment. 
