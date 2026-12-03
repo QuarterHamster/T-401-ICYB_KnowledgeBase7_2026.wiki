@@ -1,5 +1,3 @@
-This is a template of lecture notes. 
-
 # 3rd December Topic: AI Security
 
 ## Short summary: (SHORT 3-6 lines)
