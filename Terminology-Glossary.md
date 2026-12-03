@@ -21,6 +21,23 @@ Example of a completed entry below:
 - **Source:** Lecture 01: Introduction to Cyber Security.
 
 
+## Cryptography
+- **Definition:** 
+- **Context/Example:** 
+- **Related Concepts:** 
+- **Source:** 
+### Chain of Trust
+- **Definition: A chain of trust is established by validating each component of hardware and software from the end entity up to the root certificate. It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility.** 
+### Encryption
+- **Definition:** 
+- **Context/Example:** 
+- **Related Concepts:** 
+- **Source:** 
+### Random Number Generator
+- **Definition:** 
+- **Context/Example:** 
+- **Related Concepts:** 
+- **Source:** 
 
 ### Rootkit
 - **Definition:** 
