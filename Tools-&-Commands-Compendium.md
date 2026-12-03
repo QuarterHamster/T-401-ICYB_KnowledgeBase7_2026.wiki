@@ -16,3 +16,28 @@ short explanation of the command
 lets you securely log into a remote machine and execute commands over an encrypted network connection. Example `ssh -N -L 14173:127.0.0.1:14173 -l <username> 130.208.246.187`
 - -N "Do not execute a remote command" Useful for forwarding ports.
 - -L Specifies connection to the given TCP Port or Unix socket on the locacl (client) host. (?? Improve text later) 
+
+
+Forward routing tunnel.
+Forwards TCP packets bound for `127.0.0.1:<LOCAL_PORT>` to `<SERVER_PORT>` on the server.
+The packet is sent through SSH and encrypted and then sent locally to the server.
+This means the port does not need to be open to the internet on the server.
+    `ssh -L <LOCAL_PORT>:<SERVER_IP>:<SERVER_PORT> <USERNAME>@<SERVER_IP>` 
+
+
+
+
+## Nmap
+Scan most common TCP ports on the server target server (TCP). (use -sU for UDP requires root)
+    `nmap <SERVER_IP>`
+
+Scan ports from `<START_PORT> - <END_PORT>` on the server.
+    `nmap -p <START_PORT>-<END_PORT> <SERVER_IP>`
+
+Scan all ports on the server.
+    `nmap -p- <SERVER_IP>`
+
+Scan for active hosts on a subnet
+    `nmap -sn <SUBNET_IP>/<MASK>` 
+
+
