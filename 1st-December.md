@@ -1,0 +1,29 @@
+# 1st December Topic: Lecture 7 - Networks
+
+## Short summary: (SHORT 3-6 lines)
+Insert a short summary of the lecture and the assignment. First about the lecture's topic, then about the objective of the assignment. 
+Fx: We finished the subject of network smth smth..
+In today's assignment we scanned a network for IP number, for which at vital tool was gobusters. (No more tools mentioned here! See subsection below!!!)
+
+## Terminology/Concepts:
+- DNS (Domain Name Service)
+- IP (Internet Protocol
+
+## Tools:
+- mosquito_sub
+- gobuster
+- nman
+- curl
+- telnet
+- ftp
+- smbclient
+- grep
+- ls
+
+## Further research:
+- A topic we were pointed to in further readings
+- Another topic we were pointed to in further readings
+
+
+
+
