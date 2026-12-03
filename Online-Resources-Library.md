@@ -17,7 +17,7 @@ Example of filled-out online resources
 
 ## National Vulnerability Database (NVD) (Part of Template)
 
-- **URL:** [Link to resource]
+- **URL:** https://nvd.nist.gov/
 - **Brief Description:** 
   A vulnerability database maintained by the National Institute of Standards and Technology (NIST). It provides information about publicly disclosed vulnerabilities, severity scores and affected software.
 - **Relevance to the Course:** 
