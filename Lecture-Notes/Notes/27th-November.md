@@ -5,7 +5,7 @@ A general-purpose hash is designed to be cheap. Use a vetted password hash funct
 Do not invent your own Random Number Generator, because it's much more likely to make mistakes.  
 Use asymmetric encryption to agree on a shared key.
 Use symmetric encryption for the data.  
-Hashing functions have a lifetime due to escalation computation.  
+Hashing functions have a lifetime due to escalation of computation.  
 Need Certificate Authority key to be able to claim who they are and prevent Man-In-The-Middle Attack.  
 
 
