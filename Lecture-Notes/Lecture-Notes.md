@@ -6,7 +6,7 @@
 24 November 2026 Lab_2\
 25 November 2026 Lab_3\
 26 November 2026 Lab_4\
-27 November 2026 Lab_5\
+27 November 2026 Lab_5
 
 #### Week 2
 
@@ -14,7 +14,7 @@
 01 December 2026 Lab_7\
 02 December 2026 Lab_8\
 03 December 2026 Lab_9\
-04 December 2026 Lab_10\
+04 December 2026 Lab_10
 
 #### Week 3
 
