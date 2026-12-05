@@ -33,15 +33,15 @@ In this lecture, we learned how computer networks work and how devices communica
 
 ## Tools
 
-- **mosquitto_sub:** Subscribes to MQTT messages.
-- **gobuster:** Searches for hidden directories and files on web servers.
-- **nmap:** Discovers devices, open ports and network services.
-- **curl:** Communicates with web servers from the command line.
-- **telnet:** Connects to remote network services.
-- **ftp:** Connects to FTP servers for file transfers.
-- **smbclient:** Lists and accesses SMB network shares.
-- **grep:** Searches text for specific words or patterns.
-- **ls:** Lists files and directories.
+- **Nmap:** Discovers active devices, scans open ports and identifies network services and their versions.
+- **curl:** Sends requests to web servers and displays responses, headers and accessible web content.
+- **Gobuster:** Searches web servers for hidden directories and files using a wordlist.
+- **FTP:** Connects to FTP servers and allows users to list, download and upload files when permitted.
+- **smbclient:** Lists, connects to and accesses SMB network shares.
+- **Mosquitto_sub:** Connects to an MQTT broker and subscribes to topics to receive published messages.
+- **Telnet:** Connects to remote services through a text-based terminal. It is unencrypted and should not be used for secure administration.
+- **grep:** Searches files and command output for specific words or text patterns.
+- **ls:** Lists files and directories in the current location.
 
 ## Further research
 
