@@ -1,24 +1,42 @@
 # 25th November Topic: CLI (Command line interface)
 
-## Short summary: (SHORT 3-6 lines)
-Insert a short summary of the lecture and the assignment. First about the lecture's topic, then about the objective of the assignment. 
-Fx: We finished the subject of network smth smth..
-In today's assignment we scanned a network for IP number, for which at vital tool was gobusters. (No more tools mentioned here! See subsection below!!!)
+## Short summary:
+The subject of this lecture was how to navigate file systems, process text, combine commands using pipes and automate tasks by creating shell scripts. The lecture also covered command-line vulnerabilities, such as command injection, PATH hijacking and insecure file permissions.
+The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden flags within a randomly generated file tree using various commands on the command line. The assingment helped develop
 
 ## Terminology/Concepts:
-- DNS (Domain Name Service)
-- IP (Internet Protocol
+- Command Line Interface (CLI)
+- Shell
+- Pipe
+- Redirection
+- Regular Expression (Regex)
+- Globbing
+- Text Processing
+- Shell Scripting
+- Command Substitution
+- Exit Status
+- Unix Philosophy
+- JSON (JavaScript Object Notation)
+- Log Analysis
+- Hashing
+- SHA-256
+- Flag
+- Command Injection
+- Wildcard Injection
+- PATH Hijacking
+- Shell History Leak
+- Insecure File Permissions
+- Principle of Least Privilege (PoLP)
+- Obfuscation
 
 ## Tools:
-- mosquito_sub
-- gobuster
-- nman
-- curl
-- telnet
-- ftp
-- smbclient
-- grep
-- ls
+### Sheels and Environments
+- Bash
+- Zsh
+- PowerShell
+- CMD
+- WSL
+
 
 ## Further research:
 - A topic we were pointed to in further readings
