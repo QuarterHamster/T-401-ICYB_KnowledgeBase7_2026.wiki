@@ -59,3 +59,14 @@
 **Relevance to the Course:** Gobuster was included in the lecture tools and is useful for understanding how hidden web resources and subdomains can be discovered during security testing.
 
 **Keywords/Tags:** Gobuster, Directory Discovery, DNS, Enumeration, Web Security
+
+
+### 0. Lecture 7 – Computer Networks (Part 2)
+
+**URL:** https://reykjavik.instructure.com/courses/10481/files/2828021?wrap=1
+
+**Brief Description:** Lecture slides covering computer networks, IP addressing, routing, TCP, UDP, application protocols, network security and network investigation tools.
+
+**Relevance to the Course:** This is the main lecture material for the Networks topic and provides the background for the other resources listed on this page.
+
+**Keywords/Tags:** Lecture Slides, Networks, IP, TCP, UDP, Network Security
