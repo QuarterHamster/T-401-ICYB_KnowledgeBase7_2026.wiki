@@ -4,32 +4,32 @@
 
 In this lecture, we learned how computer networks work and how devices communicate with each other. We covered IP addresses, routing, TCP, UDP, DNS, DHCP and common network security threats. We also learned about network protection, firewalls, VPNs and encryption. In today's assignment, we explored network services and investigated devices and information available on a network.
 
-## Terminology/Concepts:
+## Terminology/Concepts
 
-- **DNS (Domain Name System):** Translates domain names into IP addresses.
-- **IP (Internet Protocol):** Handles addressing and delivery of packets between networks.
-- **IPv4:** A 32-bit address used to identify devices on a network.
-- **CIDR:** Defines how many bits of an IP address belong to the network.
-- **NAT (Network Address Translation):** Allows multiple devices to share one public IP address.
-- **TCP (Transmission Control Protocol):** Provides reliable communication between devices.
-- **UDP (User Datagram Protocol):** Provides connectionless communication without guaranteed delivery.
-- **HTTP:** Protocol used for communication between web browsers and servers.
-- **HTTPS:** Secure version of HTTP that uses TLS.
-- **TLS (Transport Layer Security):** Encrypts and protects network communication.
-- **DHCP:** Automatically assigns IP addresses and network settings.
-- **SSH (Secure Shell):** Provides encrypted remote access to computers.
-- **SMTP:** Protocol used to send emails.
-- **FTP:** Protocol used to transfer files.
-- **SMB (Server Message Block):** Protocol used for network file sharing.
-- **BGP (Border Gateway Protocol):** Exchanges routing information between large networks.
-- **RPKI:** Helps verify which networks are allowed to announce IP address ranges.
-- **Firewall:** Controls which network traffic is allowed or blocked.
-- **VPN (Virtual Private Network):** Creates an encrypted connection through a VPN server.
-- **Tor:** Routes traffic through multiple relays to improve privacy.
-- **SYN Flood:** An attack that creates many incomplete TCP connections.
-- **IP Spoofing:** Uses a fake source IP address in network packets.
-- **DNS Cache Poisoning:** Inserts false DNS information into a DNS resolver.
-- **MITM (Man-in-the-Middle):** An attack where someone intercepts communication between two parties.
+- [DNS (Domain Name System)](1st-December---Terminology:-Networks#dns-domain-name-system)
+- [IP (Internet Protocol)](1st-December---Terminology:-Networks#ip-internet-protocol)
+- [IPv4](1st-December---Terminology:-Networks#ipv4)
+- [CIDR (Classless Inter-Domain Routing)](1st-December---Terminology:-Networks#cidr-classless-inter-domain-routing)
+- [NAT (Network Address Translation)](1st-December---Terminology:-Networks#nat-network-address-translation)
+- [TCP (Transmission Control Protocol)](1st-December---Terminology:-Networks#tcp-transmission-control-protocol)
+- [UDP (User Datagram Protocol)](1st-December---Terminology:-Networks#udp-user-datagram-protocol)
+- [HTTP (Hypertext Transfer Protocol)](1st-December---Terminology:-Networks#http-hypertext-transfer-protocol)
+- [HTTPS (Hypertext Transfer Protocol Secure)](1st-December---Terminology:-Networks#https-hypertext-transfer-protocol-secure)
+- [TLS (Transport Layer Security)](1st-December---Terminology:-Networks#tls-transport-layer-security)
+- [DHCP (Dynamic Host Configuration Protocol)](1st-December---Terminology:-Networks#dhcp-dynamic-host-configuration-protocol)
+- [SSH (Secure Shell)](1st-December---Terminology:-Networks#ssh-secure-shell)
+- [SMTP (Simple Mail Transfer Protocol)](1st-December---Terminology:-Networks#smtp-simple-mail-transfer-protocol)
+- [FTP (File Transfer Protocol)](1st-December---Terminology:-Networks#ftp-file-transfer-protocol)
+- [SMB (Server Message Block)](1st-December---Terminology:-Networks#smb-server-message-block)
+- [BGP (Border Gateway Protocol)](1st-December---Terminology:-Networks#bgp-border-gateway-protocol)
+- [RPKI (Resource Public Key Infrastructure)](1st-December---Terminology:-Networks#rpki-resource-public-key-infrastructure)
+- [Firewall](1st-December---Terminology:-Networks#firewall)
+- [VPN (Virtual Private Network)](1st-December---Terminology:-Networks#vpn-virtual-private-network)
+- [Tor](1st-December---Terminology:-Networks#tor)
+- [SYN Flood](1st-December---Terminology:-Networks#syn-flood)
+- [IP Spoofing](1st-December---Terminology:-Networks#ip-spoofing)
+- [DNS Cache Poisoning](1st-December---Terminology:-Networks#dns-cache-poisoning)
+- [Man-in-the-Middle Attack (MITM)](1st-December---Terminology:-Networks#man-in-the-middle-attack-mitm)
 
 ## Tools:
 
