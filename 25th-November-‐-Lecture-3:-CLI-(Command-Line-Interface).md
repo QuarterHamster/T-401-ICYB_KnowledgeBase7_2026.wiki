@@ -67,11 +67,33 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - rev
 - jq
 
-### Pipes and redirecting:
+### Pipes and redirecting (Quotes added around commands due to markdown formatting issues):
 - "\|"
-- >
+- ">"
 - ">>"
 - "<"
+- "2>"
+- "2>/dev/null"
+- tee
+
+### Hashing and encoding:
+- sha256sum
+- echo
+- printf
+- cut
+- jq@base64d
+
+### Shell scripting and automation
+- #!/bin/bash
+- chmod +x file.sh
+- ./file.sh
+- for ... do ... done
+- if ... then ... fi
+- $1, $2
+- $?
+- $(command)
+- &&
+- \|\|
 
 
 
