@@ -49,5 +49,3 @@ In this lecture, we learned how computer networks work and how devices communica
 - **BGP Hijacking:** How incorrect routing announcements can redirect Internet traffic.
 - **RPKI:** How cryptographic validation helps prevent unauthorized BGP announcements.
 - **MQTT Security:** Common security problems with MQTT brokers and exposed services.
-
-
