@@ -31,7 +31,7 @@ In this lecture, we learned how computer networks work and how devices communica
 - [[DNS Cache Poisoning](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-cache-poisoning)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-cache-poisoning)
 - [[Man-in-the-Middle Attack (MITM)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#man-in-the-middle-attack-mitm)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#man-in-the-middle-attack-mitm)
 
-## Tools:
+## Tools
 
 - **mosquitto_sub:** Subscribes to MQTT messages.
 - **gobuster:** Searches for hidden directories and files on web servers.
@@ -43,7 +43,7 @@ In this lecture, we learned how computer networks work and how devices communica
 - **grep:** Searches text for specific words or patterns.
 - **ls:** Lists files and directories.
 
-## Further research:
+## Further research
 
 - **DNSSEC:** How digital signatures help protect DNS information against manipulation.
 - **BGP Hijacking:** How incorrect routing announcements can redirect Internet traffic.
