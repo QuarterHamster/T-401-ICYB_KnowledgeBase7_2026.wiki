@@ -1,6 +1,4 @@
-This is a template of lecture notes. 
-
-# 1st December Topic: Networking 
+# 25th November Topic: CLI (Command line interface)
 <date> <month>: <Lecture Name>
 
 ## Short summary: (SHORT 3-6 lines)
