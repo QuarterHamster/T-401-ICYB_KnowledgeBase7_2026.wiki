@@ -30,12 +30,35 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - Obfuscation
 
 ## Tools:
-### Sheels and Environments
+### Sheels and Environments:
 - Bash
 - Zsh
 - PowerShell
 - CMD
 - WSL
+
+### File Navigation & Manipulation:
+- pwd
+- ls
+- cd
+- touch
+- cp
+- mv
+- rm
+- find
+- man
+- history
+
+### Reading and searching:
+- cat
+- less
+- head
+- tail
+- grep
+
+### Reading and searching:
+- tr
+
 
 
 ## Further research:
