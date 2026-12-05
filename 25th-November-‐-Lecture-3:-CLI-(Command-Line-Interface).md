@@ -68,10 +68,10 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - jq
 
 ### Pipes and redirecting:
-- \|
-- >
-- >>
-- <
+- "\|"
+- ">"
+- ">>"
+- "<"
 
 
 
