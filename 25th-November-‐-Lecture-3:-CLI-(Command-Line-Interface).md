@@ -58,6 +58,20 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 
 ### Reading and searching:
 - tr
+- sed
+- cut
+- awk
+- sort
+- uniq
+- comm
+- rev
+- jq
+
+### Pipes and redirecting:
+- \|
+- >
+- >>
+- <
 
 
 
