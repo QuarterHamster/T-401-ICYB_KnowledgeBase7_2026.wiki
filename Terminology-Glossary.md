@@ -24,10 +24,24 @@ Example of a completed entry below:
 
 ### Command Line Interface (CLI)
 
-- **Definition:** The collection of points through which an attacker could attempt to compromise a system.
-- **Context/Example:** A web server's attack surface may include exposed ports, login interfaces, APIs and installed software.
-- **Related Concepts:** Vulnerability, Exploit.
-- **Source:** Lecture 01: Introduction to Cyber Security.
+- **Definition:** A text-based interface that allows users to interact with a computer by entering commands.
+- **Context/Example:** Using a Linux terminal to navigate directories, manage files and process data.
+- **Related Concepts:** Shell, GUI, Automation.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Shell
+
+- **Definition:** A program window that interprets and executes various commands entered by the user.
+- **Context/Example:** Bash, Zsh and PowerShell are different types of shells.
+- **Related Concepts:** CLI, Shell Scripting, Interpreter.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Pipe
+
+- **Definition:** A mechanism that connects the standard output of one command to the standard input of another.
+- **Context/Example:** Using cat file.txt | grep "Error" to pass the contents of a file to grep, which displays only the lines containing the word "Error".
+- **Related Concepts:** Standard Input, Standard Output, Redirection, Unix Philosophy.
+- **Source:** Lecture 03: Command Line Interface.
 
 
 
