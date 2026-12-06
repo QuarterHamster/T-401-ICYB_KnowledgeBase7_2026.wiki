@@ -6,8 +6,8 @@ In this lecture, we learned how computer networks work and how devices communica
 
 ## Terminology/Concepts
 
-- [[DNS (Domain Name System)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-domain-name-system)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-domain-name-system)
-- [[IP (Internet Protocol)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ip-internet-protocol)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ip-internet-protocol)
+- [[DNS (Domain Name System)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-domain-name-system)]
+- [[IP (Internet Protocol)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ip-internet-protocol)]
 - [[IPv4](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ipv4)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ipv4)
 - [[CIDR (Classless Inter-Domain Routing)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#cidr-classless-inter-domain-routing)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#cidr-classless-inter-domain-routing)
 - [[NAT (Network Address Translation)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#nat-network-address-translation)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#nat-network-address-translation)
