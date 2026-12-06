@@ -20,6 +20,8 @@ Example of a completed entry below:
 - **Related Concepts:** Vulnerability, Exploit.
 - **Source:** Lecture 01: Introduction to Cyber Security.
 
+# Terminology Glossary
+
 ## Command line and shell scripting
 
 ### Command Line Interface (CLI)
