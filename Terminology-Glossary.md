@@ -67,21 +67,21 @@ Example of a completed entry below:
 ### Text Processing
 
 - **Definition:** The process of searching, filtering, extracting, modifying, sorting and organizing textual data. Command-line utilities allow users to process large amounts of information automatically rather than manually examining individual files. Text processing is particularly important in cybersecurity when analyzing system logs, security reports and configuration files.
-- **Context/Example:** During the Lab 03 scavenger hunt, text-processing utilities were used to distinguish legitimate flags from decoy flags. Tools such as grep were used to find matching text, cut to extract specific fields, sed to modify text, awk to process columns and sort and uniq to organize data and identify repeated entries.
+- **Context/Example:** During the Lab 3 scavenger hunt assingment, text-processing utilities were used to distinguish legitimate flags from decoy flags. Tools such as grep were used to find matching text, cut to extract specific fields, sed to modify text, awk to process columns and sort and uniq to organize data and identify repeated entries.
 - **Related Concepts:** Wildcards, Shell Expansion, Regular Expressions, Wildcard Injection.
 - **Source:** Lecture 03: Command Line Interface.
 
 ### Shell scripting
 
 - **Definition:** The process of writing a collection of shell commands and programming structures into a script file to automate tasks. Shell scripts can contain variables, loops, functions and conditional statements, allowing users to perform complex or repetitive operations without manually entering each command. Scripts also make tasks repeatable and reduce the likelihood of human error.
-- **Context/Example:** During the Lab 03 scavenger hunt, the commands used to retrieve hidden flags could be collected into a Bash script. Instead of manually repeating every command, a user can execute the script to perform the operations again. In cybersecurity, shell scripts can also automate log analysis, system monitoring and file integrity checks.
+- **Context/Example:** During the Lab 3 scavenger hunt, the commands used to retrieve hidden flags could be collected into a Bash script. Instead of manually repeating every command, a user can execute the script to perform the operations again. In cybersecurity, shell scripts can also automate log analysis, system monitoring and file integrity checks.
 - **Related Concepts:** Automation, Shell, Loops, Functions.
 - **Source:** Lecture 03: Command Line Interface.
 
 ### Command substitution
 
 - **Definition:** A shell mechanism that executes a command and replaces the command expression with its standard output. In Bash, command substitution is commonly performed using the $(command) syntax. This allows the result of one command to be stored in a variable or used as an argument in another command.
-- **Context/Example:** Using now=$(date) executes the date command and stores its textual output in the variable now. The stored value can then be accessed using echo "$now". Command substitution was also useful during Lab 03 because calculated hash values could be passed directly into commands used to locate files.
+- **Context/Example:** Using now=$(date) executes the date command and stores its textual output in the variable now. The stored value can then be accessed using echo "$now". Command substitution was also useful during Lab 3 because calculated hash values could be passed directly into commands used to locate files.
 - **Related Concepts:** Shell Expansion, Variables, Shell Scripting.
 - **Source:** Lecture 03: Command Line Interface.
 
@@ -95,14 +95,14 @@ Example of a completed entry below:
 ### Unix philosophy
 
 - **Definition:** A software design philosophy that emphasizes developing small, specialized programs that perform individual tasks effectively and can be combined to solve more complex problems. Instead of developing one large program containing every possible feature, the Unix philosophy encourages simplicity, modularity, reusable tools and compatibility between programs.
-- **Context/Example:** A user can combine the commands grep, sort and uniq through pipes to filter log entries, organize them and remove or count duplicates. Each program performs a specific task, but together they create a more powerful data-processing pipeline. Lab 03 demonstrated this philosophy by requiring students to combine multiple specialized tools to retrieve hidden flags.
+- **Context/Example:** A user can combine the commands grep, sort and uniq through pipes to filter log entries, organize them and remove or count duplicates. Each program performs a specific task, but together they create a more powerful data-processing pipeline. Lab 3 demonstrated this philosophy by requiring students to combine multiple specialized tools to retrieve hidden flags.
 - **Related Concepts:** Modularity, Pipes, Automation.
 - **Source:** Lecture 03: Command Line Interface.
 
 ### JSON (JavaScript Object Notation)
 
 - **Definition:** A lightweight, text-based data format used to store and exchange structured information between applications and computer systems. JSON represents data using objects containing key-value pairs, arrays and values such as strings, numbers and Boolean values. Its structured format makes it both human-readable and relatively easy for programs to process.
-- **Context/Example:** A JSON object might contain information such as a username, user ID and account status. Using the command-line utility jq, a user can filter JSON objects based on specific properties rather than manually searching through the entire file. During the Lab 03 scavenger hunt, JSON filtering was used to extract legitimate flags from structured data containing numerous decoys.
+- **Context/Example:** A JSON object might contain information such as a username, user ID and account status. Using the command-line utility jq, a user can filter JSON objects based on specific properties rather than manually searching through the entire file. During the Lab 3 scavenger hunt, JSON filtering was used to extract legitimate flags from structured data containing numerous decoys.
 - **Related Concepts:** Structured Data, Data Parsing, Text Processing.
 - **Source:** Lecture 03: Command Line Interface.
 
