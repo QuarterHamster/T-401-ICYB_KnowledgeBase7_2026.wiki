@@ -29,7 +29,7 @@ In this lecture, we learned how computer networks work and how devices communica
 - [[SYN Flood](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#syn-flood)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#syn-flood)
 - [[IP Spoofing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ip-spoofing)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#ip-spoofing)
 - [[DNS Cache Poisoning](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-cache-poisoning)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#dns-cache-poisoning)
-- [[Man-in-the-Middle Attack (MITM)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#man-in-the-middle-attack-mitm)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#man-in-the-middle-attack-mitm)
+- [[Man-in-the-Middle Attack (MITM)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/1st-December-%E2%80%93-Terminology:-Networks#man-in-the-middle-attack-mitm)]
 
 ## Tools
 
