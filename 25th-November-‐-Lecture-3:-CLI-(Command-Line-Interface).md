@@ -5,7 +5,7 @@ The subject of this lecture was how to navigate file systems, process text, comb
 The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden flags within a randomly generated file tree using various commands on the command line. The assingment helped develop
 
 ## Terminology/Concepts:
-- Command Line Interface (CLI)
+- Command Line Interface (CLI)(https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#command-line-interface-cli)
 - Shell
 - Pipe
 - Redirection
