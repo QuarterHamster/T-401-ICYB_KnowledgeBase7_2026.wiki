@@ -4,7 +4,7 @@ The Terminology Glossary page
 
 ## Terminology Glossary template:
 
-### Term Name (Template
+### Term Name (Template)
 
 - **Definition:** 
 - **Context/Example:** 
