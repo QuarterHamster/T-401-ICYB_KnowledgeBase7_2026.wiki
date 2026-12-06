@@ -20,6 +20,16 @@ Example of a completed entry below:
 - **Related Concepts:** Vulnerability, Exploit.
 - **Source:** Lecture 01: Introduction to Cyber Security.
 
+## Command line and shell scripting
+
+### Command Line Interface (CLI)
+
+- **Definition:** The collection of points through which an attacker could attempt to compromise a system.
+- **Context/Example:** A web server's attack surface may include exposed ports, login interfaces, APIs and installed software.
+- **Related Concepts:** Vulnerability, Exploit.
+- **Source:** Lecture 01: Introduction to Cyber Security.
+
+
 
 ## Cryptography
 - **Definition:** 
