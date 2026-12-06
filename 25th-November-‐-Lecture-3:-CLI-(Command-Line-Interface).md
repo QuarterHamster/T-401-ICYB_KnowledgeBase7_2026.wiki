@@ -95,12 +95,37 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - &&
 - \|\|
 
+### PowerShell Commands
+- Get-ChildItem
+- Get-Alias
+- Where-Object
+- Select-Object
+- ForEach-Object
+- Import-Csv
+- ConvertFrom-Json
+- ConvertTo-Json
+- replace
+- .ToUpper()
+- .Trim()
+
+### Text editors
+- nano
+- vim
+
+### Security and permissions
+- sudo
+- chmod
+- $PATH
+- curl
+- "--"
+- .bash_history
+- powershell.exe - EncodedCommand
 
 
 ## Further research:
-- A topic we were pointed to in further readings
-- Another topic we were pointed to in further readings
-
+- Wildcard Injection: How can you prevent wildcard injection attacks,         such as the one with rm * shown in the slides?
+- The "Curl | Bash" Problem: Find a recent example of a supply-chain attack where a remote script was compromised. If you must install software this way, what specific steps should you take to verify the script's integrity before running it?
+- Principle of Least Privilege: Why is sudo safer than logging in as root directly? Research the concept of the "Audit Trail" in system logs. How does sudo help track who did what?
 
 
 
