@@ -20,8 +20,6 @@ Example of a completed entry below:
 - **Related Concepts:** Vulnerability, Exploit.
 - **Source:** Lecture 01: Introduction to Cyber Security.
 
-# Terminology Glossary
-
 ## Command line and shell scripting
 
 ### Command Line Interface (CLI)
@@ -44,6 +42,70 @@ Example of a completed entry below:
 - **Context/Example:** Using cat file.txt | grep "Error" to pass the contents of a file to grep, which displays only the lines containing the word "Error".
 - **Related Concepts:** Standard Input, Standard Output, Redirection, Unix Philosophy.
 - **Source:** Lecture 03: Command Line Interface.
+
+### Redirection
+
+- **Definition:** A mechanism that controls where a command receives its input and sends its output. Instead of displaying output in the terminal or receiving input from the keyboard, a command can write to or read from a file.
+- **Context/Example:** Using ls > output.txt saves the list of files and directories to output.txt instead of displaying it in the terminal. The > operator overwrites existing content, >> appends content, < reads input from a file and 2> redirects error messages to a file.
+- **Related Concepts:** Pipe, Standard Input (stdin), Standard Output (stdout), Standard Error (stderr).
+- **Source:** Lecture 03: Command Line Interface.
+
+### Regular Expression (Regex)
+
+- **Definition:** A sequence of characters that defines a pattern used to search, match or manipulate text.
+- **Context/Example:** Using the extended regular expression [0-9]+ to match one or more consecutive digits.
+- **Related Concepts:** Pattern Matching, Globbing, Text Processing.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Globbing
+
+- **Definition:** The process of using wildcard patterns that the shell expands into matching file or directory names.
+- **Context/Example:** Using *.txt to match filenames ending in .txt.
+- **Related Concepts:** Wildcards, Shell Expansion, Regular Expressions, Wildcard Injection.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Text Processing
+
+- **Definition:** The process of using wildcard patterns that the shell expands into matching file or directory names.
+- **Context/Example:** Using *.txt to match filenames ending in .txt.
+- **Related Concepts:** Wildcards, Shell Expansion, Regular Expressions, Wildcard Injection.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Shell scripting
+
+- **Definition:** Writing commands and control structures in a script to automate tasks through a shell.
+- **Context/Example:** Creating a Bash script containing the commands used to retrieve flags in the scavenger hunt assignment.
+- **Related Concepts:** Automation, Shell, Loops, Functions.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Command substitution
+
+- **Definition:** A shell mechanism that executes a command and substitutes its output into another command or variable.
+- **Context/Example:** Using now=$(date) to store the output of the date command in a variable.
+- **Related Concepts:** Shell Expansion, Variables, Shell Scripting.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Exit status
+
+- **Definition:** A numerical value returned by a program to indicate the outcome of its execution.
+- **Context/Example:** An exit status of 0 generally indicates success, while a non-zero value indicates failure or another outcome.
+- **Related Concepts:** Error Handling, Conditional Execution, Shell Scripting.
+- **Source:** Lecture 03: Command Line Interface.
+
+### Unix philosophy
+
+- **Definition:** A software design philosophy that emphasizes creating small, specialized programs that can work together to accomplish complex tasks.
+- **Context/Example:** Combining multiple command-line utilities through pipes instead of creating one large program.
+- **Related Concepts:** Modularity, Pipes, Automation.
+- **Source:** Lecture 03: Command Line Interface.
+
+### JSON (JavaScript Object Notation)
+
+- **Definition:** A text-based data format used to store and exchange structured information.
+- **Context/Example:** Using jq to filter JSON objects and extract information based on specific properties during the lab 3 scavenger hunt assignment.
+- **Related Concepts:** Structured Data, Data Parsing, Text Processing.
+- **Source:** Lecture 03: Command Line Interface.
+
 
 
 
