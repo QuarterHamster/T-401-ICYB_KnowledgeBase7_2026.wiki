@@ -112,15 +112,16 @@ Example of a completed entry below:
 - **Definition:** The practice and study of techniques for secure communication in the presence of adversarial behavior.
 - **Context/Example:** 
 - **Related Concepts:** 
-  - **Symmetric encryption**: The encryption and decryption keys are the same
-  - **Asymmetric encryption**: The encryption key is published for anyone to use and encrypt messages. However, only the receiving party has access to the decryption key that enables messages to be read.
+
 - **Source:** 
 ### Chain of Trust
 - **Definition:** A chain of trust is established by validating each component of hardware and software from the end entity up to the root certificate. It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility. 
 ### Encryption
 - **Definition:** The process of transforming information in a way that, ideally, only authorized parties can decode. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext. Encryption does not itself prevent interference but denies the intelligible content to a would-be interceptor.
 - **Context/Example:** 
-- **Related Concepts:** 
+- **Related Concepts:**
+  - **Symmetric encryption**: The encryption and decryption keys are the same
+  - **Asymmetric encryption**: The encryption key is published for anyone to use and encrypt messages. However, only the receiving party has access to the decryption key that enables messages to be read.
 - **Source:** 
   - Lecture 05: Cryptography.
 ### Random Number Generator
