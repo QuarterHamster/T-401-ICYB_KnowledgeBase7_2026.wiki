@@ -109,23 +109,28 @@ Example of a completed entry below:
 
 
 ## Cryptography
-- **Definition:** 
+- **Definition:** The practice and study of techniques for secure communication in the presence of adversarial behavior.
 - **Context/Example:** 
 - **Related Concepts:** 
+  - **Symmetric encryption**: The encryption and decryption keys are the same
+  - **Asymmetric encryption**: The encryption key is published for anyone to use and encrypt messages. However, only the receiving party has access to the decryption key that enables messages to be read.
 - **Source:** 
 ### Chain of Trust
-- **Definition: A chain of trust is established by validating each component of hardware and software from the end entity up to the root certificate. It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility.** 
+- **Definition:** A chain of trust is established by validating each component of hardware and software from the end entity up to the root certificate. It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility. 
 ### Encryption
-- **Definition:** 
+- **Definition:** The process of transforming information in a way that, ideally, only authorized parties can decode. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext. Encryption does not itself prevent interference but denies the intelligible content to a would-be interceptor.
 - **Context/Example:** 
 - **Related Concepts:** 
 - **Source:** 
+  - Lecture 05: Cryptography.
 ### Random Number Generator
-- **Definition:** 
+- **Definition:** A device or algorithm that generates a sequence of numbers that appear random.
 - **Context/Example:** 
 - **Related Concepts:** 
+  - **Pseudo Random Number Generator (PRNG)**: A deterministic algorithm that generates a sequence of numbers that appear random.
+  - **Cryptographically Secure Pseudo Random Number Generator (CSPRNG)**: A PRNG that is designed to be unpredictable and secure. Uses external entropy sources to enhance unpredictability.
 - **Source:** 
-
+    - Lecture 05: Cryptography.
 ### Rootkit
 - **Definition:** 
     Malware that operates with high privileges (root / kernel mode)
