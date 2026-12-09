@@ -55,7 +55,7 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - tail
 - grep
 
-### Reading and searching:
+### Text and data processing:
 - tr
 - sed
 - cut
