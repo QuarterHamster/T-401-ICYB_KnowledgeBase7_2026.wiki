@@ -6,28 +6,27 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 
 ## Terminology/Concepts:
 - [Command Line Interface (CLI)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#command-line-interface-cli)
-- Shell
-- Pipe
-- Redirection
-- Regular Expression (Regex)
-- Globbing
-- Text Processing
-- Shell Scripting
-- Command Substitution
-- Exit Status
-- Unix Philosophy
-- JSON (JavaScript Object Notation)
-- Log Analysis
-- Hashing
-- SHA-256
-- Flag
-- Command Injection
-- Wildcard Injection
-- PATH Hijacking
-- Shell History Leak
-- Insecure File Permissions
-- Principle of Least Privilege (PoLP)
-- Obfuscation
+- [Shell](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#shell)
+- [Pipe](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#pipe)
+- [Redirection](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#redirection)
+- [Regular Expression (Regex)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#regular-expression-regex)
+- [Globbing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#globbing)
+- [Text Processing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#text-processing)
+- [Shell Scripting](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#shell-scripting)
+- [Command Substitution](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#command-substitution)
+- [Exit Status](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#exit-status)
+- [Unix Philosophy](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#unix-philosophy)
+- [JSON (JavaScript Object Notation)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#json-javascript-object-notation)
+- [Log Analysis](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#log-analysis)
+- [Hashing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#hashing)
+- [SHA-256](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#sha-256)
+- [Command Injection](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#command-injection)
+- [Wildcard Injection](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#wildcard-injection)
+- [PATH Hijacking](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#path-hijacking)
+- [Shell History Leak](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#shell-history-leak)
+- [Insecure File Permissions](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#insecure-file-permissions)
+- [Principle of Least Privilege (PoLP)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#principle-of-least-privilege-polp)
+- [Obfuscation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#obfuscation)
 
 ## Tools:
 ### Sheels and Environments:
