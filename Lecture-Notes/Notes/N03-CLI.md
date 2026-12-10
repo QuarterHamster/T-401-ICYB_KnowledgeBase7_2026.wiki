@@ -100,12 +100,6 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - Where-Object
 - Select-Object
 - ForEach-Object
-- Import-Csv
-- ConvertFrom-Json
-- ConvertTo-Json
-- replace
-- .ToUpper()
-- .Trim()
 
 ### Text editors
 - nano
