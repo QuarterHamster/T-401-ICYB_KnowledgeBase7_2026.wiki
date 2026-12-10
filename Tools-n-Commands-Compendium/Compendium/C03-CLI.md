@@ -563,7 +563,7 @@ Executing `./file.sh hello world` prints hello followed by world.
 - "$*" - Expands all arguments into a single string.
 
 
-## $?
+## "$?"
 
 Contains the exit status of the most recently executed command or pipeline.
 
