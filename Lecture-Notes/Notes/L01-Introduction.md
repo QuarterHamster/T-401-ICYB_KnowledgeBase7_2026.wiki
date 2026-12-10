@@ -4,18 +4,63 @@
 ## Short summary:
 This lecture was an introduction about the things that we would learn in this course. This lecture also went over the weights of the grades, The equipment needed. And the GenAI policy. The lecture also gives a warning about running random executables from the internet. This lecture also talked about the history of cyber attacks from 1971 to 2016. This lecture also talked about cyber defense and stuff like CIA triad
 
-
-Insert a short summary of the lecture and the assignment. First about the lecture's topic, then about the objective of the assignment. 
-Fx: We finished the subject of network smth smth..
-In today's assignment we scanned a network for IP number, for which at vital tool was gobusters. (No more tools mentioned here! See subsection below!!!)
+### Lab 1 summary:
+In this lab we checked each individual software on our computers and checked if there was a vulnerability in some software. We also checked what version the software's where on. And then made a report using LaTex
 
 ## Terminology/Concepts:
-- DNS (Domain Name Service)
-- IP (Internet Protocol
+- Attack surface
+- Attack Surface Reduction
+- CIA triad
+- Least privilege
+- Defense in depth
+- Worm
+- Ransomware
+- Botnet
+- Zero-day
+- CVE
+- CVSS
 
-## Tools:
-- eyes
-- ears
+- Patch management
+- Software inventory
+- Security patch
+- Remediation
+- CVE ID
+- NVD
+- Vendor security advisory
+
+# Tools
+
+### General
+- cve.org
+- NVD (nvd.nist.gov)
+- CVE Details
+- Exploit-DB
+- Vendor security advisories (e.g. MSRC, Mozilla)
+- CVSS scores
+- LaTeX (report template)
+
+### Windows
+- `winget list`
+- PowerShell `Get-ItemProperty` (registry uninstall keys)
+- Windows Update
+- Settings > Apps > Installed apps
+
+### Linux
+- `dpkg -l` (Debian/Ubuntu)
+- `rpm -qa` (Red Hat/Fedora)
+- `pacman -Q` (Arch)
+- `apt update && apt upgrade`
+- `dnf upgrade`
+- `pacman -Syu`
+
+### macOS
+- `system_profiler SPApplicationsDataType`
+- `brew list --versions`
+- `brew list --cask --versions`
+- `brew outdated`
+- `softwareupdate --list`
+- System Settings > General > Software Update
+- App Store > Updates
 
 ## Further research:
 - A topic we were pointed to in further readings
