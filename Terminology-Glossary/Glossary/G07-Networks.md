@@ -1,7 +1,7 @@
 
 # G07 – Networks
 
-**Related lecture:** [L07 Networks](L07-Networks)
+**Related lecture:** [N07 Networks](N07-Networks)
 
 ## Networks
 
@@ -45,11 +45,13 @@
 
 ## Course sources
 
-- [Lecture 07 – Computer Networks](L07-Networks)
-- [Lab 7 – Network Scanning](L07-Networks#lab-7--network-scanning)
+- [Lecture 07 – Computer Networks](N07-Networks)
+- [Lab 7 – Network Scanning](N07-Networks#lab-7--network-scanning)
+- [C07 Networks – Tools & Commands](C07-Networks)
+- [L07 Networks – Online Resources](L07-Networks)
 
 The terminology is based on Lecture 7, Lab 7 and the external documentation referenced in the table. All examples use public information or anonymized lab descriptions.
 
 ---
 
-[Back to L07 Networks](L07-Networks) | [Back to Home](Home)
+[Back to N07 Networks](N07-Networks) | [Back to Home](Home)
