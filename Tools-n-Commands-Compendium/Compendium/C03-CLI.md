@@ -592,7 +592,7 @@ Example: `today=$(date)`
 Use double quotes when necessary to prevent unintended word splitting and filename expansion.
 
 
-## &&
+## Command: &&
 
 Logical AND operator. Executes the second command only if the first command succeeds.
 
@@ -602,7 +602,7 @@ Example: `mkdir backup && cp file.txt backup/`
 - If the first command returns a nonzero exit status, the second command is skipped.
 
 
-## ||
+## Command:||
 
 Logical OR operator. Executes the second command only if the first command fails.
 
