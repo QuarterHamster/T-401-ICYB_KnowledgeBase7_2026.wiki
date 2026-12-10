@@ -30,89 +30,89 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 
 ## Tools:
 ### Sheels and Environments:
-- Bash
-- Zsh
-- PowerShell
-- CMD
-- WSL
+- [Bash](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#bash)
+- [Zsh](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#zsh)
+- [PowerShell]()
+- [CMD]()
+- [WSL]()
 
 ### File Navigation & Manipulation:
-- pwd
-- ls
-- cd
-- touch
-- cp
-- mv
-- rm
-- find
-- man
-- history
+- [pwd]
+- [ls]
+- [cd]
+- [touch]
+- [cp]
+- [mv]
+- [rm]
+- [find]
+- [man]
+- [history]
 
 ### Reading and searching:
-- cat
-- less
-- head
-- tail
-- grep
+- [cat]
+- [less]
+- [head]
+- [tail]
+- [grep]
 
 ### Text and data processing:
-- tr
-- sed
-- cut
-- awk
-- sort
-- uniq
-- comm
-- rev
-- jq
+- [tr]
+- [sed]
+- [cut]
+- [awk]
+- [sort]
+- [uniq]
+- [comm]
+- [rev]
+- [jq]
 
 ### Pipes and redirecting (Quotes added around commands due to markdown formatting issues):
-- "\|"
-- ">"
-- ">>"
-- "<"
-- "2>"
-- "2>/dev/null"
-- tee
+- ["\|"]
+- [">"]
+- [">>"]
+- ["<"]
+- ["2>"]
+- ["2>/dev/null"]
+- [tee]
 
 ### Hashing and encoding:
-- sha256sum
-- echo
-- printf
-- cut
-- jq@base64d
+- [sha256sum]
+- [echo]
+- [printf]
+- [cut]
+- [jq@base64d]
 
 ### Shell scripting and automation
-- #!/bin/bash
-- chmod +x file.sh
-- ./file.sh
-- for ... do ... done
-- if ... then ... fi
-- $1, $2
-- $?
-- $(command)
-- &&
-- \|\|
+- [#!/bin/bash]
+- [chmod +x file.sh]
+- [./file.sh]
+- [for ... do ... done]
+- [if ... then ... fi]
+- [$1, $2]
+- [$?]
+- [$(command)]
+- [&&]
+- [\|\|]
 
 ### PowerShell Commands
-- Get-ChildItem
-- Get-Alias
-- Where-Object
-- Select-Object
-- ForEach-Object
+- [Get-ChildItem]
+- [Get-Alias]
+- [Where-Object]
+- [Select-Object]
+- [ForEach-Object]
 
 ### Text editors
-- nano
-- vim
+- [nano]
+- [vim]
 
 ### Security and permissions
-- sudo
-- chmod
-- $PATH
-- curl
-- "--"
-- .bash_history
-- powershell.exe - EncodedCommand
+- [sudo]
+- [chmod]
+- [$PATH]
+- [curl]
+- ["--"]
+- [.bash_history]
+- [powershell.exe - EncodedCommand]
 
 
 ## Further research:
