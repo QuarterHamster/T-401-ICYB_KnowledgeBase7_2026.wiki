@@ -90,8 +90,8 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 - [$1, $2](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#1-2)
 - [$?](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool-)
 - [$(command)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool-command)
-- [&&](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool-)
-- [\|\|](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool--1)
+- [&&](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool--1)
+- [\|\|](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool--2)
 
 ### PowerShell Commands
 - [Get-ChildItem](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#get-childitem)
