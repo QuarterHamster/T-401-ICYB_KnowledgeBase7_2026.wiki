@@ -11,40 +11,40 @@
 ## Terminology/Concepts:
 
 ### OS fundamentals:
-- [Operating System (OS) and Kernel](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#operating-system-os-and-kernel)
-- [Kernel Mode vs. User Mode](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#kernel-mode-vs-user-mode)
-- [System Call](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#system-call)
-- [Multiplexing and Isolation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#multiplexing-and-isolation)
-- [Process, Context Switch and PCB](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#process-context-switch-and-pcb)
-- [Virtual Memory and MMU](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#virtual-memory-and-mmu)
-- [Interrupt and ISR](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#interrupt-and-isr)
-- [File System](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#file-system)
+- [Operating System (OS) and Kernel](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#operating-system-os-and-kernel)
+- [Kernel Mode vs. User Mode](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#kernel-mode-vs-user-mode)
+- [System Call](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#system-call)
+- [Multiplexing and Isolation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#multiplexing-and-isolation)
+- [Process, Context Switch and PCB](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#process-context-switch-and-pcb)
+- [Virtual Memory and MMU](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#virtual-memory-and-mmu)
+- [Interrupt and ISR](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#interrupt-and-isr)
+- [File System](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#file-system)
 
 ### OS differences:
-- [Linux, macOS and Windows Architecture](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#linux-macos-and-windows-architecture)
+- [Linux, macOS and Windows Architecture](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#linux-macos-and-windows-architecture)
 
 ### Security:
-- [Trusted Computing Base (TCB)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#trusted-computing-base-tcb)
-- [Authentication vs. Authorization](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#authentication-vs-authorization)
-- [DAC vs. MAC](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#dac-vs-mac)
-- [Principle of Least Privilege (OS Context)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#principle-of-least-privilege-os-context)
+- [Trusted Computing Base (TCB)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#trusted-computing-base-tcb)
+- [Authentication vs. Authorization](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#authentication-vs-authorization)
+- [DAC vs. MAC](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#dac-vs-mac)
+- [Principle of Least Privilege (OS Context)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#principle-of-least-privilege-os-context)
 
 ### Monitoring:
-- [System Logs and System Auditing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#system-logs-and-system-auditing)
-- [File Integrity Monitoring (FIM)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#file-integrity-monitoring-fim)
+- [System Logs and System Auditing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#system-logs-and-system-auditing)
+- [File Integrity Monitoring (FIM)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#file-integrity-monitoring-fim)
 
 ### Vulnerabilities:
-- [Buffer Overflow, ASLR and DEP/NX](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#buffer-overflow-aslr-and-depnx)
-- [Race Condition and TOCTOU](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#race-condition-and-toctou)
-- [Command Injection (OS Context)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#command-injection-os-context)
-- [Privilege Escalation and Rootkit](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#privilege-escalation-and-rootkit)
-- [Zero-Day and Defence in Depth](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#zero-day-and-defence-in-depth)
+- [Buffer Overflow, ASLR and DEP/NX](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#buffer-overflow-aslr-and-depnx)
+- [Race Condition and TOCTOU](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#race-condition-and-toctou)
+- [Command Injection (OS Context)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#command-injection-os-context)
+- [Privilege Escalation and Rootkit](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#privilege-escalation-and-rootkit)
+- [Zero-Day and Defence in Depth](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#zero-day-and-defence-in-depth)
 
 ### Administration and hardware security:
-- [POSIX Permissions and ACL](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#posix-permissions-and-acl)
-- [SUID and Administrative Delegation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#suid-and-administrative-delegation)
-- [Cron and Scheduled Jobs](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#cron-and-scheduled-jobs)
-- [DMA (Direct Memory Access)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/GO4-OS#dma-direct-memory-access)
+- [POSIX Permissions and ACL](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#posix-permissions-and-acl)
+- [SUID and Administrative Delegation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#suid-and-administrative-delegation)
+- [Cron and Scheduled Jobs](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#cron-and-scheduled-jobs)
+- [DMA (Direct Memory Access)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/G04-OS#dma-direct-memory-access)
 
 ## Tools:
 
@@ -69,11 +69,11 @@
 - [crontab / schtasks (Scheduled jobs)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C04-OS#crontab--schtasks-scheduled-jobs)
 
 ## Online Resources:
-- [systemd — journalctl manual](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Online-Resources-Library#systemd--journalctl-manual)
-- [Red Hat — Auditing the system](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Online-Resources-Library#red-hat--auditing-the-system)
-- [Apple — Console User Guide](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Online-Resources-Library#apple--console-user-guide)
-- [Microsoft Learn — Get-WinEvent](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Online-Resources-Library#microsoft-learn--get-winevent)
-- [Microsoft Learn — Kernel DMA Protection](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Online-Resources-Library#microsoft-learn--kernel-dma-protection)
+- [systemd — journalctl manual](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L04-OS#systemd--journalctl-manual)
+- [Red Hat — Auditing the system](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L04-OS#red-hat--auditing-the-system)
+- [Apple — Console User Guide](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L04-OS#apple--console-user-guide)
+- [Microsoft Learn — Get-WinEvent](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L04-OS#microsoft-learn--get-winevent)
+- [Microsoft Learn — Kernel DMA Protection](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L04-OS#microsoft-learn--kernel-dma-protection)
 
 ## Further research:
 - Why can broadly delegated privileged programs violate least privilege? Consider narrower permissions or read-only log access instead (slide 46).
