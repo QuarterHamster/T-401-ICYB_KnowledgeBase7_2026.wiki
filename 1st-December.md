@@ -1,4 +1,4 @@
-# 1st December Topic: Lecture 7 - Networks
+# 1st December Topic: Lecture7 Networks
 
 ## Short summary
 
