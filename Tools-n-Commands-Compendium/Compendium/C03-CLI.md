@@ -252,17 +252,6 @@ Example: sort -n numbers.txt
 - -r - Reverses the sorting order.
 - -u - Produces unique sorted lines.
 
-
-## sort
-
-Sorts lines of text alphabetically or according to specified sorting rules.
-
-Example: sort -n numbers.txt
-
-- -n - Sorts numerically.
-- -r - Reverses the sorting order.
-- -u - Produces unique sorted lines.
-
 ## uniq
 
 Removes or identifies adjacent duplicate lines. Usually combined with sort because duplicate lines must be adjacent to be detected.
