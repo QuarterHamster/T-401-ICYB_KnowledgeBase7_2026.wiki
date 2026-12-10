@@ -329,3 +329,232 @@ Example: sort names.txt | uniq -c
 - -u - Displays lines that are not repeated in adjacent groups.
 - -i - Ignores case differences.
 
+## comm
+
+Compares two sorted text files and identifies lines that are unique to either file or present in both.
+
+Example: comm file1.txt file2.txt
+
+- -1 - Suppresses lines unique to the first file.
+- -2 - Suppresses lines unique to the second file.
+- -3 - Suppresses lines present in both files.
+
+## rev
+
+Reverses the order of characters within each line of a file or input stream.
+
+Example: `echo "hello" | rev`
+
+Output: olleh
+
+- `rev file.txt` - Reverses the characters on each line of the file.
+- If no file is specified, rev reads from standard input.
+
+
+## jq
+
+A command-line JSON processor used to read, filter, modify and extract information from JSON data.
+
+Example: `jq '.name' data.json`
+
+- -r - Outputs raw strings without JSON quotation marks.
+- -c - Produces compact JSON output.
+- -s - Combines input JSON values into an array.
+- -S - Sorts object keys.
+- . - Returns the entire JSON input.
+- .field - Extracts a specified property.
+- .[] - Iterates through array elements or object values.
+- select() - Filters elements based on a condition.
+
+
+## Pipe (|)
+
+Connects the standard output (stdout) of one command to the standard input (stdin) of another command. Allows multiple commands to work together.
+
+Example: `cat file.txt | grep "error"`
+
+- The output of cat becomes the input of grep.
+- Standard error (stderr) is not included in a normal Bash pipe.
+- Allows commands to be combined without creating temporary files.
+
+
+## Output Redirection (>)
+
+Redirects the standard output of a command into a file instead of displaying it in the terminal.
+
+Example: `echo "hello" > file.txt`
+
+- Creates the file if it does not exist.
+- Overwrites existing contents of the file.
+- 1> - Explicitly redirects standard output.
+
+
+## Append Redirection (>>)
+
+Redirects the standard output of a command into a file without overwriting its existing contents.
+
+Example: `echo "New entry" >> log.txt`
+
+- Creates the file if it does not exist.
+- Appends the output to the end of the file.
+
+
+## Input Redirection (<)
+
+Redirects the contents of a file into the standard input of a command.
+
+Example: `sort < names.txt`
+
+- Uses the file as input instead of the keyboard.
+- Does not modify the original input file.
+
+
+## Standard Error Redirection (2>)
+
+Redirects standard error (stderr) into a specified file, separately from standard output.
+
+Example: `find . -name '*.txt' 2> errors.txt`
+
+- 2> - Redirects error messages into a file.
+- 2>> - Appends error messages to a file.
+- 2>&1 - Redirects standard error to the current destination of standard output.
+
+
+## 2>/dev/null
+
+Redirects standard error to /dev/null, a special Unix device that discards any data written to it.
+
+Example: `find . -name '*.txt' 2>/dev/null`
+
+- 2 - File descriptor for standard error.
+- > - Redirection operator.
+- /dev/null - Discards the redirected data.
+
+Useful for hiding unwanted error messages, but may also hide important errors.
+
+
+## tee
+
+Reads standard input and writes it to both standard output and a file. Allows the user to view and save command output simultaneously.
+
+Example: `grep "ERROR" application.log | tee errors.txt`
+
+- -a - Appends output instead of overwriting the file.
+- -i - Ignores interrupt signals.
+
+
+## sha256sum
+
+Calculates the SHA-256 cryptographic hash of a file or input stream. Produces a 256-bit hash represented by 64 hexadecimal characters.
+
+Example: `sha256sum file.txt`
+
+- -c - Verifies hashes against a checksum file.
+- -b - Reads files in binary mode.
+- -t - Reads files in text mode.
+- --quiet - Only displays verification failures when checking hashes.
+
+Can be used to verify file integrity by comparing a calculated hash against a previously recorded trusted hash.
+
+
+## echo
+
+Displays text or variable values through standard output.
+
+Example: `echo "Hello World"`
+
+- -n - Prevents a trailing newline from being added.
+- -e - Enables interpretation of escape characters in Bash.
+- -E - Disables interpretation of escape characters in Bash.
+
+When hashing text, the trailing newline affects the resulting hash.
+
+`echo "hello" | sha256sum`
+
+`echo -n "hello" | sha256sum`
+
+These commands produce different hashes.
+
+
+## printf
+
+Prints formatted text using a specified format string. Provides more control over the output than echo.
+
+Example: `printf '%s\n' "Hello World"`
+
+- %s - Represents a string.
+- %d - Represents a decimal integer.
+- %f - Represents a floating-point number.
+- %x - Represents a hexadecimal number.
+- \n - Inserts a newline.
+- \t - Inserts a tab.
+
+Unlike echo, printf does not automatically append a newline.
+
+
+## cut (Hash Extraction)
+
+Can be used to extract the hash from the output of sha256sum by separating it from the filename.
+
+Example: `sha256sum file.txt | cut -d ' ' -f 1`
+
+- -d ' ' - Uses a space as the delimiter.
+- -f 1 - Extracts the first field, which contains the hash.
+
+The cut command does not calculate the hash itself.
+
+
+## jq '@base64d'
+
+A jq filter that decodes Base64-encoded text.
+
+Example: `echo '"aGVsbG8="' | jq -r '@base64d'`
+
+Output: hello
+
+- @base64d - Decodes Base64-encoded text.
+- @base64 - Encodes text into Base64.
+- -r - Outputs the result without JSON quotation marks.
+
+Base64 is an encoding mechanism, not encryption.
+
+
+## #!/bin/bash
+
+Known as a shebang. Specifies which interpreter the operating system uses when you run a script directly.
+
+Example:
+
+```bash
+#!/bin/bash
+echo "Hello World"
+```
+
+- #! - Identifies the interpreter directive.
+- /bin/bash - Specifies Bash as the interpreter.
+- #!/usr/bin/env bash - Locates Bash using the environment's PATH.
+
+
+## chmod +x file.sh
+
+Adds executable permission to a file, allowing it to be executed as a script or program.
+
+Example: `chmod +x file.sh`
+
+- +x - Adds executable permission.
+- -x - Removes executable permission.
+- u+x - Adds executable permission specifically for the file owner.
+- a+x - Adds executable permission for all permission categories.
+
+
+## ./file.sh
+
+Executes a script located in the current working directory.
+
+Example: `./file.sh`
+
+- ./ - Specifies the current working directory.
+- The file must normally have executable permission.
+- The shebang specifies which interpreter should execute the script.
+
+Alternatively, `bash file.sh` executes the script using Bash without requiring executable permission on the script itself.
