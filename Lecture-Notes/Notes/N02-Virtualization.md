@@ -15,7 +15,6 @@ Virtualization is used to be able to work in a space that is isolated while stil
 - Paravirtualization
 - OS-Level Virtualization
 - Emulation
-- Hardware-Assisted Virtualization
 - Container Escape
 - Resource Exhaustion
 - Containers
