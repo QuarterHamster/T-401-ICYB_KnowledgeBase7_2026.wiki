@@ -558,3 +558,371 @@ Example: `./file.sh`
 - The shebang specifies which interpreter should execute the script.
 
 Alternatively, `bash file.sh` executes the script using Bash without requiring executable permission on the script itself.
+
+## for ... do ... done
+
+A loop used to repeatedly execute commands for each item in a collection.
+
+Example:
+
+```bash
+for file in *.txt; do
+    echo "$file"
+done
+```
+
+- for - Begins the loop.
+- in - Specifies the collection of items.
+- do - Begins the commands executed during each iteration.
+- done - Ends the loop.
+- $file - Represents the current item.
+
+
+## if ... then ... fi
+
+A conditional statement used to execute commands depending on whether a condition succeeds or fails.
+
+Example:
+
+```bash
+if [ -f file.txt ]; then
+    echo "File exists"
+else
+    echo "File does not exist"
+fi
+```
+
+- if - Begins the conditional statement.
+- then - Executes commands if the condition succeeds.
+- elif - Checks an additional condition.
+- else - Executes commands if previous conditions fail.
+- fi - Ends the conditional statement.
+
+Common test operators:
+
+- -f - Checks whether a regular file exists.
+- -d - Checks whether a directory exists.
+- -e - Checks whether a path exists.
+- -eq - Checks numerical equality.
+- -ne - Checks numerical inequality.
+
+
+## $1, $2
+
+Positional parameters representing arguments passed to a shell script or function.
+
+Example:
+
+```bash
+#!/bin/bash
+echo "$1"
+echo "$2"
+```
+
+Executing `./file.sh hello world` prints hello followed by world.
+
+- $0 - Represents the script's name or invocation path.
+- $1 - Represents the first argument.
+- $2 - Represents the second argument.
+- $# - Represents the number of arguments.
+- "$@" - Represents all arguments while preserving their individual boundaries.
+- "$*" - Expands all arguments into a single string.
+
+
+## $?
+
+Contains the exit status of the most recently executed command or pipeline.
+
+Example: `echo $?`
+
+- 0 - Indicates successful execution.
+- Nonzero - Generally indicates failure or another command-specific result.
+
+For grep:
+
+- 0 - A match was found.
+- 1 - No match was found.
+- 2 - An error occurred (GNU grep).
+
+
+## $(command)
+
+Command substitution. Executes a command and substitutes the expression with its standard output, removing trailing newlines.
+
+Example: `today=$(date)`
+
+- $(date) - Returns the output of the date command.
+- $(pwd) - Returns the current working directory.
+- $(command) - Returns the standard output of the specified command.
+
+Use double quotes when necessary to prevent unintended word splitting and filename expansion.
+
+
+## &&
+
+Logical AND operator. Executes the second command only if the first command succeeds.
+
+Example: `mkdir backup && cp file.txt backup/`
+
+- If the first command returns 0, the second command executes.
+- If the first command returns a nonzero exit status, the second command is skipped.
+
+
+## ||
+
+Logical OR operator. Executes the second command only if the first command fails.
+
+Example: `grep -q "hello" file.txt || echo "Search failed"`
+
+- If the first command returns 0, the second command is skipped.
+- If the first command returns a nonzero exit status, the second command executes.
+
+
+# PowerShell Commands
+
+
+## Get-ChildItem
+
+Lists files, directories and other items provided by PowerShell providers. Similar to ls in Unix, but returns structured objects instead of plain text.
+
+Example: `Get-ChildItem -Force`
+
+- -Path - Specifies the directory or location.
+- -Force - Includes hidden items.
+- -Recurse - Searches through subdirectories.
+- -File - Displays files only.
+- -Directory - Displays directories only.
+- -Filter - Filters the returned items.
+- -Name - Returns item names.
+
+
+## Get-Alias
+
+Displays command aliases and the actual PowerShell commands they represent.
+
+Example: `Get-Alias ls`
+
+- -Name - Searches for a specified alias.
+- -Definition - Finds aliases associated with a specified command.
+
+PowerShell may use the same command names as Bash, but their flags are not necessarily the same.
+
+
+## Where-Object
+
+Filters objects received through a PowerShell pipeline based on a specified condition.
+
+Example: `Get-ChildItem | Where-Object { $_.Extension -eq ".txt" }`
+
+- $_ - Represents the current object.
+- -eq - Equal to.
+- -ne - Not equal to.
+- -gt - Greater than.
+- -lt - Less than.
+- -like - Matches a wildcard pattern.
+- -match - Matches a regular expression.
+
+
+## Select-Object
+
+Selects specified properties from objects or limits the number of objects returned.
+
+Example: `Get-ChildItem | Select-Object Name, Length`
+
+- -Property - Selects specified properties.
+- -First N - Returns the first N objects.
+- -Last N - Returns the last N objects.
+- -Skip N - Skips the first N objects.
+- -Unique - Removes duplicate output objects.
+- -ExpandProperty - Returns the value of a specified property.
+
+Similar in purpose to cut and awk, but operates on structured objects instead of plain text.
+
+
+## ForEach-Object
+
+Executes a specified operation for each object received through a PowerShell pipeline.
+
+Example: `Get-ChildItem | ForEach-Object { $_.Name }`
+
+- $_ - Represents the current object.
+- -Process - Specifies the operation performed on each object.
+- -Begin - Executes before processing the objects.
+- -End - Executes after processing the objects.
+
+# Text Editors
+
+## nano
+
+A beginner-friendly terminal-based text editor used to create and modify text files, scripts and configuration files.
+
+Example: `nano file.txt`
+
+- -l - Displays line numbers.
+- -v - Opens a file in view-only mode.
+- Ctrl+O - Saves the file.
+- Ctrl+X - Exits the editor.
+- Ctrl+W - Searches for text.
+- Ctrl+K - Cuts the current line.
+- Ctrl+U - Pastes previously cut text.
+- Ctrl+\ - Searches and replaces text.
+
+
+## vim
+
+A terminal-based text editor that uses different modes for editing, navigating and executing editor commands.
+
+Example: `vim file.txt`
+
+- -R - Opens the file in read-only mode.
+- i - Enters insert mode.
+- Esc - Returns to normal mode.
+- :w - Saves the file.
+- :q - Quits the editor.
+- :wq - Saves the file and exits.
+- :q! - Exits without saving changes.
+- /pattern - Searches for a specified pattern.
+- dd - Deletes the current line in normal mode.
+- u - Undoes the previous change.
+- :set number - Displays line numbers.
+
+
+# Security and Permissions
+
+
+## sudo
+
+Superuser Do. Allows an authorized user to execute a command as another user, usually the root user.
+
+Example: `sudo apt update`
+
+- -l - Lists commands the current user is permitted to execute.
+- -u USER - Executes a command as a specified user.
+- -n - Prevents interactive password prompts.
+- -k - Invalidates cached authentication credentials.
+- -v - Validates or refreshes cached authentication credentials.
+
+Using sudo only when necessary follows the Principle of Least Privilege. Sudo can also provide an audit trail of administrative actions.
+
+
+## chmod
+
+Change Mode. Modifies the permissions assigned to files and directories.
+
+Example: `chmod 644 file.txt`
+
+- -R - Recursively changes permissions.
+- -v - Displays information about processed files.
+- u - Represents the file owner.
+- g - Represents the group.
+- o - Represents other users.
+- a - Represents all permission categories.
+- + - Adds permissions.
+- - - Removes permissions.
+- = - Assigns specified permissions.
+
+Permission values:
+
+| Permission | Symbol | Value |
+|---|---|---|
+| Read | r | 4 |
+| Write | w | 2 |
+| Execute | x | 1 |
+| No permission | - | 0 |
+
+Common permission combinations:
+
+| Value | Owner | Group | Others |
+|---|---|---|---|
+| 600 | rw- | --- | --- |
+| 644 | rw- | r-- | r-- |
+| 700 | rwx | --- | --- |
+| 755 | rwx | r-x | r-x |
+| 777 | rwx | rwx | rwx |
+
+Special permission bits:
+
+- 4000 - SUID (Set User ID).
+- 2000 - SGID (Set Group ID).
+- 1000 - Sticky Bit.
+
+Avoid using chmod 777 unnecessarily, as it grants read, write and execute permissions to everyone.
+
+
+## $PATH
+
+An environment variable containing a list of directories that the shell searches when locating executable commands.
+
+Example: `echo "$PATH"`
+
+- `echo "$PATH"` - Displays the current search path.
+- `command -v ls` - Shows how the shell resolves the specified command.
+- `type -a ls` - Displays the available resolutions of a command in Bash.
+
+The shell searches directories in PATH in order when resolving external commands without an explicit path.
+
+Including untrusted or writable directories in PATH introduces the risk of PATH hijacking.
+
+
+## curl
+
+A command-line tool used to transfer data using network protocols such as HTTP and HTTPS. Commonly used to retrieve web resources, communicate with APIs and diagnose network services.
+
+Example: `curl https://example.com`
+
+- -I - Requests HTTP response headers using HEAD.
+- -i - Includes response headers in the output.
+- -v - Displays detailed connection information.
+- -L - Follows redirects.
+- -o FILE - Saves output to a specified file.
+- -O - Saves output using the remote filename.
+- -s - Enables silent mode.
+- -S - Displays errors when combined with silent mode.
+- -f - Treats HTTP error responses as failures.
+- --max-time N - Limits the maximum execution time in seconds.
+
+Avoid blindly executing scripts downloaded using curl. Verify the source, integrity and contents of the script before executing it.
+
+
+## --
+
+Specifies the end of command-line options for commands that support it. Arguments following -- are interpreted as operands instead of command flags.
+
+Example: `rm -- "-file.txt"`
+
+- Prevents filenames beginning with a hyphen from being interpreted as command options.
+- Helps prevent wildcard injection and argument injection.
+- Should be combined with proper variable quoting.
+
+Example: `rm -- "$filename"`
+
+
+## .bash_history
+
+A file that commonly stores previously executed Bash commands across shell sessions. It is normally located in the user's home directory.
+
+Example: `less ~/.bash_history`
+
+- ~/.bash_history - Default Bash history file location.
+- $HISTFILE - Specifies the history file location.
+- $HISTSIZE - Specifies the number of commands retained in the current shell's history.
+- $HISTFILESIZE - Specifies the maximum number of lines in the history file.
+- history - Displays the current shell's command history.
+
+Sensitive information such as passwords and authentication tokens should not be entered directly into commands, as they may be stored in plaintext.
+
+
+## powershell.exe -EncodedCommand
+
+A Windows PowerShell option that accepts a PowerShell command represented as a Base64-encoded string.
+
+- powershell.exe - Starts Windows PowerShell.
+- -EncodedCommand - Accepts a Base64 representation of UTF-16LE command text.
+
+Can be used to represent commands containing complicated quotation marks and special characters.
+
+From a cybersecurity perspective, encoded commands may be associated with command obfuscation. Suspicious encoded commands should be decoded and inspected as data before being trusted or executed.
+
+Base64 does not encrypt the command.
+
+
