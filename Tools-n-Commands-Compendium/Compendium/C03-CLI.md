@@ -206,18 +206,6 @@ Example: grep -in "error" application.log
 - -v - Displays lines that do not match.
 - -c - Counts matching lines.
 
-## grep
-
-Global Regular Expression Print. Searches text or files for lines matching a specified pattern. Commonly used to identify errors, filter logs and extract relevant information.
-
-Example: grep -in "error" application.log
-
-- -i - Ignores uppercase and lowercase differences.
-- -r - Recursively searches directories.
-- -n - Displays matching line numbers.
-- -v - Displays lines that do not match.
-- -c - Counts matching lines.
-
 ## tr
 
 Translate. Replaces, deletes or compresses individual characters received through standard input. It operates on characters rather than words or regular expressions.
@@ -253,17 +241,6 @@ Example: awk '{print $2}' file.txt
 $0 - Represents the entire current line.
 $1, $2, etc. - Represent individual fields.
 NF - Number of fields in the current record.
-
-## sort
-
-Sorts lines of text alphabetically or according to specified sorting rules.
-
-Example: sort -n numbers.txt
-
-- -n - Sorts numerically.
-- -r - Reverses the sorting order.
-- -u - Produces unique sorted lines.
-
 
 ## sort
 
@@ -384,8 +361,8 @@ Redirects standard error to /dev/null, a special Unix device that discards any d
 Example: `find . -name '*.txt' 2>/dev/null`
 
 - 2 - File descriptor for standard error.
-- > - Redirection operator.
-- /dev/null - Discards the redirected data.
+- ">" - Redirection operator.
+- "/dev/null" - Discards the redirected data.
 
 Useful for hiding unwanted error messages, but may also hide important errors.
 
@@ -586,7 +563,7 @@ Executing `./file.sh hello world` prints hello followed by world.
 - "$*" - Expands all arguments into a single string.
 
 
-## $?
+## Tool: $?
 
 Contains the exit status of the most recently executed command or pipeline.
 
@@ -602,7 +579,7 @@ For grep:
 - 2 - An error occurred (GNU grep).
 
 
-## $(command)
+## Tool: "$(command)"
 
 Command substitution. Executes a command and substitutes the expression with its standard output, removing trailing newlines.
 
@@ -615,7 +592,7 @@ Example: `today=$(date)`
 Use double quotes when necessary to prevent unintended word splitting and filename expansion.
 
 
-## &&
+## Tool: "&&"
 
 Logical AND operator. Executes the second command only if the first command succeeds.
 
@@ -625,7 +602,7 @@ Example: `mkdir backup && cp file.txt backup/`
 - If the first command returns a nonzero exit status, the second command is skipped.
 
 
-## ||
+## Tool: "||"
 
 Logical OR operator. Executes the second command only if the first command fails.
 
