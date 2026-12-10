@@ -807,7 +807,7 @@ Example: `chmod 644 file.txt`
 - g - Represents the group.
 - o - Represents other users.
 - a - Represents all permission categories.
-- + - Adds permissions.
+- "+" - Adds permissions.
 - "-" - Removes permissions.
 - "=" - Assigns specified permissions.
 
