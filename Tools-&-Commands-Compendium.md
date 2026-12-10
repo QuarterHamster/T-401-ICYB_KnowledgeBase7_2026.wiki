@@ -41,3 +41,22 @@ Scan for active hosts on a subnet
     `nmap -sn <SUBNET_IP>/<MASK>` 
 
 
+# Uncategorized tools from Lecture 3: CLI
+
+## Bash
+
+Bourne Again Shell (Bash) is a Unix shell used to execute commands, manipulate files and automate tasks through shell scripting. It is the default shell on many Linux distributions.
+
+Example: bash somescript.sh
+
+- -c – Executes a supplied command string.
+
+- -i – Starts an interactive shell.
+
+- -n – Checks a script for syntax errors without executing it.
+
+- --version – Displays the installed Bash version.
+
+
+
+
