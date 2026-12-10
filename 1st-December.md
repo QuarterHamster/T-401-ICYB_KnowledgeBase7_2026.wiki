@@ -67,7 +67,7 @@ See the [Terminology Glossary](Terminology-Glossary) for additional terminology.
 
 All examples use generic placeholders. Security testing must only be performed on authorized systems.
 
-See the [Tools & Commands Compendium](Tools-&-Commands-Compendium) for additional information.
+See the [Tools & Commands Compendium](Tools-n-Commands-Compendium) for additional information.
 
 ## Lab 7 – Network Scanning
 
