@@ -1,18 +1,3 @@
-The Terminology Glossary page
-
-(How should the terms be grouped?)
-
-## Terminology Glossary template:
-
-### Term Name (Template)
-
-- **Definition:** 
-- **Context/Example:** 
-- **Related Concepts:** 
-- **Source:** 
-
-Example of a completed entry below:
-
 ### Attack Surface (Template)
 
 - **Definition:** The collection of points through which an attacker could attempt to compromise a system.
@@ -167,9 +152,7 @@ Example of a completed entry below:
 
 ## Cryptography
 - **Definition:** The practice and study of techniques for secure communication in the presence of adversarial behavior.
-- **Context/Example:** 
-- **Related Concepts:** 
-- **Source:** 
+
 
 ### Hashing
 
