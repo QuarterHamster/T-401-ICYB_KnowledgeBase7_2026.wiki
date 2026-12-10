@@ -19,7 +19,6 @@ Virtualization is used to be able to work in a space that is isolated while stil
 - Resource Exhaustion
 - Containers
 - Patch Management
-- Secure Configuration
 - Network Segmentation
 - Secure Image
 - Monitoring & Logging
