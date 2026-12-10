@@ -49,5 +49,12 @@
 - **Source:** Lecture 2 slides
 
 
+### Paravirtualization
+- **Definition:** Guest OS is modified/aware it is virtualized, communicates directly with hypervisor.
+- **Context/Example:** A virtual machine uses paravirtualized drivers to communicate more efficiently with virtual storage and network devices.
+- **Related Concepts:** Full Virtualization, Hypervisor
+- **Source:** Lecture 2 slides
+
+
 
 
