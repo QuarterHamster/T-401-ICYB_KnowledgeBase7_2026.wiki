@@ -47,16 +47,41 @@ Scan for active hosts on a subnet
 
 Bourne Again Shell (Bash) is a Unix shell used to execute commands, manipulate files and automate tasks through shell scripting. It is the default shell on many Linux distributions.
 
-Example: bash somescript.sh
+Example: bash some_script.sh
 
-- -c – Executes a supplied command string.
+- -c - Executes a supplied command string.
+- -i - Starts an interactive shell.
+- -n - Checks a script for syntax errors without executing it.
+- --version - Displays the installed Bash version.
 
-- -i – Starts an interactive shell.
+## Zsh
 
-- -n – Checks a script for syntax errors without executing it.
+Z shell (or Zsh) is similar to bash. It is a Unix shell that comes with additional customization. It is the default shell that comes wiht nodern macOS systems.
 
-- --version – Displays the installed Bash version.
+Example: zsh some_script.sh
 
+- -c - Executes a supplied command string.
+- -i - Starts an interactive shell.
+- -n - Checks script syntax without executing it.
+- --version - Displays the installed Zsh version.
 
+## Powershell
 
+A command-line shell and scripting language developed by Microsoft, primarily used for system administration and automation. Unlike Bash, PowerShell passes structured .NET objects through its pipelines rather than plain text.
 
+Example: Get-ChildItem | Select-Object Name
+
+- Get-Help - Displays documentation for a command.
+- Get-Command - Lists or searches for available commands.
+- Command - Executes a supplied PowerShell command.
+- File - Executes a PowerShell script file.
+
+## CMD
+
+Command Prompt (CMD) is the legacy Windows command-line shell used to execute Windows commands and batch scripts (.bat and .cmd files).
+
+Example: cmd /c dir
+
+- /c - Executes a command and terminates CMD.
+- /k - Executes a command and keeps CMD open.
+- /? - Displays help information.
