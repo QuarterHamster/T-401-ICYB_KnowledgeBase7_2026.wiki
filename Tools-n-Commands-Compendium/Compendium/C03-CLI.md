@@ -361,8 +361,8 @@ Redirects standard error to /dev/null, a special Unix device that discards any d
 Example: `find . -name '*.txt' 2>/dev/null`
 
 - 2 - File descriptor for standard error.
-- > - Redirection operator.
-- /dev/null - Discards the redirected data.
+- ">" - Redirection operator.
+- "/dev/null" - Discards the redirected data.
 
 Useful for hiding unwanted error messages, but may also hide important errors.
 
