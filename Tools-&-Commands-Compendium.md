@@ -85,3 +85,23 @@ Example: cmd /c dir
 - /c - Executes a command and terminates CMD.
 - /k - Executes a command and keeps CMD open.
 - /? - Displays help information.
+
+## WSL
+
+Windows Subsystem for Linux (WSL) allows users to run a Linux environment, including Linux commands and shells, directly on Windows.
+
+Example: wsl -d Ubuntu
+
+- --install - Installs WSL and a Linux distribution.
+- --list or -l - Lists installed Linux distributions.
+- --verbose or -v - Displays additional information when listing distributions.
+
+## pwd
+
+Print Working Directory. Displays the absolute path of the directory the user is currently located in.
+
+Example: pwd
+
+- -L - Displays the logical path, preserving symbolic links.
+- -P - Displays the physical path, resolving symbolic links.
+
