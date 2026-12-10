@@ -22,8 +22,6 @@ Virtualization is used to be able to work in a space that is isolated while stil
 - Network Segmentation
 - Secure Image
 - Monitoring & Logging
-- Guest Hardening
-- Hypervisor/Host Hardening
 
 ## Tools:
 - Virtual machine
