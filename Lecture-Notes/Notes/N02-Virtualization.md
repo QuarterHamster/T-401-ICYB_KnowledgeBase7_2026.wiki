@@ -4,7 +4,6 @@
 Virtualization is used to be able to work in a space that is isolated while still working on your computer. This is used mainly for safety reasons like being able to risk breaking things without risking your computer. But where there are pros there are also cons, virtualization also brings some new security risks like container escape where the guest escapes onto the host.
 
 ## Terminology/Concepts:
-- Virtual machine
 - Hypervisor
 - Host machine
 - Guest machine
