@@ -808,8 +808,8 @@ Example: `chmod 644 file.txt`
 - o - Represents other users.
 - a - Represents all permission categories.
 - + - Adds permissions.
-- - - Removes permissions.
-- = - Assigns specified permissions.
+- "-" - Removes permissions.
+- "=" - Assigns specified permissions.
 
 Permission values:
 
