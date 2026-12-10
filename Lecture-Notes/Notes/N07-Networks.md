@@ -1,5 +1,4 @@
-
-# L07 – Networks
+# N07 – Networks
 
 **Course:** T-401-ICYB — Introduction to Cyber Security  
 **Lecture:** Lecture 7 – Computer Networks  
@@ -11,7 +10,7 @@ In this lecture, we learned how computer networks work and how devices communica
 
 We also learned about network protection, firewalls, VPNs and encryption. In Lab 7, we applied these concepts by exploring network services and investigating potential security weaknesses.
 
-## Lecture topics
+## Terminology/Concepts
 
 - IP addressing and IPv4
 - CIDR and network ranges
@@ -24,8 +23,14 @@ We also learned about network protection, firewalls, VPNs and encryption. In Lab
 - TLS and secure communication
 - Firewalls, VPNs and Tor
 - Network scanning and service enumeration
+- Link layer, MAC addresses and packet switching
+- Longest prefix match and autonomous systems
+- Port forwarding, UPnP and carrier-grade NAT
+- Application protocols: HTTP, HTTPS, SSH, Telnet, FTP, SMB and email
+- TLS handshake, certificates and HTTP cookies
+- DNS poisoning, rogue DHCP and email authentication
 
-## Key concepts
+### Key concepts
 
 | Concept | Explanation |
 |---|---|
@@ -39,7 +44,41 @@ We also learned about network protection, firewalls, VPNs and encryption. In Lab
 | BGP | Exchanges routing information between autonomous systems. |
 | RPKI | Helps validate authorized BGP route origins. |
 
-See [T07 Networks](T07-Networks) for the complete terminology glossary, definitions, examples and related concepts.
+See [G07 Networks](G07-Networks) for the complete terminology glossary, definitions, examples and related concepts.
+
+## How networks communicate
+
+| Layer | Role | Examples |
+|---|---|---|
+| Link | Transfers frames within a local network. | Ethernet, Wi-Fi, MAC addresses |
+| Network | Addresses and forwards packets between networks. | IP, routing |
+| Transport | Communicates between application endpoints using ports. | TCP, UDP |
+| Application | Defines how applications exchange information. | HTTP, DNS, SSH, MQTT |
+
+IP provides best-effort delivery: it does not guarantee delivery, ordering, latency or confidentiality. IPv4 uses 32-bit addresses. A `/28` prefix contains 16 addresses, normally 14 usable host addresses on a conventional subnet.
+
+Routers forward packets hop by hop and select the most specific matching route (longest prefix match). BGP exchanges reachability between autonomous systems according to routing policy; RPKI-based origin validation helps detect unauthorized origins.
+
+NAT commonly translates both addresses and ports, allowing multiple devices to share an external IPv4 address. It is not a substitute for a firewall. Port forwarding and UPnP can create inbound mappings, while carrier-grade NAT shares public addresses among customers.
+
+Sources: [RFC 791](https://www.rfc-editor.org/rfc/rfc791), [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632), [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022), [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271).
+
+## Application protocols and security
+
+| Protocol | Purpose and security considerations |
+|---|---|
+| HTTP / HTTPS | HTTP exchanges web requests and responses; HTTPS protects them with TLS. Cookies can maintain session state. A valid certificate does not guarantee a trustworthy website. |
+| SSH / Telnet | SSH provides encrypted remote access; Telnet normally transmits data in plaintext. |
+| DNS / DHCP | DNS resolves names; DHCP provides network configuration. Both require protections against malicious responses. |
+| SMTP / IMAP / POP3 | SMTP transfers mail; IMAP and POP3 retrieve it. SPF, DKIM and DMARC help authenticate sending domains. |
+| FTP / SMB | File transfer and sharing; restrict access, avoid plaintext FTP and require appropriate SMB security controls. |
+| MQTT | Publish-subscribe messaging; authentication, topic permissions and TLS help protect messages. |
+
+TLS 1.3 negotiates cryptographic parameters and establishes shared keys; certificate validation authenticates the server in ordinary HTTPS. Network metadata such as IP addresses, timing and packet sizes can remain visible.
+
+Firewalls enforce traffic rules; VPNs protect traffic within a tunnel but shift trust to the VPN operator; Tor uses multiple relays to reduce linkability without guaranteeing anonymity.
+
+Sources: [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446), [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110), [RFC 4251](https://www.rfc-editor.org/rfc/rfc4251), [RFC 7489](https://www.rfc-editor.org/rfc/rfc7489), [NIST Firewall Guidelines](https://csrc.nist.gov/pubs/sp/800/41/r1/final).
 
 ## Network security threats
 
@@ -82,17 +121,18 @@ Sources: [RFC 9293 – TCP](https://www.rfc-editor.org/rfc/rfc9293) and [RFC 768
 
 | Earlier lecture | Connection to networking |
 |---|---|
-| [L02 Virtualization](L02-Virtualization) | Virtual machines provide isolated environments for network security testing. |
-| [L03 CLI](L03-CLI) | Command-line utilities allow us to investigate network services and process results. |
-| [L04 OS](L04-OS) | Operating systems manage network interfaces, services and access permissions. |
-| [L05 Cryptography](L05-Cryptography) | TLS, SSH and DNSSEC apply cryptographic techniques to network security. |
-| [L06 OSINT](L06-OSINT) | Public network information can help identify systems and potential security risks. |
+| [N02 Virtualization](N02-Virtualization) | Virtual machines provide isolated environments for network security testing. |
+| [N03 CLI](N03-CLI) | Command-line utilities allow us to investigate network services and process results. |
+| [N04 OS](N04-OS) | Operating systems manage network interfaces, services and access permissions. |
+| [N05 Cryptography](N05-Cryptography) | TLS, SSH and DNSSEC apply cryptographic techniques to network security. |
+| [N06 OSINT](N06-OSINT) | Public network information can help identify systems and potential security risks. |
 
 ---
 
 ## Lab 7 – Network Scanning
 
 **Date:** 1 December 2026  
+**Lab:** The Inside Job  
 **Result:** All 10 flags found.
 
 > **Privacy note:** Sensitive lab IP addresses, network ranges, hostnames, usernames, credentials and flag values have been omitted or replaced with generic placeholders.
@@ -101,30 +141,35 @@ Sources: [RFC 9293 – TCP](https://www.rfc-editor.org/rfc/rfc9293) and [RFC 768
 
 The purpose of this lab was to investigate an internal network, identify active devices and examine the services running on them.
 
-We used tools such as Nmap, curl, FTP, SMB, MQTT, Gobuster and Telnet to discover devices, identify open ports and investigate potential security weaknesses.
+We used network scanning and service enumeration to discover devices, identify open ports and investigate potential security weaknesses.
 
 The network appeared to be a residential smart-home network containing a router, smart TV, security camera, NAS and smart-home hub.
 
 **Final result:** All 10 flags were found and accepted by the lab drop point.
 
-### Tools and commands
+### Tools
 
-| Tool | Purpose | Usage example |
-|---|---|---|
-| Nmap | Discovers active devices and network services. | `nmap -sn <NETWORK_RANGE>` |
-| curl | Sends requests to web servers. | `curl -I <URL>` |
-| Gobuster | Discovers web directories and files. | `gobuster dir -u <URL> -w <WORDLIST>` |
-| FTP client | Connects to FTP servers. | `ftp <HOST>` |
-| smbclient | Lists and accesses SMB shares. | `smbclient -L <HOST>` |
-| mosquitto_sub | Subscribes to MQTT topics. | `mosquitto_sub -h <HOST> -t <TOPIC>` |
-| Telnet | Connects to remote text-based services without encryption. | `telnet <HOST> <PORT>` |
-| grep | Searches text for matching patterns. | `grep "pattern" <FILE>` |
-| ls | Lists files and directories. | `ls -la` |
-| SSH | Provides secure remote access. | `ssh <USERNAME>@<HOST>` |
+The main tools used during Lab 7 were:
 
-All examples use generic placeholders. Security testing must only be performed on authorized systems.
+- `ssh`
+- `nmap`
+- `curl`
+- `gobuster`
+- `ftp`
+- `smbclient`
+- `mosquitto_sub`
+- `telnet`
+- `grep`
+- `ls`
+- `cat`
 
-See the [Tools & Commands Compendium](Tools-&-Commands-Compendium) for additional information.
+See [C07 Networks – Tools & Commands](C07-Networks) for categorized tools, syntax, flags, operating systems and documentation.
+
+### Authorized testing scope
+
+Testing was authorized only within the assigned internal network range, from the designated jump host.
+
+The jump host itself, external infrastructure and other students' sessions were excluded from security testing.
 
 ### Network discovery
 
@@ -132,17 +177,9 @@ We first connected to the university jump host using SSH. From there, we scanned
 
 #### Host discovery
 
-Command (anonymized example):
+Host discovery was performed before port and service enumeration. The command syntax is documented in [C07 Networks](C07-Networks).
 
-```bash
-nmap -sn <NETWORK_RANGE>
-```
-
-The `-sn` option performs host discovery without conducting a port scan.
-
-The `<NETWORK_RANGE>` placeholder represents the assigned network in CIDR notation and must be replaced with an authorized network range before running the command.
-
-The original scan identified six active hosts.
+The original discovery identified six active hosts, including the jump host. Only the five designated target devices were subject to service enumeration.
 
 #### Identified devices
 
@@ -153,23 +190,24 @@ The original scan identified six active hosts.
 | `HOST_03` | Security camera | IP security camera |
 | `HOST_04` | NAS | Network storage |
 | `HOST_05` | Smart-home hub | Smart-home automation hub |
-| `HOST_06` | Jump host | University access machine |
+| `HOST_06` | Jump host | University access machine, excluded from security testing |
 
 #### Conceptual network diagram
 
 ```text
-          Discovered network devices
-                      |
-   +------------------+------------------+
-   |                  |                  |
- Router            Smart TV           Camera
-
-   +------------------+------------------+
-   |                  |                  |
-  NAS           Smart-home hub       Jump host
+                  Authorized lab access
+                           |
+                       Jump host
+                           |
+                 Internal target network
+                           |
+       +---------+---------+---------+---------+
+       |         |         |         |         |
+     Router   Smart TV   Camera     NAS    Smart-home
+                                               hub
 ```
 
-This diagram illustrates the discovered device types and does not represent verified physical connections.
+This diagram illustrates the discovered device types and the logical lab access arrangement. It does not represent verified physical connections.
 
 ### What we learned
 
@@ -185,6 +223,63 @@ By investigating the devices systematically, we identified multiple weaknesses a
 
 ## Further research
 
+### Why is NAT not a firewall, and what breaks when UPnP is disabled?
+
+NAT translates addresses and often ports. A missing inbound mapping may prevent unsolicited connections, but this is not a comprehensive security policy.
+
+UPnP can allow local applications to request inbound port mappings. Disabling automatic mappings can affect peer-to-peer applications, multiplayer games and self-hosted services that rely on them. Ordinary outbound browsing usually continues.
+
+Explicit firewall rules and carefully managed forwarding are preferable to relying on NAT alone.
+
+**Sources:**
+
+- [RFC 3022 – Traditional NAT](https://www.rfc-editor.org/rfc/rfc3022)
+- [RFC 6886 – NAT-PMP](https://www.rfc-editor.org/rfc/rfc6886) (related automatic mapping mechanism)
+- [NIST Firewall Guidelines](https://csrc.nist.gov/pubs/sp/800/41/r1/final)
+
+### How can a corporate firewall inspect HTTPS, and how can this weaken security?
+
+An organization can configure managed clients to trust an inspection proxy's certificate authority.
+
+The proxy terminates the client TLS connection and establishes a separate TLS connection to the destination. It can inspect plaintext between these connections.
+
+```text
+Client  <-- TLS -->  Inspection proxy  <-- TLS -->  Web server
+                           |
+                    Decrypted traffic
+                      inspection
+```
+
+This changes the end-to-end trust model. Weak certificate validation, insecure TLS settings, compromised proxy keys or excessive logging can expose information.
+
+Inspection should be governed by clear policy and appropriate privacy and security controls.
+
+**Sources:**
+
+- [RFC 8446 – TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446)
+- [RFC 9525 – Service Identity in TLS](https://www.rfc-editor.org/rfc/rfc9525)
+
+### Can DNS poisoning expose a bank's HTTPS session, and why is DNSSEC not universal?
+
+A forged DNS answer can redirect a browser to an unintended server, but it does not by itself let that server decrypt a properly authenticated HTTPS session.
+
+The browser checks that the certificate is trusted and matches the requested hostname. Certificate errors trigger warnings or connection failures.
+
+HTTP Strict Transport Security (HSTS) can enforce HTTPS and prevent bypassing certificate errors for known HSTS hosts. Protection can fail if trust is compromised or users bypass warnings where allowed.
+
+DNSSEC authenticates signed DNS records but does not encrypt DNS traffic.
+
+Deployment requires signing, key management, a valid chain of trust and validating resolvers. Operational complexity and incomplete adoption across domains and resolvers limit its coverage.
+
+**Sources:**
+
+- [RFC 4033 – DNSSEC](https://www.rfc-editor.org/rfc/rfc4033)
+- [RFC 8446 – TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446)
+- [RFC 9525 – Service Identity in TLS](https://www.rfc-editor.org/rfc/rfc9525)
+- [RFC 6797 – HSTS](https://www.rfc-editor.org/rfc/rfc6797)
+
+The three questions above are adapted from the lecture's further studies section. The answers are explanatory summaries, not claims of additional lab experiments.
+
 ### How does DNSSEC protect DNS information?
 
 DNSSEC uses digital signatures to verify the authenticity and integrity of DNS records. It helps prevent forged DNS information but does not encrypt DNS queries.
@@ -195,7 +290,7 @@ DNSSEC uses digital signatures to verify the authenticity and integrity of DNS r
 
 BGP hijacking occurs when unauthorized routing announcements are accepted by other networks. This can redirect traffic, disrupt connectivity or allow traffic interception.
 
-**Source:** [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271).
+**Source:** [RFC 4272 – BGP Security Vulnerabilities](https://www.rfc-editor.org/rfc/rfc4272).
 
 ### How does RPKI improve routing security?
 
@@ -217,7 +312,11 @@ Traditional FTP and Telnet do not encrypt communication by default. Credentials 
 
 Encrypted alternatives include SFTP for file transfers and SSH for remote access.
 
-**Source:** [RFC 4251 – SSH](https://www.rfc-editor.org/rfc/rfc4251).
+**Sources:**
+
+- [RFC 959 – FTP](https://www.rfc-editor.org/rfc/rfc959)
+- [RFC 854 – Telnet](https://www.rfc-editor.org/rfc/rfc854)
+- [RFC 4251 – SSH](https://www.rfc-editor.org/rfc/rfc4251)
 
 ## Key takeaways
 
@@ -226,36 +325,36 @@ Encrypted alternatives include SFTP for file transfers and SSH for remote access
 - Encryption and authentication are important for secure communication.
 - Incorrect network configurations can expose sensitive information.
 - Network segmentation and access controls can reduce security risks.
+- NAT should not be treated as a replacement for a firewall.
 - DNSSEC and RPKI address different aspects of Internet infrastructure security.
+- HTTPS protects communication but does not guarantee that a website is trustworthy.
 - Security testing must only be performed on authorized systems.
+
+## Questions for discussion
+
+- Why should internal networks not automatically be considered trustworthy?
+- How can network segmentation reduce the risks associated with insecure IoT devices?
+- What are the security and performance trade-offs between TCP and UDP?
+- Why are encryption and authentication both necessary for secure communication?
+- How can organizations balance network monitoring with user privacy?
 
 ## References
 
-| Resource | Description |
-|---|---|
-| [Nmap Documentation](https://nmap.org/docs.html) | Official network scanning documentation. |
-| [Nmap Host Discovery](https://nmap.org/book/man-host-discovery.html) | Host discovery techniques and command options. |
-| [RFC 9293 – TCP](https://www.rfc-editor.org/rfc/rfc9293) | TCP specification. |
-| [RFC 768 – UDP](https://www.rfc-editor.org/rfc/rfc768) | UDP specification. |
-| [RFC 4632 – CIDR](https://www.rfc-editor.org/rfc/rfc4632) | Network addressing and routing. |
-| [RFC 8446 – TLS](https://www.rfc-editor.org/rfc/rfc8446) | TLS 1.3 specification. |
-| [RFC 4033 – DNSSEC](https://www.rfc-editor.org/rfc/rfc4033) | DNS security. |
-| [RFC 4271 – BGP](https://www.rfc-editor.org/rfc/rfc4271) | Border Gateway Protocol. |
-| [RFC 6480 – RPKI](https://www.rfc-editor.org/rfc/rfc6480) | Routing security infrastructure. |
-| [RFC 4251 – SSH](https://www.rfc-editor.org/rfc/rfc4251) | Secure Shell architecture. |
-| [Mosquitto Documentation](https://mosquitto.org/documentation/) | MQTT broker documentation. |
-| [RFC 5737](https://www.rfc-editor.org/rfc/rfc5737) | IPv4 addresses reserved for documentation. |
+The lecture notes are based on Lecture 7 – Computer Networks (Part 2), 1 December 2026, and Lab 7 – The Inside Job.
+
+Public technical references are linked in the relevant sections.
+
+See [L07 Networks – Online Resources](L07-Networks) for the complete collection of documentation, learning resources and further reading.
 
 ## Related pages
 
 | Page | Description |
 |---|---|
-| [T07 Networks](T07-Networks) | Network concepts, terminology and security threats. |
-| [Terminology Glossary](Terminology-Glossary) | General cybersecurity terminology. |
-| [Tools & Commands Compendium](Tools-&-Commands-Compendium) | Cybersecurity tools and commands. |
-| [Online Resources Library](Online-Resources-Library) | Additional learning resources. |
-| [L06 OSINT](L06-OSINT) | Previous lecture. |
-| [L08 Web Security](L08-Web-Security) | Next lecture. |
+| [G07 Networks](G07-Networks) | Terminology, definitions and related concepts. |
+| [C07 Networks](C07-Networks) | Tools, commands, usage examples and documentation. |
+| [L07 Networks](L07-Networks) | Online resources and further reading. |
+| [N06 OSINT](N06-OSINT) | Previous lecture. |
+| [N08 Web Security](N08-Web-Security) | Next lecture. |
 
 ---
 
