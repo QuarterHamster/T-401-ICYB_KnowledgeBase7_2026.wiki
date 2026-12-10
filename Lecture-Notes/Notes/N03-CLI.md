@@ -58,7 +58,7 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 ### Text and data processing:
 - [tr](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tr)
 - [cut](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cut)
-- [awk](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cut)
+- [awk](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#awk)
 - [sort](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#sort)
 - [uniq](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#uniq)
 - [comm](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#comm)
