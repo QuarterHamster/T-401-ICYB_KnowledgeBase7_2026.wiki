@@ -3,7 +3,6 @@
 **Course:** T-401-ICYB — Introduction to Cyber Security  
 **Date:** 1 December 2026  
 **Lab:** Network Scanning  
-**Network:** `192.0.2.0/28` (anonymized)  
 **Result:** All 10 flags found
 
 > **Privacy note:** All IP addresses in this report have been replaced with documentation-only IP addresses from the TEST-NET-1 range, as defined in [RFC 5737](https://www.rfc-editor.org/rfc/rfc5737). No actual lab credentials or flag values are included.
