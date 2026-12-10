@@ -32,87 +32,86 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 ### Sheels and Environments:
 - [Bash](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#bash)
 - [Zsh](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#zsh)
-- [PowerShell]()
-- [CMD]()
-- [WSL]()
+- [PowerShell](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#powershell)
+- [CMD](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cmd)
+- [WSL](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#wsl)
 
 ### File Navigation & Manipulation:
-- [pwd]
-- [ls]
-- [cd]
-- [touch]
-- [cp]
-- [mv]
-- [rm]
-- [find]
-- [man]
-- [history]
+- [pwd](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#pwd)
+- [ls](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#ls)
+- [cd](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cd)
+- [touch](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#touch)
+- [cp](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cp)
+- [mv](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#mv)
+- [rm](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#rm)
+- [find](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#find)
+- [man](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#man)
+- [history](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#history)
 
 ### Reading and searching:
-- [cat]
-- [less]
-- [head]
-- [tail]
-- [grep]
+- [cat](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cat)
+- [less](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#less)
+- [head](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#head)
+- [tail](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tail)
+- [grep](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#grep)
 
 ### Text and data processing:
-- [tr]
-- [sed]
-- [cut]
-- [awk]
-- [sort]
-- [uniq]
-- [comm]
-- [rev]
-- [jq]
+- [tr](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tr)
+- [cut](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cut)
+- [awk](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cut)
+- [sort](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#sort)
+- [uniq](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#uniq)
+- [comm](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#comm)
+- [rev](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#rev)
+- [jq](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#jq)
 
 ### Pipes and redirecting (Quotes added around commands due to markdown formatting issues):
-- ["\|"]
-- [">"]
-- [">>"]
-- ["<"]
-- ["2>"]
-- ["2>/dev/null"]
-- [tee]
+- ["\|"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#pipe-)
+- [">"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#output-redirection-)
+- [">>"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#append-redirection-)
+- ["<"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#input-redirection-)
+- ["2>"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#standard-error-redirection-2)
+- ["2>/dev/null"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#2devnull)
+- [tee](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tee)
 
 ### Hashing and encoding:
-- [sha256sum]
-- [echo]
-- [printf]
-- [cut]
-- [jq@base64d]
+- [sha256sum](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#sha256sum)
+- [echo](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#echo)
+- [printf](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#printf)
+- [cut](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#cut-hash-extraction)
+- [jq@base64d](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#jq-base64d)
 
 ### Shell scripting and automation
-- [#!/bin/bash]
-- [chmod +x file.sh]
-- [./file.sh]
-- [for ... do ... done]
-- [if ... then ... fi]
-- [$1, $2]
-- [$?]
-- [$(command)]
-- [&&]
-- [\|\|]
+- [#!/bin/bash](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#binbash)
+- [chmod +x file.sh](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#chmod-x-filesh)
+- [./file.sh](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#filesh)
+- [for ... do ... done](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#for--do--done)
+- [if ... then ... fi](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#if--then--fi)
+- [$1, $2](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#1-2)
+- [$?](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#command-)
+- [$(command)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#command)
+- [&&](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool-)
+- [\|\|](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#tool--1)
 
 ### PowerShell Commands
-- [Get-ChildItem]
-- [Get-Alias]
-- [Where-Object]
-- [Select-Object]
-- [ForEach-Object]
+- [Get-ChildItem](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#get-childitem)
+- [Get-Alias](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#get-alias)
+- [Where-Object](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#where-object)
+- [Select-Object](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#select-object)
+- [ForEach-Object](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#foreach-object)
 
 ### Text editors
-- [nano]
-- [vim]
+- [nano](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#nano)
+- [vim](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#vim)
 
 ### Security and permissions
-- [sudo]
-- [chmod]
-- [$PATH]
-- [curl]
-- ["--"]
-- [.bash_history]
-- [powershell.exe - EncodedCommand]
+- [sudo](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#sudo)
+- [chmod](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#chmod)
+- [$PATH](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#path)
+- [curl](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#curl)
+- ["--"](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#--)
+- [.bash_history](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#bash_history)
+- [powershell.exe - EncodedCommand](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C03-CLI#powershellexe--encodedcommand)
 
 
 ## Further research:
