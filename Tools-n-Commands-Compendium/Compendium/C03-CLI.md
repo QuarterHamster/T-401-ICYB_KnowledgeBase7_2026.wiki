@@ -579,7 +579,7 @@ For grep:
 - 2 - An error occurred (GNU grep).
 
 
-## $(command)
+## Tool: $(command)
 
 Command substitution. Executes a command and substitutes the expression with its standard output, removing trailing newlines.
 
