@@ -1,5 +1,5 @@
 
-# T07 – Networks
+# G07 – Networks
 
 **Related lecture:** [L07 Networks](L07-Networks)
 
