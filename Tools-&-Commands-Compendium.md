@@ -677,10 +677,6 @@ Example: `grep -q "hello" file.txt || echo "Search failed"`
 - If the first command returns 0, the second command is skipped.
 - If the first command returns a nonzero exit status, the second command executes.
 
-
-# PowerShell Commands
-
-
 ## Get-ChildItem
 
 Lists files, directories and other items provided by PowerShell providers. Similar to ls in Unix, but returns structured objects instead of plain text.
@@ -750,8 +746,6 @@ Example: `Get-ChildItem | ForEach-Object { $_.Name }`
 - -Begin - Executes before processing the objects.
 - -End - Executes after processing the objects.
 
-# Text Editors
-
 ## nano
 
 A beginner-friendly terminal-based text editor used to create and modify text files, scripts and configuration files.
@@ -785,10 +779,6 @@ Example: `vim file.txt`
 - dd - Deletes the current line in normal mode.
 - u - Undoes the previous change.
 - :set number - Displays line numbers.
-
-
-# Security and Permissions
-
 
 ## sudo
 
