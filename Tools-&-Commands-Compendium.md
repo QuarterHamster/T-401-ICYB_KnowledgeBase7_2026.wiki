@@ -105,3 +105,44 @@ Example: pwd
 - -L - Displays the logical path, preserving symbolic links.
 - -P - Displays the physical path, resolving symbolic links.
 
+## ls
+
+Lists files and directories within a specified directory. Can also display ownership, permissions, file sizes and modification dates.
+
+Example: ls -lah
+
+- -l - Displays detailed information, including permissions and ownership.
+- -a - Includes hidden files.
+- -t - Sorts by modification time.
+
+## cd
+
+Change Directory. Changes the current working directory of the shell.
+
+Example: cd /home/user/Documents
+
+- cd .. – Moves to the parent directory.
+- cd ~ – Moves to the user's home directory.
+- cd / – Moves to the root directory.
+
+## touch
+
+Creates an empty file if the specified file does not exist. If the file already exists, it updates its timestamps by default.
+
+Example: touch notes.txt
+
+- -a – Changes only the access timestamp.
+- -m – Changes only the modification timestamp.
+- -c – Does not create a new file if it does not exist.
+- -t – Sets a specific timestamp.
+
+## cp
+
+Copies files or directories from one location to another while leaving the original in place.
+
+Example: cp notes.txt backup.txt
+
+- -r or -R – Recursively copies directories and their contents.
+- -i – Requests confirmation before overwriting a file.
+- -v – Displays information about copied files.
+
