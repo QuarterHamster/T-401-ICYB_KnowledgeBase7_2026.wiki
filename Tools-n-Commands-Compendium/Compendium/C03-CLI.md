@@ -206,18 +206,6 @@ Example: grep -in "error" application.log
 - -v - Displays lines that do not match.
 - -c - Counts matching lines.
 
-## grep
-
-Global Regular Expression Print. Searches text or files for lines matching a specified pattern. Commonly used to identify errors, filter logs and extract relevant information.
-
-Example: grep -in "error" application.log
-
-- -i - Ignores uppercase and lowercase differences.
-- -r - Recursively searches directories.
-- -n - Displays matching line numbers.
-- -v - Displays lines that do not match.
-- -c - Counts matching lines.
-
 ## tr
 
 Translate. Replaces, deletes or compresses individual characters received through standard input. It operates on characters rather than words or regular expressions.
