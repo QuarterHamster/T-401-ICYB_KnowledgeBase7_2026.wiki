@@ -17,7 +17,7 @@ Small introduction blablabla
 | --- | --- | --- |
 | Sindri Freysson(QuarterHamster) | sindrif25 | Cryptography|
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
-| 3| |  |
+| Tryggvi Þór Bogason(tryggs)| tryggvi25 | Operating System|
 | 4| |  |
 | 5| |  |
 | 6| |  |
