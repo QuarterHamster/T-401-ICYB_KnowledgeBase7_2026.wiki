@@ -8,7 +8,7 @@
 
 Example of a completed entry below:
 ## Cryptography 
-<sub>(Category) Order by lecture number</sub>
+<sub>(Category) Order by lecture material appearance </sub>
 - **Definition:** The practice and study of techniques for secure communication in the presence of adversarial behavior.
 ### Hashing 
 <sub>(Terminology) Ordered by alphabet</sub>
