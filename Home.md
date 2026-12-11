@@ -21,7 +21,7 @@ Small introduction blablabla
 | 4| |  |
 | 5| |  |
 | 6| |  |
-| 7| |  |
+| Óli Viðar Sigurbjörnsson Woods | olis25 | Networks |
 | 8| |  |
 | 9| |  |
 | 10| |  |
