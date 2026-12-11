@@ -3,16 +3,16 @@
 
 ### linux
 - apt
-- brew
 - dpkg
-- Get-ItemProperty
 - pacman
 - rpm
 ### mac
+- brew
 - softwareupdate
 - system_profiler
 
 ### windows
+- Get-ItemProperty
 - winget
 
 # Tools
