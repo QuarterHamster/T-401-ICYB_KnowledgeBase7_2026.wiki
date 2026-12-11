@@ -18,7 +18,7 @@ Small introduction blablabla
 | Sindri Freysson(QuarterHamster) | sindrif25 | Cryptography|
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
 | Tryggvi Þór Bogason(Tryggs)| tryggvi25 | Operating System|
-| 4| |  |
+| Davíð Einar Ingólfsson | davidi23 | CLI (Command line interface) |
 | 5| |  |
 | 6| |  |
 | Óli Viðar Sigurbjörnsson Woods(Olli2881) | olis25 | Networks |
