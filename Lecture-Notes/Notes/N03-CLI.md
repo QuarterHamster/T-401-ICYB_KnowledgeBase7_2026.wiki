@@ -116,6 +116,9 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 
 ## Further research:
 - Wildcard Injection: How can you prevent wildcard injection attacks,         such as the one with rm * shown in the slides?
+
+-- Wildcard Injection answer: You can add "--" to the command like this: rm -- * to make sure that whatever comes after -- is treated as a filename and not as a potentially malicious command.
+
 - The "Curl | Bash" Problem: Find a recent example of a supply-chain attack where a remote script was compromised. If you must install software this way, what specific steps should you take to verify the script's integrity before running it?
 - Principle of Least Privilege: Why is sudo safer than logging in as root directly? Research the concept of the "Audit Trail" in system logs. How does sudo help track who did what?
 
