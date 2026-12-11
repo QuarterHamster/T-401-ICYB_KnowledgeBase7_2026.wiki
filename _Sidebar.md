@@ -1,6 +1,5 @@
 [[Home]]
 ### Lecture notes
-* [[Lecture Notes|Lecture-Notes]]
 * [[Lecture Notes Template|Lecture-Notes-Template]]
 * **Notes**
   * [[N01-Introduction|N01-Introduction]]
@@ -17,9 +16,7 @@
   * [[N12-Threat Modelling|N12-Threat Modelling]]
   * [[N13-AI Agents|N13-AI Agents]]
   * [[N14-Phishing|N14-Phishing]]
-
 ### Terminology Glossary
-* [[Terminology Glossary|Terminology-Glossary]]
 * [[Terminology Glossary Template|Terminology-Glossary-Template]]
 * **Glossary**
   * [[G01-Introduction|G01-Introduction]]
@@ -37,7 +34,6 @@
   * [[G13-AI Agents|G13-AI Agents]]
   * [[G14-Phishing|G14-Phishing]]
 ### Online Resources Library
-* [[Online Resources Library|Online-Resources-Library]]
 * [[Online Resources Library Template|Online-Resources-Library-Template]]
 * **Library**
   * [[L01-Introduction|L01-Introduction]]
@@ -55,7 +51,6 @@
   * [[L13-AI Agents|L13-AI Agents]]
   * [[L14-Phishing|L14-Phishing]]
 ### Tools & Commands Compendium
-* [[Tools & Commands Compendium|Tools-n-Commands-Compendium]]
 * [[Tools & Commands Compendium Template|Tools-n-Commands-Compendium-Template]]
 * **Compendium**
   * [[C01-Introduction|C01-Introduction]]
