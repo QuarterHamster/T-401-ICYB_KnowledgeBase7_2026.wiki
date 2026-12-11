@@ -19,7 +19,7 @@ Small introduction blablabla
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
 | Tryggvi Þór Bogason (Tryggos)| tryggvi25 | Operating System|
 | Davíð Einar Ingólfsson | davidi23 | CLI (Command line interface) |
-| Arnar Karlsson | (arnar1234) | arnark25 | Introduction |
+| Arnar Karlsson (arnar1234) | arnark25 | Introduction |
 | 6| |  |
 | Óli Viðar Sigurbjörnsson Woods(Olli2881) | olis25 | Networks |
 | 8| |  |
