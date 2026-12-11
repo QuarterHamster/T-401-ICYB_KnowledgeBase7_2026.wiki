@@ -130,9 +130,11 @@ https://www.wiz.io/blog/new-github-action-supply-chain-attack-reviewdog-action-s
 
 - To verify downloaded scripts, you can: 1. Download the script without executing it: curl -fL https://example.com/install.sh -o install.sh. 2. Inspect the script and try to find if it has malicious code: less install.sh. 3. Check the checksum: sha256sum install.sh. If it doesnt match then dont run it. Verify the digital signiture: gpg --verify install.sh.sig install.sh.
 
-Source: [Wiz – Reviewdog supply-chain attack](https://www.wiz.io/blog/new-github-action-supply-chain-attack-reviewdog-action-setup?utm_source=chatgpt.com)
+### Principle of Least Privilege: Why is sudo safer than logging in as root directly? Research the concept of the "Audit Trail" in system logs. How does sudo help track who did what?
 
-- Principle of Least Privilege: Why is sudo safer than logging in as root directly? Research the concept of the "Audit Trail" in system logs. How does sudo help track who did what?
+- Using sudo is safer than using the root directly because it follows the principle of least privilege. Users operate with standard permissions and elevate their privileges only when necessary.
+
+- An audit trail is a chronological record of system activities. The sudo command contributes to the audit trail by recording the original username, the requested command, the target user and the timestamp. This improves accountability and allows administrators to investigate security incidents.
 
 
 
