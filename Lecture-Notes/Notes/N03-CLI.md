@@ -115,11 +115,23 @@ The lab was called: Scavanger hunting. The goal of the lab was to find 15 hidden
 
 
 ## Further research:
-- Wildcard Injection: How can you prevent wildcard injection attacks,         such as the one with rm * shown in the slides?
+### Wildcard Injection: How can you prevent wildcard injection attacks,         such as the one with rm * shown in the slides?
 
--- Wildcard Injection answer: You can add "--" to the command like this: rm -- * to make sure that whatever comes after -- is treated as a filename and not as a potentially malicious command.
+- Wildcard Injection answer: You can add "--" to the command like this: rm -- * to make sure that whatever comes after -- is treated as a filename and not as a potentially malicious file that has a name that could.
 
-- The "Curl | Bash" Problem: Find a recent example of a supply-chain attack where a remote script was compromised. If you must install software this way, what specific steps should you take to verify the script's integrity before running it?
+### The "Curl | Bash" Problem: Find a recent example of a supply-chain attack where a remote script was compromised. If you must install software this way, what specific steps should you take to verify the script's integrity before running it?
+
+- Reviewdog supply-chain attack (March 2025)
+On March 11, 2025, attackers compromised the reviewdog/action-setup GitHub Action, which is used to install the Reviewdog code review tool.
+Attackers modified its install.sh script to expose sensitive credentials and secrets from automated software development environments.
+Developers who trusted the installation process could therefore unknowingly execute malicious code.
+The vulnerability was assigned CVE-2025-30154. 
+https://www.wiz.io/blog/new-github-action-supply-chain-attack-reviewdog-action-setup
+
+- To verify downloaded scripts, you can: 1. Download the script without executing it: curl -fL https://example.com/install.sh -o install.sh. 2. Inspect the script and try to find if it has malicious code: less install.sh. 3. Check the checksum: sha256sum install.sh. If it doesnt match then dont run it. Verify the digital signiture: gpg --verify install.sh.sig install.sh.
+
+Source: [Wiz – Reviewdog supply-chain attack](https://www.wiz.io/blog/new-github-action-supply-chain-attack-reviewdog-action-setup?utm_source=chatgpt.com)
+
 - Principle of Least Privilege: Why is sudo safer than logging in as root directly? Research the concept of the "Audit Trail" in system logs. How does sudo help track who did what?
 
 
