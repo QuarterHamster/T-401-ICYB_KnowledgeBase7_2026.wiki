@@ -1,13 +1,18 @@
 # Commands
 
+
+### linux
 - apt
 - brew
 - dpkg
 - Get-ItemProperty
 - pacman
 - rpm
+### mac
 - softwareupdate
 - system_profiler
+
+### windows
 - winget
 
 # Tools
