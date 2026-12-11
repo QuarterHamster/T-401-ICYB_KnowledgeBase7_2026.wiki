@@ -28,7 +28,7 @@
 [[G07-Networks|G07-Networks]]  
 [[G08-Web Security|G08-Web Security]]  
 [[G09-AI Security|G09-AI Security]]  
-[[G10-Binary Exploitation|G10-Binary  Exploitation]]  
+[[G10-Binary Exploitation|G10-Binary Exploitation]]  
 [[G11-Defense|G11-Defense]]  
 [[G12-Threat Modelling|G12-Threat Modelling]]  
 [[G13-AI Agents|G13-AI Agents]]  
