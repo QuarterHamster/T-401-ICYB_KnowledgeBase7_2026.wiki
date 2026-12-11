@@ -15,7 +15,7 @@ Small introduction blablabla
 ## The team
 | Member| ID | Lecture |
 | --- | --- | --- |
-| Sindri Freysson(QuarterHamster) | sindrif25 | Cryptography|
+| Sindri Freysson (QuarterHamster) | sindrif25 | Cryptography|
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
 | Tryggvi Þór Bogason (Tryggos)| tryggvi25 | Operating System|
 | Davíð Einar Ingólfsson | davidi23 | CLI (Command line interface) |
@@ -24,7 +24,7 @@ Small introduction blablabla
 | Óli Viðar Sigurbjörnsson Woods(Olli2881) | olis25 | Networks |
 | 8| |  |
 | 9| |  |
-| 10| |  |
+| 10| Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 |
 ## Documentation
 The documentation tree encompasses group decision protocol, handy templates and an overview of formatting rules we have agreed to. 
 
