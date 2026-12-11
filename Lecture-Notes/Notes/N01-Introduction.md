@@ -11,14 +11,14 @@ In this lab we checked each individual software on our computers and checked if 
 - Attack surface
 - Attack Surface Reduction
 - CIA triad
-- Least privilege
-- Defense in depth
-- Worm
 - Ransomware
 - Botnet
 - Zero-day
 - CVE
 - CVSS
+- Least privilege
+- Defense in depth
+- Worm
 
 - Patch management
 - Software inventory
