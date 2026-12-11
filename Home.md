@@ -24,7 +24,7 @@ Small introduction blablabla
 | Óli Viðar Sigurbjörnsson Woods(Olli2881) | olis25 | Networks |
 | 8| |  |
 | 9| |  |
-| 10| Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 |
+| Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | TBA |
 ## Documentation
 The documentation tree encompasses group decision protocol, handy templates and an overview of formatting rules we have agreed to. 
 
