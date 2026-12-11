@@ -64,17 +64,18 @@ In this lab we checked each individual software on our computers and checked if 
 
 ## Further research 
 
-- Morris Worm (1988)
-- Citibank heist (1994)
-- Melissa email worm (1999)
-- Operation Olympic Games / Stuxnet (2009)
-- Ukrainian power grid hack (2015)
-- WannaCry ransomware (2017)
-- Mirai botnet (2016)
-
-- Aurora Generator Test (2007)
-- Zero-day market and vulnerability brokers
 - CIA triad vs. Parkerian Hexad, STRIDE and IAAA
 - CVSS scoring: how severity is calculated
+- Aurora Generator Test
+- Zero-day market and vulnerability brokers
 - Why severity is not the same as risk
 
+### Cyber attakcs
+
+- Morris Worm
+- Citibank heist
+- Melissa email worm
+- Operation Olympic Games / Stuxnet 
+- Ukrainian power grid hack 
+- Mirai botnet
+- WannaCry ransomware 
