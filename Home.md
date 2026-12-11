@@ -16,7 +16,7 @@ Small introduction blablabla
 | Member| ID | Lecture |
 | --- | --- | --- |
 | Sindri Freysson(QuarterHamster) | sindrif25 | Cryptography|
-| 2| |  |
+| Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
 | 3| |  |
 | 4| |  |
 | 5| |  |
