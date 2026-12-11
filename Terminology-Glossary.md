@@ -1,9 +1,122 @@
-### Attack Surface (Template)
+### Attack Surface 
 
 - **Definition:** The collection of points through which an attacker could attempt to compromise a system.
 - **Context/Example:** A web server's attack surface may include exposed ports, login interfaces, APIs and installed software.
 - **Related Concepts:** Vulnerability, Exploit.
 - **Source:** Lecture 01: Introduction to Cyber Security.
+## Virtualization
+
+### Hypervisor
+- **Definition:** The software layer that creates, runs, and manages virtual machines.
+- **Context/Example:** VMware
+- **Related Concepts:** Virtual Machine, Host Machine, Guest Machine, Type 1 Hypervisor, Type 2 Hypervisor.
+- **Source:** Lecture 2 slides
+
+### Host machine
+- **Definition:** The physical machine the hypervisor runs on.
+- **Context/Example:** your own computer running VMware
+- **Related Concepts:** Virtual Machine, Guest Machine, Hypervisor
+- **Source:** Lecture 2 slides
+
+### Guest machine
+- **Definition:** An isolated computer system running on the host.
+- **Context/Example:** If a Linux server runs inside a virtual machine on a Windows host, the Linux virtual machine is the guest machine.
+- **Related Concepts:** Virtual Machine, Host Machine, Hypervisor
+- **Source:** Lecture 2 slides
+
+### Orchestration
+- **Definition:** Automates deploying, scaling and networking containers.
+- **Context/Example:** Kubernetes automatically deploys containers, distributes workloads, restarts failed containers, and manages application scaling.
+- **Related Concepts:** Containers
+- **Source:** Lecture 2 slides
+
+### Type 1 Hypervisor (Bare-Metal Hypervisor)
+- **Definition:** Hypervisor that runs directly on the host hardware, without an underlying operating system
+- **Context/Example:** VMware uses Type 1 Hypervisors
+- **Related Concepts:** Hypervisor, Type 2 Hypervisor, Virtual Machine
+- **Source:** Lecture 2 slides
+
+
+### Type 2 Hypervisor (Hosted Hypervisor)
+- **Definition:** Hypervisor that runs as an application on top of a conventional host operating system.
+- **Context/Example:** Oracle VirtualBox uses Type 2 Hypervisor (Hosted Hypervisor)
+- **Related Concepts:** Hypervisor, Type 1 Hypervisor, Virtual Machine
+- **Source:** Lecture 2 slides
+
+### Full Virtualization
+- **Definition:** Hypervisor fully simulates hardware, guest OS runs unmodified
+- **Context/Example:** A user can install and run Windows inside a virtual machine without modifying the Windows operating system
+- **Related Concepts:** Hypervisor, Virtual Machine, Hardware-Assisted Virtualization, Emulation
+- **Source:** Lecture 2 slides
+
+### Hardware-Assisted Virtualization
+- **Definition:** Leverages special CPU instructions (Intel VT-x, AMD-V) to accelerate virtualization
+- **Context/Example:** Intel VT-x and AMD-V allow a computer's processor to support virtual machines more efficiently
+- **Related Concepts:** Full Virtualization, Hypervisor, Virtual Machine
+- **Source:** Lecture 2 slides
+
+
+### Paravirtualization
+- **Definition:** Guest OS is modified/aware it is virtualized, communicates directly with hypervisor.
+- **Context/Example:** A virtual machine uses paravirtualized drivers to communicate more efficiently with virtual storage and network devices.
+- **Related Concepts:** Full Virtualization, Hypervisor
+- **Source:** Lecture 2 slides
+
+
+### OS-Level Virtualization
+- **Definition:** Shares the host OS kernel but isolates applications in ”containers.”
+- **Context/Example:** Docker containers allow different applications to run in isolated environments while sharing the host operating system's kernel.
+- **Related Concepts:** Containers
+- **Source:** Lecture 2 slides
+
+### Emulation
+- **Definition:** Simulates an entire hardware platform, often for different CPU architectures.
+- **Context/Example:** An emulator allows someone to run software designed for an older gaming console on a modern computer.
+- **Related Concepts:** Full Virtualization
+- **Source:** Lecture 2 slides
+
+### Container Escape
+- **Definition:** out of the guest, onto the host.
+- **Context/Example:** A malicious application exploits a vulnerability in the container runtime to access files or resources on the host machine.
+- **Related Concepts:** Host machine, Guest machine
+- **Source:** Lecture 2 slides
+
+### Resource Exhaustion
+- **Definition:** One guest consuming all resources, that should be shared.
+- **Context/Example:** A container uses all available memory on a server, causing other applications to slow down or crash.
+- **Related Concepts:** Guest machine
+- **Source:** Lecture 2 slides
+
+### Containers
+- **Definition:** One kernel is shared, so a kernel exploit crosses every container; the orchestrator is a high-value target.
+- **Context/Example:** A developer uses Docker to package a web application so it can run consistently across different environments.
+- **Related Concepts:** orchestrator, OS-Level Virtualization
+- **Source:** Lecture 2 slides
+
+### Patch Management
+- **Definition:** Keep hypervisors, hosts, guests, and containers up-to-date.
+- **Context/Example:** An administrator regularly installs security updates on the host operating system, hypervisor, virtual machines, and container software.
+- **Related Concepts:** Hypervisor, Host machine, Guest machine, Containers Virtual machine
+- **Source:** Lecture 2 slides
+
+### Network Segmentation
+- **Definition:** Isolate management networks, guest networks, and host networks.
+- **Context/Example:** A company separates its production servers, employee computers, and guest Wi-Fi networks so that a security incident in one section does not easily spread to another.
+- **Related Concepts:** Host machine, Guest machine
+- **Source:** Lecture 2 slides
+
+
+### Secure Image
+- **Definition:** Scan for vulnerabilities, use trusted sources.
+- **Context/Example:** A company creates a container image using an updated operating system, removes unnecessary packages, and scans it for known vulnerabilities before deployment.
+- **Related Concepts:** Hypervisor, Containers
+- **Source:** Lecture 2 slides
+
+### Monitoring & Logging
+- **Definition:** Detect unusual activity, VM escapes, or resource abuse.
+- **Context/Example:** An administrator monitors CPU and memory usage while reviewing system logs to identify repeated failed login attempts or suspicious container activity.
+- **Related Concepts:** Containers
+- **Source:** Lecture 2 slides
 
 ## Command line and shell scripting
 
@@ -149,10 +262,152 @@
 - **Related Concepts:** Encoding, Base64, Malware, Detection Evasion, Static Analysis, Rootkit.
 - **Source:** Lecture 03: Command Line Interface.
 
+## Operating System Basics
+
+### Operating System (OS) and Kernel
+- **Definition:** The OS manages hardware and provides services to applications. The kernel is the privileged core.
+- **Context/Example:** The kernel schedules CPU time and controls access to memory and devices.
+- **Related Concepts:** User space, abstraction, resource management.
+- **Source:** Lecture 04, slides 4–6.
+
+### Kernel Mode vs. User Mode
+- **Definition:** CPU privilege levels separate unrestricted kernel operations from restricted application execution (Ring 0 vs. Ring 3 on x86).
+- **Context/Example:** A forbidden privileged instruction causes a hardware exception handled by the OS. Root is an account privilege, not a CPU mode.
+- **Related Concepts:** Isolation, system calls, traps.
+- **Source:** Lecture 04, slides 4, 12.
+
+### System Call
+- **Definition:** A controlled interface for a program to request a kernel service.
+- **Context/Example:** A library function such as `fopen()` can invoke a system call to open a file.
+- **Related Concepts:** API, abstraction, kernel mode.
+- **Source:** Lecture 04, slides 5.
+
+### Multiplexing and Isolation
+- **Definition:** Sharing resources over time or dividing them in space while limiting interference between processes.
+- **Context/Example:** Time multiplexing schedules CPU execution; space multiplexing divides RAM or storage.
+- **Related Concepts:** Scheduling, resource management.
+- **Source:** Lecture 04, slides 6.
+
+### Process, Context Switch and PCB
+- **Definition:** A process is a running program; a context switch saves its execution state and restores another process’s state. A Process Control Block (PCB) holds process information.
+- **Context/Example:** On one core, switching among processes creates apparent simultaneous execution.
+- **Related Concepts:** Registers, program counter, stack pointer.
+- **Source:** Lecture 04, slides 8.
+
+### Virtual Memory and MMU
+- **Definition:** The Memory Management Unit (MMU), with OS-managed mappings, translates virtual addresses to physical memory and enforces access restrictions.
+- **Context/Example:** An invalid or prohibited access may cause a segmentation fault; process address spaces provide isolation.
+- **Related Concepts:** RAM, memory pages, address space.
+- **Source:** Lecture 04, slides 9.
+
+### Interrupt and ISR
+- **Definition:** An interrupt signals an event to the CPU; an Interrupt Service Routine (ISR) handles it.
+- **Context/Example:** I/O request → process waits → device signals completion → ISR handles event → process becomes ready.
+- **Related Concepts:** I/O, scheduling, waiting/ready states.
+- **Source:** Lecture 04, slides 10.
+
+### File System
+- **Definition:** An abstraction organizing storage blocks into named files and directories, with associated metadata.
+- **Context/Example:** Permissions and timestamps are metadata; journaling helps maintain consistency after a crash.
+- **Related Concepts:** Storage, paths, journaling.
+- **Source:** Lecture 04, slides 11.
+
+### Linux, macOS and Windows Architecture
+- **Definition:** Linux uses a monolithic kernel; macOS uses Darwin/XNU (Mach + BSD); Windows uses objects/handles and the Registry.
+- **Source:** Lecture 04, slides 14–15.
+
+### Trusted Computing Base (TCB)
+- **Definition:** Hardware, firmware and software mechanisms relied upon to enforce the security policy.
+- **Context/Example:** The OS mediates access by subjects (users/processes) to objects (files/devices).
+- **Related Concepts:** Complete mediation: check each access; authorization.
+- **Source:** Lecture 04, slides 17.
+
+### Authentication vs. Authorization
+- **Definition:** Authentication verifies identity; authorization determines which actions that identity may perform.
+- **Context/Example:** A username claims an identity; a password or key verifies it. Password verification uses stored hashes rather than plaintext passwords.
+- **Related Concepts:** Identification, hashing, UID.
+- **Source:** Lecture 04, slides 17–19.
+
+### DAC vs. MAC
+- **Definition:** Discretionary Access Control (DAC) lets owners set permissions; Mandatory Access Control (MAC) imposes system policy.
+- **Context/Example:** Linux file modes are DAC; SELinux can restrict a service even when ordinary permissions would permit access.
+- **Related Concepts:** Access control, ACL, least privilege.
+- **Source:** Lecture 04, slides 19.
+
+### Principle of Least Privilege (OS Context)
+- **Definition:** Grant only the rights needed to perform a task.
+- **Context/Example:** A calculator does not need unrestricted access to system memory or network devices.
+- **Related Concepts:** Blast radius, isolation, delegation.
+- **Source:** Lecture 04, slides 20.
+
+### System Logs and System Auditing
+- **Definition:** Logs record events; auditing captures selected security-relevant actions, including kernel-level events.
+- **Context/Example:** Record failed logins or denied file access. Remote log storage reduces reliance on potentially modified local evidence.
+- **Related Concepts:** Forensics, journal, audit policy.
+- **Source:** Lecture 04, slides 21–28.
+
+### File Integrity Monitoring (FIM)
+- **Definition:** Detects changes to monitored files, for example by comparing their hashes with a trusted baseline.
+- **Context/Example:** An unexpected change to a critical executable should prompt investigation; correlate with audit records to identify the responsible process.
+- **Related Concepts:** Checksums, baseline, auditing.
+- **Source:** Lecture 04, slides 25, 48.
+
+### Buffer Overflow, ASLR and DEP/NX
+- **Definition:** A buffer overflow writes outside allocated bounds. ASLR randomizes memory layout; DEP/NX restricts execution from data pages.
+- **Context/Example:** Unsafe memory writes may corrupt data or control flow. Mitigations reduce exploitability but do not fix the underlying bug.
+- **Related Concepts:** Memory safety, stack, C/C++.
+- **Source:** Lecture 04, slides 30.
+
+### Race Condition and TOCTOU
+- **Definition:** A race condition depends on operation timing; Time-of-Check to Time-of-Use (TOCTOU) is a gap between validation and use.
+- **Context/Example:** A resource may change after a permission check. Secure designs avoid relying on stale checks.
+- **Related Concepts:** Concurrency, complete mediation.
+- **Source:** Lecture 04, slides 31.
+
+### Command Injection (OS Context)
+- **Definition:** Untrusted input is interpreted as part of an unintended system command.
+- **Context/Example:** Avoid constructing shell commands from raw input; prefer structured APIs and validate inputs.
+- **Related Concepts:** Input validation, shell, least privilege.
+- **Source:** Lecture 04, slides 32.
+
+### Privilege Escalation and Rootkit
+- **Definition:** Privilege escalation obtains wider rights than intended; a rootkit conceals its presence to maintain control.
+- **Context/Example:** Overbroad delegation and vulnerable privileged software increase escalation risk; compromised tools may give misleading results.
+- **Related Concepts:** Kernel exploits, SUID, trusted evidence.
+- **Source:** Lecture 04, slides 33–34.
+
+### Zero-Day and Defence in Depth
+- **Definition:** A zero-day is a vulnerability for which defenders may lack an available fix; defence in depth uses overlapping controls.
+- **Context/Example:** Access restrictions, firewalls and monitoring can limit damage while awaiting a fix.
+- **Related Concepts:** Patch management, isolation.
+- **Source:** Lecture 04, slides 35.
+
+### POSIX Permissions and ACL
+- **Definition:** POSIX mode bits describe read/write/execute for owner, group and others. Access Control Lists (ACLs) provide more granular rights.
+- **Context/Example:** `755` = `rwxr-xr-x` (4 = read, 2 = write, 1 = execute); Windows uses ACLs with inheritance.
+- **Related Concepts:** DAC, ownership, chmod.
+- **Source:** Lecture 04, slides 37–38.
+
+### SUID and Administrative Delegation
+- **Definition:** Set User ID (SUID) can run an executable with the file owner’s effective UID; sudo delegates selected administrative actions.
+- **Context/Example:** A privileged password-changing program can update protected records. Excessive delegation or vulnerable privileged programs are security risks.
+- **Related Concepts:** Effective UID, root, least privilege.
+- **Source:** Lecture 04, slides 39–42.
+
+### Cron and Scheduled Jobs
+- **Definition:** Execute tasks on a timetable under a configured account.
+- **Context/Example:** System jobs can run as root; their scripts and configuration must be protected from unauthorized changes.
+- **Related Concepts:** crontab, systemd timers, Task Scheduler.
+- **Source:** Lecture 04, slides 44.
+
+### DMA (Direct Memory Access)
+- **Definition:** Allows a device to transfer data to or from memory without the CPU mediating every transfer.
+- **Context/Example:** The lecture identifies DMA as a security boundary concern outside normal OS permission checks.
+- **Related Concepts:** Hardware isolation, memory protection, Thunderbolt.
+- **Source:** Lecture 04, slides 47.
 
 ## Cryptography
 - **Definition:** The practice and study of techniques for secure communication in the presence of adversarial behavior.
-
 
 ### Hashing
 
@@ -202,5 +457,57 @@
 - **Related Concepts:** 
 
 - **Source:** 
-        
+
+## Networks
+
+**Definition:** Computer networks are interconnected devices that communicate and exchange information using established protocols. Network security focuses on protecting these communications, devices and resources against unauthorized access, manipulation and disruption.
+
+## Terminology
+
+| Term | Definition | Context/Example | Related Concepts | Source |
+|---|---|---|---|---|
+| BGP (Border Gateway Protocol) | A routing protocol used to exchange routing information between autonomous systems. | Internet service providers announce reachable IP address ranges. | Routing, Autonomous Systems, RPKI, BGP Hijacking | [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271) |
+| BGP Hijacking | An unauthorized or incorrect routing announcement that can redirect Internet traffic. | Traffic intended for a legitimate organization may be redirected through another network. | BGP, RPKI, Routing | [RFC 7908](https://www.rfc-editor.org/rfc/rfc7908), [RFC 4272](https://www.rfc-editor.org/rfc/rfc4272) |
+| CIDR (Classless Inter-Domain Routing) | A method of representing IP address ranges using network prefixes. | A `/24` IPv4 network contains 256 addresses. | IP, IPv4, Subnetting, Routing | [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632) |
+| DHCP (Dynamic Host Configuration Protocol) | Automatically assigns IP addresses and other network settings to devices. | A laptop receives an IP address, default gateway and DNS configuration when joining a network. | IP, DNS, Rogue DHCP | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131) |
+| DNS (Domain Name System) | A distributed naming system that resolves domain names into network information. | A browser uses DNS to determine the IP address associated with a website. | IP, DNSSEC, DNS Cache Poisoning | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034) |
+| DNS Cache Poisoning | An attack that inserts false DNS information into a resolver's cache. | A legitimate domain name may resolve to an unintended server. | DNS, DNSSEC, IP Spoofing | [RFC 5452](https://www.rfc-editor.org/rfc/rfc5452) |
+| DNSSEC (Domain Name System Security Extensions) | Uses digital signatures to verify the authenticity and integrity of DNS information. | A validating resolver can detect forged DNS records. DNSSEC does not encrypt DNS queries. | DNS, Digital Signatures, Data Integrity | [RFC 4033](https://www.rfc-editor.org/rfc/rfc4033) |
+| Firewall | A security mechanism that controls network traffic according to predefined rules. | A firewall blocks unauthorized incoming connections while allowing legitimate traffic. | Access Control, TCP, UDP | [NIST SP 800-41 Rev. 1](https://csrc.nist.gov/pubs/sp/800/41/r1/final) |
+| FTP (File Transfer Protocol) | A protocol used to transfer files between networked devices. Traditional FTP is not encrypted by default. | FTP was one of the services investigated during Lab 7. | SFTP, SSH, Authentication | [RFC 959](https://www.rfc-editor.org/rfc/rfc959) |
+| HTTP (Hypertext Transfer Protocol) | An application-layer protocol used to exchange information between clients and servers. | A browser sends an HTTP request to retrieve a web page. | HTTPS, TLS, Web Servers | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
+| HTTPS (Hypertext Transfer Protocol Secure) | HTTP communication protected using TLS. | HTTPS protects credentials and other sensitive information exchanged with a website. | HTTP, TLS, Encryption, Digital Certificates | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
+| IP (Internet Protocol) | A network-layer protocol responsible for addressing and delivering packets between networks. | Routers use destination IP addresses to forward packets. | IPv4, CIDR, Routing, NAT | [RFC 791](https://www.rfc-editor.org/rfc/rfc791) |
+| IP Spoofing | Falsifying the source IP address of a network packet. | An attacker may use a forged source address to disguise the origin of network traffic. | IP, UDP Amplification, Source Address Filtering | [RFC 2827](https://www.rfc-editor.org/rfc/rfc2827) |
+| IPv4 (Internet Protocol Version 4) | A version of IP that uses 32-bit addresses. | `192.0.2.1` is an IPv4 address reserved for documentation. | IP, CIDR, NAT, Subnetting | [RFC 791](https://www.rfc-editor.org/rfc/rfc791), [RFC 5737](https://www.rfc-editor.org/rfc/rfc5737) |
+| Man-in-the-Middle Attack (MITM) | An attack that intercepts or potentially modifies communication between two parties. | An attacker may attempt to observe unprotected communication between a client and server. | TLS, HTTPS, Authentication, Data Integrity | [RFC 4949](https://www.rfc-editor.org/rfc/rfc4949) |
+| MQTT | A lightweight publish-subscribe messaging protocol commonly used by IoT devices. | A smart-home sensor publishes measurements to an MQTT broker. | MQTT Security, IoT, Publish-Subscribe | [Mosquitto Documentation](https://mosquitto.org/documentation/) |
+| MQTT Security | Security measures for MQTT systems, including authentication, access controls and encryption. | A broker can restrict which topics individual clients are allowed to access. | MQTT, TLS, Authentication, Access Control | [Mosquitto Documentation](https://mosquitto.org/documentation/) |
+| NAT (Network Address Translation) | Translates IP addresses between networks. A common form also translates port numbers. | Multiple devices on a private network share a public IPv4 address. | IPv4, Routing, Private Networks, Ports | [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022) |
+| Network Scanning | The process of identifying active hosts, open ports and available network services. | Nmap was used to discover six active hosts during Lab 7. | Nmap, Host Discovery, Port Scanning, Service Enumeration | [Nmap Documentation](https://nmap.org/docs.html) |
+| Rogue DHCP | An unauthorized DHCP server that provides network configuration to devices. | A device may receive an incorrect default gateway or DNS server address. | DHCP, DNS, MITM, DHCP Snooping | [RFC 3118](https://www.rfc-editor.org/rfc/rfc3118) |
+| RPKI (Resource Public Key Infrastructure) | Helps verify which autonomous systems are authorized to originate specific IP address prefixes. | Network operators can identify unauthorized BGP route origins. RPKI does not validate the entire routing path. | BGP, BGP Hijacking, Digital Signatures | [RFC 6480](https://www.rfc-editor.org/rfc/rfc6480) |
+| SMB (Server Message Block) | A protocol used to share files, folders, printers and other network resources. | A NAS can provide shared directories to authorized users. | NAS, File Sharing, Authentication | [Microsoft SMB Documentation](https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview) |
+| SMTP (Simple Mail Transfer Protocol) | An application-layer protocol used to transfer email between mail systems. | A mail server uses SMTP to deliver outgoing email. | Email, TCP, TLS | [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321) |
+| SSH (Secure Shell) | A protocol providing encrypted remote access and secure network communication. | SSH was used to connect to the university jump host during Lab 7. | Encryption, Authentication, SFTP | [RFC 4251](https://www.rfc-editor.org/rfc/rfc4251) |
+| SYN Flood | A denial-of-service attack that creates large numbers of incomplete TCP connections. | A server may become unable to accept legitimate connections because its resources are exhausted. | TCP, Three-Way Handshake, SYN Cookies | [RFC 4987](https://www.rfc-editor.org/rfc/rfc4987) |
+| TCP (Transmission Control Protocol) | A connection-oriented transport protocol providing reliable and ordered data delivery. | TCP establishes connections using a three-way handshake and retransmits missing data. | UDP, SYN Flood, Ports | [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293) |
+| TLS (Transport Layer Security) | A cryptographic protocol providing confidentiality, integrity and authentication for network communication. | HTTPS uses TLS to protect information exchanged between browsers and web servers. | HTTPS, Encryption, Digital Certificates | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
+| Tor | A privacy network that routes traffic through multiple relays using layered encryption. | Tor helps reduce the ability of individual network observers to associate users with their destinations. | Onion Routing, Privacy, Encryption, VPN | [Tor Project](https://www.torproject.org/) |
+| UDP (User Datagram Protocol) | A connectionless transport protocol without guaranteed delivery or ordering. | UDP is commonly used for low-latency applications such as real-time communication. | TCP, DNS, Ports, UDP Amplification | [RFC 768](https://www.rfc-editor.org/rfc/rfc768) |
+| UDP Amplification | A denial-of-service technique involving spoofed UDP requests and larger responses directed toward a victim. | A victim receives increased volumes of unwanted network traffic. | UDP, IP Spoofing, Denial of Service | [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732) |
+| VPN (Virtual Private Network) | A mechanism that creates a protected logical connection across another network. | A student uses a VPN to securely access university network resources remotely. | Encryption, Authentication, Tunnelling | [NIST SP 800-77 Rev. 1](https://csrc.nist.gov/pubs/sp/800/77/r1/final) |
+
+## Course sources
+
+- [Lecture 07 – Computer Networks](N07-Networks)
+- [Lab 7 – Network Scanning](N07-Networks#lab-7--network-scanning)
+- [C07 Networks – Tools & Commands](C07-Networks)
+- [L07 Networks – Online Resources](L07-Networks)
+
+The terminology is based on Lecture 7, Lab 7 and the external documentation referenced in the table. All examples use public information or anonymized lab descriptions.
+
+---
+
+[Back to N07 Networks](N07-Networks) | [Back to Home](Home)
 

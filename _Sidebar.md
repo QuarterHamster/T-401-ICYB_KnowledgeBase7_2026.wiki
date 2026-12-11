@@ -19,20 +19,35 @@
 ### Terminology Glossary
 [[Terminology Glossary Template|Terminology-Glossary-Template]]  
 **Glossary**  
-[[G01-Introduction|G01-Introduction]]  
-[[G02-Virtualization|G02-Virtualization]]  
-[[G03-CLI|G03-CLI]]  
-[[G04-OS|G04-OS]]  
-[[G05-Cryptography|G05-Cryptography]]  
-[[G06-OSINT|G06-OSINT]]  
-[[G07-Networks|G07-Networks]]  
-[[G08-Web Security|G08-Web Security]]  
-[[G09-AI Security|G09-AI Security]]  
-[[G10-Binary Exploitation|G10-Binary Exploitation]]  
-[[G11-Defense|G11-Defense]]  
-[[G12-Threat Modelling|G12-Threat Modelling]]  
-[[G13-AI Agents|G13-AI Agents]]  
-[[G14-Phishing|G14-Phishing]]  
+[[Terminology Glossary|Terminology-Glossary]]
+
+[//]: # ([[G01-Introduction|G01-Introduction]]  )
+
+[//]: # ([[G02-Virtualization|G02-Virtualization]]  )
+
+[//]: # ([[G03-CLI|G03-CLI]]  )
+
+[//]: # ([[G04-OS|G04-OS]]  )
+
+[//]: # ([[G05-Cryptography|G05-Cryptography]]  )
+
+[//]: # ([[G06-OSINT|G06-OSINT]]  )
+
+[//]: # ([[G07-Networks|G07-Networks]]  )
+
+[//]: # ([[G08-Web Security|G08-Web Security]]  )
+
+[//]: # ([[G09-AI Security|G09-AI Security]]  )
+
+[//]: # ([[G10-Binary Exploitation|G10-Binary Exploitation]]  )
+
+[//]: # ([[G11-Defense|G11-Defense]]  )
+
+[//]: # ([[G12-Threat Modelling|G12-Threat Modelling]]  )
+
+[//]: # ([[G13-AI Agents|G13-AI Agents]]  )
+
+[//]: # ([[G14-Phishing|G14-Phishing]]  )
 ### Online Resources Library
 [[Online Resources Library Template|Online-Resources-Library-Template]]  
 **Library**  
