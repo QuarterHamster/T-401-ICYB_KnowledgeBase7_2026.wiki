@@ -62,8 +62,19 @@ In this lab we checked each individual software on our computers and checked if 
 - System Settings > General > Software Update
 - App Store > Updates
 
-## Further research:
-- A topic we were pointed to in further readings
-- Another topic we were pointed to in further readings
+## Further research 
 
+- Morris Worm (1988)
+- Citibank heist (1994)
+- Melissa email worm (1999)
+- Operation Olympic Games / Stuxnet (2009)
+- Ukrainian power grid hack (2015)
+- WannaCry ransomware (2017)
+- Mirai botnet (2016)
+
+- Aurora Generator Test (2007)
+- Zero-day market and vulnerability brokers
+- CIA triad vs. Parkerian Hexad, STRIDE and IAAA
+- CVSS scoring: how severity is calculated
+- Why severity is not the same as risk
 
