@@ -25,9 +25,34 @@ Small introduction blablabla
 | 8| |  |
 | 9| |  |
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | TBA |
-## Documentation
-The documentation tree encompasses group decision protocol, handy templates and an overview of formatting rules we have agreed to. 
 
+---
+
+## Documentation
+The documentation tree encompasses group decision protocol, handy templates and an overview of formatting rules we have agreed to.
+In chronological order, it starts with oldest entries, with newest entries at the end.
+
+27th November:
+Davíð, X, X, X, X, X, and Þórunn Eir met up for the first official meeting for the Knowledge Base. 
+The meeting's objective was to draft and agree on a structure for the knowledge base.
+The image below represents the rough Knowledge Base wiki structure drafted in the meeting:
+<img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/bdd19cbc-d4eb-40bb-bf01-761c0a583a69" />
+The image below represents the look of each lecture note where links to the relevant pages on terms are given, rather than going in depth on everything on each page.
+<img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/25d38cd1-5f9e-4f7f-93eb-48bea855756f" />
+
+Davíð created a trello board for task management in the knowledge base. The board has four lists: to do, in progress, awaiting review, and done - along with a colour guide.  
+Each day during the course has it's own card, representing lecture notes, terminology glossary, online resources library and tools & commands compendium. Each team member is to on average take on 1,5 days of note taking to cover the whole course - we decided that if each member takes notes for two days, then all would be covered. If, for the second lecture day to take notes on, all have been covered, we should choose one day and see where, why and how we could contribute to it - this further insures we do not miss crucial details or learning points if someone missed it or forgot, as is our human nature.
+Team members assign themselves tasks, and move it into the relevant list when working on them, much like with issues on Gitlab or Github.
+Most team members were familiar and at ease with trello, which is why this tool was chosen for this task. 
+See example below:
+<img width="1582" height="873" alt="image" src="https://github.com/user-attachments/assets/78b81ec3-101e-4e6e-84b9-4fa47235a5d1" />
+
+The following images were also taken as examples of the tool-notes structure to vote on online, as we were not able to encompass the entire structure and templates in the first meeting:
+<img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/c5ca7e5a-d2d5-4210-86d5-86facad4608b" />
+<img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/a516163c-5418-4e08-aa81-808f2491af4c" />
+The group voted on them and the one with seperate flags mentioned was decided on.
+3rd December:
+X, X, X, X, X, X, X, and Þórunn Eir met in room V103(?) to work on the Knowledge Base. 
 10th December:
 Sindri, Tryggvi, Ólli, Þórbergur and Arnar  met in room m110 to work on the Knowledge Base. 
 Sindri got irritated at the organization of the project and drastically changed the structure of the wiki and naming scheme. He first asked the people in the room if somebody would stop him, nobody did. He first changed the names of the pages to not use dates and instead use the lecture number, because GitHub and code editors use Lexicographical ordering. He then created files for all lectures.  
