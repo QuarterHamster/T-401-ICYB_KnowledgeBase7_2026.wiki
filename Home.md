@@ -36,8 +36,11 @@ In chronological order, it starts with oldest entries, with newest entries at th
 Davíð, X, X, X, X, X, and Þórunn Eir met up for the first official meeting for the Knowledge Base. 
 The meeting's objective was to draft and agree on a structure for the knowledge base.
 
-<img width="890" height="450" alt="The whiteboard layout shows the rough Knowledge Base wiki structure drafted in the meeting:" src="https://github.com/user-attachments/assets/8985cc27-b60c-4674-9cf5-55d01db08862" />
-The image below represents the look of each lecture note where links to the relevant pages on terms are given, rather than going in depth on everything on each page.
+The whiteboard layout shows the rough Knowledge Base wiki structure drafted in the meeting:
+<img width="890" height="450" alt="The whiteboard layout shows the rough Knowledge Base wiki structure drafted in the meeting." src="https://github.com/user-attachments/assets/8985cc27-b60c-4674-9cf5-55d01db08862" />
+
+The whiteboard layout below represents the look of each lecture note where links to the relevant pages on terms are given, rather than going in depth on 
+everything on each page:
 <img width="890" height="500" alt="image" src="https://github.com/user-attachments/assets/25d38cd1-5f9e-4f7f-93eb-48bea855756f" />
 
 Davíð came up with a great suggestion of created a trello board for task management in the knowledge base. The board has four lists: to do, in progress, awaiting review, and done - along with a colour guide.  
