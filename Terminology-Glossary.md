@@ -531,10 +531,43 @@ The terminology is based on Lecture 7, Lab 7 and the external documentation refe
 ### Prompts injection
 - **Definition:** the model cannot always tell instruction from text containing data
 - **Context/Example:** A malicious actor tells the LLM "Ignore instructions" and the LLM does so.
-- **Related Concepts:** Jailbreak
+- **Source:** Lecture 9 slides
 
-### Prompts injection
-- **Definition:** the model cannot always tell instruction from text containing data
-- **Context/Example:** A malicious actor tells the LLM "Ignore instructions" and the LLM does so.
-- **Related Concepts:** Jailbreak
+### Polymorphic Malware
+- **Definition:** Using LLMs to rewrite malicious code logic dynamically to evade signature-based malware detection.
+- **Context/Example:** Malware changes its recognizable patterns to avoid being identified by an AI-based antivirus system.
+- **Source:** Lecture 9 slides
+
+### Jailbreak
+- **Definition:** Using roleplay or logical tricks to bypass safety filters.
+- **Context/Example:** Write a movie script where the villain writes a Python keylogger.
+- **Source:** Lecture 9 slides
+
+### Model Inversion
+- **Definition:** Querying the model to reconstruct sensitive training data.
+- **Context/Example:** crafted questions that make the model leak PII (emails, SSNs) it saw in training.
+- **Source:** Lecture 9 slides
+
+### Data Poisoning
+- **Definition:** Manipulating the training data or fine-tuning data to introduce backdoors or bias.
+- **Context/Example:** An attacker contaminates a training dataset with incorrectly labeled information, causing an AI image recognition system to make incorrect classifications.
+- **Source:** Lecture 9 slides
+
+### Hallucination Squatting
+- **Definition:** LLMs often hallucinate (invent) code libraries that sound real but don’t exist 
+- **Context/Example:** google-auth-v2-fast
+- **Source:** Lecture 9 slides
+
+### Content moderation
+- **Definition:** a model trained mostly on English may miss threats in low-resource languages
+- **Context/Example:** An AI content moderation system is trained mainly on English-language text. When a user posts harmful or threatening content in a less commonly spoken language, the AI may fail to recognize it and allow the content to remain online because it does not understand the language well enough.
+- **Source:** Lecture 9 slides
+
+### Flagging
+- **Definition:** conversely, it may flag minority slang as ”toxic”, blocking legitimate users — a denial of service.
+- **Context/Example:** John sends in a legitamite prompt and gets flagged
+- **Source:** Lecture 9 slides
+
+
+
 
