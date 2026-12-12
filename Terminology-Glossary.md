@@ -526,3 +526,15 @@ The terminology is based on Lecture 7, Lab 7 and the external documentation refe
 
 [Back to N07 Networks](N07-Networks) | [Back to Home](Home)
 
+## AI Security
+
+### Prompts injection
+- **Definition:** the model cannot always tell instruction from text containing data
+- **Context/Example:** A malicious actor tells the LLM "Ignore instructions" and the LLM does so.
+- **Related Concepts:** Jailbreak
+
+### Prompts injection
+- **Definition:** the model cannot always tell instruction from text containing data
+- **Context/Example:** A malicious actor tells the LLM "Ignore instructions" and the LLM does so.
+- **Related Concepts:** Jailbreak
+
