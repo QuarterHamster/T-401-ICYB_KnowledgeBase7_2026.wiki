@@ -38,7 +38,7 @@ The meeting's objective was to draft and agree on a structure for the knowledge 
 The image below represents the rough Knowledge Base wiki structure drafted in the meeting:
 <img width="4080" height="1600" alt="image" src="https://github.com/user-attachments/assets/bdd19cbc-d4eb-40bb-bf01-761c0a583a69" />
 The image below represents the look of each lecture note where links to the relevant pages on terms are given, rather than going in depth on everything on each page.
-<img width="4080" height="1600" alt="image" src="https://github.com/user-attachments/assets/25d38cd1-5f9e-4f7f-93eb-48bea855756f" />
+<img width="890" height="500" alt="image" src="https://github.com/user-attachments/assets/25d38cd1-5f9e-4f7f-93eb-48bea855756f" />
 
 Davíð came up with a great suggestion of created a trello board for task management in the knowledge base. The board has four lists: to do, in progress, awaiting review, and done - along with a colour guide.  
 Each day during the course has it's own card, representing lecture notes, terminology glossary, online resources library and tools & commands compendium. Each team member is to on average take on 1,5 days of note taking to cover the whole course - we decided that if each member takes notes for two days, then all would be covered. If, for the second lecture day to take notes on, all have been covered, we should choose one day and see where, why and how we could contribute to it - this further insures we do not miss crucial details or learning points if someone missed it or forgot, as is our human nature.
