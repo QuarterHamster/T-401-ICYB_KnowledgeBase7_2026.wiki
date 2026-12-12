@@ -36,7 +36,7 @@ In chronological order, it starts with oldest entries, with newest entries at th
 Davíð, X, X, X, X, X, and Þórunn Eir met up for the first official meeting for the Knowledge Base. 
 The meeting's objective was to draft and agree on a structure for the knowledge base.
 The image below represents the rough Knowledge Base wiki structure drafted in the meeting:
-<img width="4080" height="1600" alt="image" src="https://github.com/user-attachments/assets/bdd19cbc-d4eb-40bb-bf01-761c0a583a69" />
+<img width="890" height="450" alt="image" src="https://github.com/user-attachments/assets/bdd19cbc-d4eb-40bb-bf01-761c0a583a69" />
 The image below represents the look of each lecture note where links to the relevant pages on terms are given, rather than going in depth on everything on each page.
 <img width="890" height="500" alt="image" src="https://github.com/user-attachments/assets/25d38cd1-5f9e-4f7f-93eb-48bea855756f" />
 
@@ -45,11 +45,11 @@ Each day during the course has it's own card, representing lecture notes, termin
 Team members assign themselves tasks, and move it into the relevant list when working on them, much like with issues on Gitlab or Github.
 Most team members were familiar and at ease with trello, which is why this tool was chosen for this task. 
 See example below:
-<img width="1582" height="873" alt="image" src="https://github.com/user-attachments/assets/78b81ec3-101e-4e6e-84b9-4fa47235a5d1" />
+<img width="890" height="500" alt="image" src="https://github.com/user-attachments/assets/78b81ec3-101e-4e6e-84b9-4fa47235a5d1" />
 
 The following images were also taken as examples of the tool-notes structure to vote on online, as we were not able to encompass the entire structure and templates in the first meeting:
-<img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/c5ca7e5a-d2d5-4210-86d5-86facad4608b" />
-<img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/a516163c-5418-4e08-aa81-808f2491af4c" />
+<img width="600" height="120" alt="image" src="https://github.com/user-attachments/assets/c5ca7e5a-d2d5-4210-86d5-86facad4608b" />
+<img width="600" height="120" alt="image" src="https://github.com/user-attachments/assets/a516163c-5418-4e08-aa81-808f2491af4c" />
 The group voted on them and the one with seperate flags mentioned was decided on.
 3rd December:
 X, X, X, X, X, X, X, and Þórunn Eir met in room V103(?) to work on the Knowledge Base. 
