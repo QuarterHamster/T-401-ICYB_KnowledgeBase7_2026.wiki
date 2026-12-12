@@ -6,9 +6,9 @@
 
 ## Short summary
 
-In this lecture, we learned how computer networks work and how devices communicate with each other. We covered IP addresses, routing, TCP, UDP, DNS, DHCP and common network security threats.
+In this lecture, we learned how computer networks work and how devices communicate with each other. We covered [IP](Terminology-Glossary#ip) addresses, routing, [TCP](Terminology-Glossary#tcp), [UDP](Terminology-Glossary#udp), [DNS](Terminology-Glossary#dns), [DHCP](Terminology-Glossary#dhcp) and common network security threats.
 
-We also learned about network protection, firewalls, VPNs and encryption. In Lab 7, we applied these concepts by exploring network services and investigating potential security weaknesses.
+We also learned about network protection, [firewalls](Terminology-Glossary#firewall), [VPNs](Terminology-Glossary#vpn) and encryption. In Lab 7, we applied these concepts by exploring network services and investigating potential security weaknesses.
 
 ## Terminology/Concepts
 
@@ -23,11 +23,11 @@ We also learned about network protection, firewalls, VPNs and encryption. In Lab
 - [TLS](Terminology-Glossary#tls) and secure communication
 - [Firewalls](Terminology-Glossary#firewall), [VPNs](Terminology-Glossary#vpn) and [Tor](Terminology-Glossary#tor)
 - [Network scanning](Terminology-Glossary#network-scanning) and service enumeration
-- Link layer, MAC addresses and packet switching
+- Link layer, [MAC addresses](Terminology-Glossary#mac-address) and packet switching
 - Longest prefix match and autonomous systems
-- Port forwarding, UPnP and carrier-grade NAT
-- Application protocols: [HTTP and HTTPS](Terminology-Glossary#http-and-https), [SSH](Terminology-Glossary#ssh), Telnet, [FTP](Terminology-Glossary#ftp), [SMB](Terminology-Glossary#smb) and email
-- TLS handshake, certificates and HTTP cookies
+- Port forwarding, [UPnP](Terminology-Glossary#upnp) and [carrier-grade NAT](Terminology-Glossary#cgnat)
+- Application protocols: [HTTP](Terminology-Glossary#http) and [HTTPS](Terminology-Glossary#https), [SSH](Terminology-Glossary#ssh), [Telnet](Terminology-Glossary#telnet), [FTP](Terminology-Glossary#ftp), [SMB](Terminology-Glossary#smb) and email
+- [TLS](Terminology-Glossary#tls) handshake, certificates and [HTTP](Terminology-Glossary#http) cookies
 - [DNS poisoning](Terminology-Glossary#dns-cache-poisoning), [rogue DHCP](Terminology-Glossary#rogue-dhcp) and email authentication
 - [MQTT](Terminology-Glossary#mqtt)
 - [SMTP](Terminology-Glossary#smtp)
@@ -52,16 +52,16 @@ See the [Terminology Glossary](Terminology-Glossary) for definitions, examples a
 
 | Layer | Role | Examples |
 |---|---|---|
-| Link | Transfers frames within a local network. | Ethernet, Wi-Fi, MAC addresses |
+| Link | Transfers frames within a local network. | Ethernet, Wi-Fi, [MAC addresses](Terminology-Glossary#mac-address) |
 | Network | Addresses and forwards packets between networks. | [IP](Terminology-Glossary#ip), routing |
 | Transport | Communicates between application endpoints using ports. | [TCP](Terminology-Glossary#tcp), [UDP](Terminology-Glossary#udp) |
-| Application | Defines how applications exchange information. | [HTTP](Terminology-Glossary#http-and-https), [DNS](Terminology-Glossary#dns), [SSH](Terminology-Glossary#ssh), [MQTT](Terminology-Glossary#mqtt) |
+| Application | Defines how applications exchange information. | [HTTP](Terminology-Glossary#http), [DNS](Terminology-Glossary#dns), [SSH](Terminology-Glossary#ssh), [MQTT](Terminology-Glossary#mqtt) |
 
 [IP](Terminology-Glossary#ip) provides best-effort delivery: it does not guarantee delivery, ordering, latency or confidentiality. [IPv4](Terminology-Glossary#ipv4) uses 32-bit addresses. A `/28` prefix contains 16 addresses, normally 14 usable host addresses on a conventional subnet.
 
 Routers forward packets hop by hop and select the most specific matching route (longest prefix match). [BGP](Terminology-Glossary#bgp) exchanges reachability between autonomous systems according to routing policy; [RPKI](Terminology-Glossary#rpki)-based origin validation helps detect unauthorized origins.
 
-[NAT](Terminology-Glossary#nat) commonly translates both addresses and ports, allowing multiple devices to share an external IPv4 address. It is not a substitute for a [firewall](Terminology-Glossary#firewall). Port forwarding and UPnP can create inbound mappings, while carrier-grade NAT shares public addresses among customers.
+[NAT](Terminology-Glossary#nat) commonly translates both addresses and ports, allowing multiple devices to share an external [IPv4](Terminology-Glossary#ipv4) address. It is not a substitute for a [firewall](Terminology-Glossary#firewall). Port forwarding and [UPnP](Terminology-Glossary#upnp) can create inbound mappings, while [carrier-grade NAT](Terminology-Glossary#cgnat) shares public addresses among customers.
 
 **Sources:**
 
@@ -74,14 +74,14 @@ Routers forward packets hop by hop and select the most specific matching route (
 
 | Protocol | Purpose and security considerations |
 |---|---|
-| [HTTP / HTTPS](Terminology-Glossary#http-and-https) | HTTP exchanges web requests and responses; HTTPS protects them with TLS. Cookies can maintain session state. A valid certificate does not guarantee a trustworthy website. |
-| [SSH](Terminology-Glossary#ssh) / Telnet | SSH provides encrypted remote access; Telnet normally transmits data in plaintext. |
+| [HTTP](Terminology-Glossary#http) / [HTTPS](Terminology-Glossary#https) | HTTP exchanges web requests and responses; HTTPS protects them with [TLS](Terminology-Glossary#tls). Cookies can maintain session state. A valid certificate does not guarantee a trustworthy website. |
+| [SSH](Terminology-Glossary#ssh) / [Telnet](Terminology-Glossary#telnet) | SSH provides encrypted remote access; Telnet normally transmits data in plaintext. |
 | [DNS](Terminology-Glossary#dns) / [DHCP](Terminology-Glossary#dhcp) | DNS resolves names; DHCP provides network configuration. Both require protections against malicious responses. |
-| [SMTP](Terminology-Glossary#smtp) / IMAP / POP3 | SMTP transfers mail; IMAP and POP3 retrieve it. SPF, DKIM and DMARC help authenticate sending domains. |
+| [SMTP](Terminology-Glossary#smtp) / [IMAP](Terminology-Glossary#imap) / [POP3](Terminology-Glossary#pop3) | SMTP transfers mail; IMAP and POP3 retrieve it. [SPF](Terminology-Glossary#spf), [DKIM](Terminology-Glossary#dkim) and [DMARC](Terminology-Glossary#dmarc) help authenticate sending domains. |
 | [FTP](Terminology-Glossary#ftp) / [SMB](Terminology-Glossary#smb) | File transfer and sharing; restrict access, avoid plaintext FTP and require appropriate SMB security controls. |
-| [MQTT](Terminology-Glossary#mqtt) | Publish-subscribe messaging; authentication, topic permissions and TLS help protect messages. |
+| [MQTT](Terminology-Glossary#mqtt) | Publish-subscribe messaging; authentication, topic permissions and [TLS](Terminology-Glossary#tls) help protect messages. |
 
-[TLS](Terminology-Glossary#tls) 1.3 negotiates cryptographic parameters and establishes shared keys; certificate validation authenticates the server in ordinary HTTPS. Network metadata such as IP addresses, timing and packet sizes can remain visible.
+[TLS](Terminology-Glossary#tls) 1.3 negotiates cryptographic parameters and establishes shared keys; certificate validation authenticates the server in ordinary [HTTPS](Terminology-Glossary#https). Network metadata such as [IP](Terminology-Glossary#ip) addresses, timing and packet sizes can remain visible.
 
 [Firewalls](Terminology-Glossary#firewall) enforce traffic rules; [VPNs](Terminology-Glossary#vpn) protect traffic within a tunnel but shift trust to the VPN operator; [Tor](Terminology-Glossary#tor) uses multiple relays to reduce linkability without guaranteeing anonymity.
 
@@ -97,11 +97,11 @@ Routers forward packets hop by hop and select the most specific matching route (
 
 | Threat | Explanation | Possible defence |
 |---|---|---|
-| [SYN flood](Terminology-Glossary#syn-flood) | Exhausts resources using incomplete TCP connections. | SYN cookies and rate limiting. |
+| [SYN flood](Terminology-Glossary#syn-flood) | Exhausts resources using incomplete [TCP](Terminology-Glossary#tcp) connections. | SYN cookies and rate limiting. |
 | [IP spoofing](Terminology-Glossary#ip-spoofing) | Falsifies the source IP address of packets. | Source address filtering. |
-| [DNS cache poisoning](Terminology-Glossary#dns-cache-poisoning) | Introduces false information into a DNS cache. | DNSSEC validation. |
-| [Man-in-the-middle attack](Terminology-Glossary#mitm) | Intercepts or manipulates communication. | TLS and certificate validation. |
-| [BGP hijacking](Terminology-Glossary#bgp-hijacking) | Redirects traffic through unauthorized routing announcements. | RPKI and route filtering. |
+| [DNS cache poisoning](Terminology-Glossary#dns-cache-poisoning) | Introduces false information into a DNS cache. | [DNSSEC](Terminology-Glossary#dnssec) validation. |
+| [Man-in-the-middle attack](Terminology-Glossary#mitm) | Intercepts or manipulates communication. | [TLS](Terminology-Glossary#tls) and certificate validation. |
+| [BGP hijacking](Terminology-Glossary#bgp-hijacking) | Redirects traffic through unauthorized routing announcements. | [RPKI](Terminology-Glossary#rpki) and route filtering. |
 | [Rogue DHCP](Terminology-Glossary#rogue-dhcp) | Provides unauthorized network configuration. | DHCP snooping. |
 | [UDP amplification](Terminology-Glossary#udp-amplification) | Uses spoofed requests to generate larger responses toward a victim. | Source address filtering and rate limiting. |
 
@@ -114,7 +114,7 @@ Routers forward packets hop by hop and select the most specific matching route (
 | Ordered delivery | Yes | Not guaranteed |
 | Retransmission | Supported | Not built into the protocol |
 | Overhead | Higher | Lower |
-| Examples | SSH, SMTP | Real-time communication, many DNS queries |
+| Examples | [SSH](Terminology-Glossary#ssh), [SMTP](Terminology-Glossary#smtp) | Real-time communication, many [DNS](Terminology-Glossary#dns) queries |
 
 ### TCP three-way handshake
 
@@ -140,7 +140,7 @@ Client                         Server
 | [N02 Virtualization](N02-Virtualization) | Virtual machines provide isolated environments for network security testing. |
 | [N03 CLI](N03-CLI) | Command-line utilities allow us to investigate network services and process results. |
 | [N04 OS](N04-OS) | Operating systems manage network interfaces, services and access permissions. |
-| [N05 Cryptography](N05-Cryptography) | TLS, SSH and DNSSEC apply cryptographic techniques to network security. |
+| [N05 Cryptography](N05-Cryptography) | [TLS](Terminology-Glossary#tls), [SSH](Terminology-Glossary#ssh) and [DNSSEC](Terminology-Glossary#dnssec) apply cryptographic techniques to network security. |
 | [N06 OSINT](N06-OSINT) | Public network information can help identify systems and potential security risks. |
 
 ---
@@ -159,7 +159,7 @@ The purpose of this lab was to investigate an internal network, identify active 
 
 We used [network scanning](Terminology-Glossary#network-scanning) and service enumeration to discover devices, identify open ports and investigate potential security weaknesses.
 
-The network appeared to be a residential smart-home network containing a router, smart TV, security camera, NAS and smart-home hub.
+The network appeared to be a residential smart-home network containing a router, smart TV, security camera, [NAS](Terminology-Glossary#nas) and smart-home hub.
 
 **Final result:** All 10 flags were found and accepted by the lab drop point.
 
@@ -173,9 +173,9 @@ The main tools used during Lab 7 were:
 | [`nmap`](C07-Networks#nmap) | Host discovery, port scanning and service identification. |
 | [`curl`](C07-Networks#curl) | Sending requests to network services. |
 | [`gobuster`](C07-Networks#gobuster) | Discovering web directories and files. |
-| [`ftp`](C07-Networks#ftp) | Investigating FTP file transfer services. |
-| [`smbclient`](C07-Networks#smbclient) | Investigating SMB network shares. |
-| [`mosquitto_sub`](C07-Networks#mosquitto_sub) | Subscribing to MQTT topics. |
+| [`ftp`](C07-Networks#ftp) | Investigating [FTP](Terminology-Glossary#ftp) file transfer services. |
+| [`smbclient`](C07-Networks#smbclient) | Investigating [SMB](Terminology-Glossary#smb) network shares. |
+| [`mosquitto_sub`](C07-Networks#mosquitto_sub) | Subscribing to [MQTT](Terminology-Glossary#mqtt) topics. |
 | [`telnet`](C07-Networks#telnet) | Connecting to text-based network services. |
 | [`grep`](C07-Networks#grep) | Searching text and command output. |
 | [`ls`](C07-Networks#ls) | Listing files and directories. |
@@ -210,8 +210,8 @@ The original discovery identified six active hosts, including the jump host. Onl
 |---|---|---|
 | `HOST_01` | Router | Wireless router |
 | `HOST_02` | Smart TV | Smart TV / media device |
-| `HOST_03` | Security camera | IP security camera |
-| `HOST_04` | NAS | Network storage |
+| `HOST_03` | Security camera | [IP](Terminology-Glossary#ip) security camera |
+| `HOST_04` | [NAS](Terminology-Glossary#nas) | Network storage |
 | `HOST_05` | Smart-home hub | Smart-home automation hub |
 | `HOST_06` | Jump host | University access machine, excluded from security testing |
 
@@ -236,7 +236,7 @@ This diagram illustrates the discovered device types and the logical lab access 
 
 This lab demonstrated how network scanning and service enumeration can reveal information about devices and their security.
 
-We learned how to identify active hosts, scan ports, identify service versions and investigate protocols such as [FTP](Terminology-Glossary#ftp), [SMB](Terminology-Glossary#smb), [MQTT](Terminology-Glossary#mqtt), [HTTP](Terminology-Glossary#http-and-https), UPnP, RTSP and Telnet.
+We learned how to identify active hosts, scan ports, identify service versions and investigate protocols such as [FTP](Terminology-Glossary#ftp), [SMB](Terminology-Glossary#smb), [MQTT](Terminology-Glossary#mqtt), [HTTP](Terminology-Glossary#http), [UPnP](Terminology-Glossary#upnp), [RTSP](Terminology-Glossary#rtsp) and [Telnet](Terminology-Glossary#telnet).
 
 The most important lesson was that services can expose sensitive information when authentication and access controls are not configured correctly.
 
@@ -250,14 +250,14 @@ By investigating the devices systematically, we identified multiple weaknesses a
 
 [NAT](Terminology-Glossary#nat) translates addresses and often ports. A missing inbound mapping may prevent unsolicited connections, but this is not a comprehensive security policy.
 
-UPnP can allow local applications to request inbound port mappings. Disabling automatic mappings can affect peer-to-peer applications, multiplayer games and self-hosted services that rely on them. Ordinary outbound browsing usually continues.
+[UPnP](Terminology-Glossary#upnp) can allow local applications to request inbound port mappings. Disabling automatic mappings can affect peer-to-peer applications, multiplayer games and self-hosted services that rely on them. Ordinary outbound browsing usually continues.
 
-Explicit [firewall](Terminology-Glossary#firewall) rules and carefully managed forwarding are preferable to relying on NAT alone.
+Explicit [firewall](Terminology-Glossary#firewall) rules and carefully managed forwarding are preferable to relying on [NAT](Terminology-Glossary#nat) alone.
 
 **Sources:**
 
 - [RFC 3022 – Traditional NAT](https://www.rfc-editor.org/rfc/rfc3022) ([Library](L07-Networks#rfc-3022))
-- [RFC 6886 – NAT-PMP](https://www.rfc-editor.org/rfc/rfc6886) (related automatic mapping mechanism) ([Library](L07-Networks#rfc-6886))
+- [RFC 6886 – NAT-PMP](https://www.rfc-editor.org/rfc/rfc6886) (related automatic mapping mechanism: [NAT-PMP](Terminology-Glossary#nat-pmp)) ([Library](L07-Networks#rfc-6886))
 - [NIST Firewall Guidelines](https://csrc.nist.gov/pubs/sp/800/41/r1/final) ([Library](L07-Networks#nist-firewall))
 
 ### How can a corporate firewall inspect HTTPS, and how can this weaken security?
@@ -273,7 +273,7 @@ Client  <-- TLS -->  Inspection proxy  <-- TLS -->  Web server
                       inspection
 ```
 
-This changes the end-to-end trust model. Weak certificate validation, insecure TLS settings, compromised proxy keys or excessive logging can expose information.
+This changes the end-to-end trust model. Weak certificate validation, insecure [TLS](Terminology-Glossary#tls) settings, compromised proxy keys or excessive logging can expose information.
 
 Inspection should be governed by clear policy and appropriate privacy and security controls.
 
@@ -284,11 +284,11 @@ Inspection should be governed by clear policy and appropriate privacy and securi
 
 ### Can DNS poisoning expose a bank's HTTPS session, and why is DNSSEC not universal?
 
-A forged [DNS](Terminology-Glossary#dns) answer can redirect a browser to an unintended server, but it does not by itself let that server decrypt a properly authenticated [HTTPS](Terminology-Glossary#http-and-https) session.
+A forged [DNS](Terminology-Glossary#dns) answer can redirect a browser to an unintended server, but it does not by itself let that server decrypt a properly authenticated [HTTPS](Terminology-Glossary#https) session.
 
 The browser checks that the certificate is trusted and matches the requested hostname. Certificate errors trigger warnings or connection failures.
 
-HTTP Strict Transport Security (HSTS) can enforce HTTPS and prevent bypassing certificate errors for known HSTS hosts. Protection can fail if trust is compromised or users bypass warnings where allowed.
+[HTTP Strict Transport Security (HSTS)](Terminology-Glossary#hsts) can enforce [HTTPS](Terminology-Glossary#https) and prevent bypassing certificate errors for known HSTS hosts. Protection can fail if trust is compromised or users bypass warnings where allowed.
 
 [DNSSEC](Terminology-Glossary#dnssec) authenticates signed DNS records but does not encrypt DNS traffic.
 
@@ -305,7 +305,7 @@ The three questions above are adapted from the lecture's further studies section
 
 ### How does DNSSEC protect DNS information?
 
-[DNSSEC](Terminology-Glossary#dnssec) uses digital signatures to verify the authenticity and integrity of DNS records. It helps prevent forged DNS information but does not encrypt DNS queries.
+[DNSSEC](Terminology-Glossary#dnssec) uses digital signatures to verify the authenticity and integrity of [DNS](Terminology-Glossary#dns) records. It helps prevent forged DNS information but does not encrypt DNS queries.
 
 **Source:** [RFC 4033](https://www.rfc-editor.org/rfc/rfc4033) ([Library](L07-Networks#rfc-4033)).
 
@@ -331,9 +331,9 @@ These risks can be reduced by using authentication, [TLS](Terminology-Glossary#t
 
 ### Why are FTP and Telnet considered insecure?
 
-Traditional [FTP](Terminology-Glossary#ftp) and Telnet do not encrypt communication by default. Credentials and transmitted information may therefore be exposed to someone monitoring network traffic.
+Traditional [FTP](Terminology-Glossary#ftp) and [Telnet](Terminology-Glossary#telnet) do not encrypt communication by default. Credentials and transmitted information may therefore be exposed to someone monitoring network traffic.
 
-Encrypted alternatives include SFTP for file transfers and [SSH](Terminology-Glossary#ssh) for remote access.
+Encrypted alternatives include [SFTP](Terminology-Glossary#sftp) for file transfers and [SSH](Terminology-Glossary#ssh) for remote access.
 
 **Sources:**
 
@@ -350,14 +350,14 @@ Encrypted alternatives include SFTP for file transfers and [SSH](Terminology-Glo
 - Network segmentation and access controls can reduce security risks.
 - [NAT](Terminology-Glossary#nat) should not be treated as a replacement for a [firewall](Terminology-Glossary#firewall).
 - [DNSSEC](Terminology-Glossary#dnssec) and [RPKI](Terminology-Glossary#rpki) address different aspects of Internet infrastructure security.
-- [HTTPS](Terminology-Glossary#http-and-https) protects communication but does not guarantee that a website is trustworthy.
+- [HTTPS](Terminology-Glossary#https) protects communication but does not guarantee that a website is trustworthy.
 - Security testing must only be performed on authorized systems.
 
 ## Questions for discussion
 
 - Why should internal networks not automatically be considered trustworthy?
-- How can network segmentation reduce the risks associated with insecure IoT devices?
-- What are the security and performance trade-offs between TCP and UDP?
+- How can network segmentation reduce the risks associated with insecure [IoT](Terminology-Glossary#iot) devices?
+- What are the security and performance trade-offs between [TCP](Terminology-Glossary#tcp) and [UDP](Terminology-Glossary#udp)?
 - Why are encryption and authentication both necessary for secure communication?
 - How can organizations balance network monitoring with user privacy?
 
@@ -381,37 +381,37 @@ The lecture notes are based on [Lecture 7 – Computer Networks (Part 2)](L07-Ne
 
 | Resource | Topic |
 |---|---|
-| [RFC 791](L07-Networks#rfc-791) | Internet Protocol |
-| [RFC 4632](L07-Networks#rfc-4632) | CIDR |
-| [RFC 9293](L07-Networks#rfc-9293) | TCP |
-| [RFC 768](L07-Networks#rfc-768) | UDP |
-| [RFC 3022](L07-Networks#rfc-3022) | NAT |
-| [RFC 6886](L07-Networks#rfc-6886) | NAT-PMP |
-| [RFC 1034](L07-Networks#rfc-1034) | DNS |
-| [RFC 2131](L07-Networks#rfc-2131) | DHCP |
-| [RFC 4271](L07-Networks#rfc-4271) | BGP |
-| [RFC 8446](L07-Networks#rfc-8446) | TLS 1.3 |
-| [RFC 9525](L07-Networks#rfc-9525) | Service identity in TLS |
-| [RFC 6797](L07-Networks#rfc-6797) | HSTS |
-| [RFC 4033](L07-Networks#rfc-4033) | DNSSEC |
-| [RFC 5452](L07-Networks#rfc-5452) | DNS forgery resistance |
-| [RFC 4272](L07-Networks#rfc-4272) | BGP security vulnerabilities |
-| [RFC 6480](L07-Networks#rfc-6480) | RPKI |
-| [RFC 4987](L07-Networks#rfc-4987) | TCP SYN flooding |
+| [RFC 791](L07-Networks#rfc-791) | [Internet Protocol](Terminology-Glossary#ip) |
+| [RFC 4632](L07-Networks#rfc-4632) | [CIDR](Terminology-Glossary#cidr) |
+| [RFC 9293](L07-Networks#rfc-9293) | [TCP](Terminology-Glossary#tcp) |
+| [RFC 768](L07-Networks#rfc-768) | [UDP](Terminology-Glossary#udp) |
+| [RFC 3022](L07-Networks#rfc-3022) | [NAT](Terminology-Glossary#nat) |
+| [RFC 6886](L07-Networks#rfc-6886) | [NAT-PMP](Terminology-Glossary#nat-pmp) |
+| [RFC 1034](L07-Networks#rfc-1034) | [DNS](Terminology-Glossary#dns) |
+| [RFC 2131](L07-Networks#rfc-2131) | [DHCP](Terminology-Glossary#dhcp) |
+| [RFC 4271](L07-Networks#rfc-4271) | [BGP](Terminology-Glossary#bgp) |
+| [RFC 8446](L07-Networks#rfc-8446) | [TLS](Terminology-Glossary#tls) 1.3 |
+| [RFC 9525](L07-Networks#rfc-9525) | Service identity in [TLS](Terminology-Glossary#tls) |
+| [RFC 6797](L07-Networks#rfc-6797) | [HSTS](Terminology-Glossary#hsts) |
+| [RFC 4033](L07-Networks#rfc-4033) | [DNSSEC](Terminology-Glossary#dnssec) |
+| [RFC 5452](L07-Networks#rfc-5452) | [DNS](Terminology-Glossary#dns) forgery resistance |
+| [RFC 4272](L07-Networks#rfc-4272) | [BGP](Terminology-Glossary#bgp) security vulnerabilities |
+| [RFC 6480](L07-Networks#rfc-6480) | [RPKI](Terminology-Glossary#rpki) |
+| [RFC 4987](L07-Networks#rfc-4987) | [TCP](Terminology-Glossary#tcp) [SYN flooding](Terminology-Glossary#syn-flood) |
 | [RFC 2827](L07-Networks#rfc-2827) | Network ingress filtering |
 | [RFC 4732](L07-Networks#rfc-4732) | Internet denial of service |
-| [RFC 3118](L07-Networks#rfc-3118) | DHCP authentication |
-| [RFC 9110](L07-Networks#rfc-9110) | HTTP |
-| [RFC 4251](L07-Networks#rfc-4251) | SSH |
-| [RFC 854](L07-Networks#rfc-854) | Telnet |
-| [RFC 959](L07-Networks#rfc-959) | FTP |
-| [RFC 5321](L07-Networks#rfc-5321) | SMTP |
-| [RFC 7208](L07-Networks#rfc-7208) | SPF |
-| [RFC 6376](L07-Networks#rfc-6376) | DKIM |
-| [RFC 7489](L07-Networks#rfc-7489) | DMARC |
-| [NIST Firewall Guidelines](L07-Networks#nist-firewall) | Firewalls and security policies |
-| [NIST IPsec VPN Guidelines](L07-Networks#nist-vpn) | VPNs and encrypted tunnels |
-| [Mosquitto Documentation](L07-Networks#mosquitto) | MQTT communication and security |
+| [RFC 3118](L07-Networks#rfc-3118) | [DHCP](Terminology-Glossary#dhcp) authentication |
+| [RFC 9110](L07-Networks#rfc-9110) | [HTTP](Terminology-Glossary#http) |
+| [RFC 4251](L07-Networks#rfc-4251) | [SSH](Terminology-Glossary#ssh) |
+| [RFC 854](L07-Networks#rfc-854) | [Telnet](Terminology-Glossary#telnet) |
+| [RFC 959](L07-Networks#rfc-959) | [FTP](Terminology-Glossary#ftp) |
+| [RFC 5321](L07-Networks#rfc-5321) | [SMTP](Terminology-Glossary#smtp) |
+| [RFC 7208](L07-Networks#rfc-7208) | [SPF](Terminology-Glossary#spf) |
+| [RFC 6376](L07-Networks#rfc-6376) | [DKIM](Terminology-Glossary#dkim) |
+| [RFC 7489](L07-Networks#rfc-7489) | [DMARC](Terminology-Glossary#dmarc) |
+| [NIST Firewall Guidelines](L07-Networks#nist-firewall) | [Firewalls](Terminology-Glossary#firewall) and security policies |
+| [NIST IPsec VPN Guidelines](L07-Networks#nist-vpn) | [VPNs](Terminology-Glossary#vpn) and encrypted tunnels |
+| [Mosquitto Documentation](L07-Networks#mosquitto) | [MQTT](Terminology-Glossary#mqtt) communication and [security](Terminology-Glossary#mqtt-security) |
 
 Public technical references are also linked directly in the relevant sections.
 
