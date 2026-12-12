@@ -13,7 +13,7 @@ Small introduction blablabla
 
 [Tools & Communication compendium](Tools-&-Communication-compendium) - 
 ## The team
-| Member| ID | Lecture |
+| Member (git username)| ID | Lecture |
 | --- | --- | --- |
 | Sindri Freysson (QuarterHamster) | sindrif25 | Cryptography|
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
@@ -30,9 +30,16 @@ The documentation tree encompasses group decision protocol, handy templates and 
 
 10th December:
 Sindri, Tryggvi, Ólli, Þórbergur and Arnar  met in room m110 to work on the Knowledge Base. 
-Sindri(QuarterHamster) got irritated at the organization of the project and drastically changed the structure of the wiki and naming scheme. He first asked the people in the room if somebody would stop him, nobody did. He first changed the names of the pages to not use dates and instead use the lecture number, because GitHub and code editors use Lexicographical ordering. He then created files for all lectures. 
-The wiki now uses this naming scheme: 
+Sindri got irritated at the organization of the project and drastically changed the structure of the wiki and naming scheme. He first asked the people in the room if somebody would stop him, nobody did. He first changed the names of the pages to not use dates and instead use the lecture number, because GitHub and code editors use Lexicographical ordering. He then created files for all lectures.  
+The wiki now uses this naming scheme:  
 N01 to N14 - Lecture (N)otes  
 G01 to G14 - Terminology (G)lossary  
+C01 to C14 - Tools&Commands (C)ompendium  
+L01 to L14 - Online Resources (L)ibrary  
+11th December:  
+Þórunn questioned splitting the Terminology Glossary in our own discord server, others agreed so Sindri put a Poll wheater to have one page or more. One page won, so Sindri put all non empty glossary entires into the original main file and changed the custom sidebar to reflect that only the template and the single glossary. Sindri did not delete the Glossary entries already there to not destroy github history.
+The wiki now uses this naming scheme:  
+N01 to N14 - Lecture (N)otes  
+Single page - Terminology Glossary  
 C01 to C14 - Tools&Commands (C)ompendium  
 L01 to L14 - Online Resources (L)ibrary  
