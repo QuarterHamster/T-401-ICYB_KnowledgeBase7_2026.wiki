@@ -21,7 +21,7 @@ Small introduction blablabla
 | Davíð Einar Ingólfsson | davidi23 | CLI (Command line interface) |
 | Arnar Karlsson (arnar1234) | arnark25 | Introduction |
 | 6| |  |
-| Óli Viðar Sigurbjörnsson Woods(Olli2881) | olis25 | Networks |
+| Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | Networks |
 | 8| |  |
 | 9| |  |
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | TBA |
