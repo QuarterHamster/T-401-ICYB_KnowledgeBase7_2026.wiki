@@ -31,7 +31,7 @@ Small introduction blablabla
 The documentation tree encompasses group decision protocol, handy templates and an overview of formatting rules we have agreed to.
 In chronological order, it starts with oldest entries, with newest entries at the end.
 
-27th November:
+#### 27th November:
 Davíð, Sindri, X, X, X, X, and Þórunn Eir met up for the first official meeting for the Knowledge Base. 
 The meeting's objective was to draft and agree on a structure for the knowledge base.
 
@@ -53,9 +53,9 @@ The following images were also taken as examples of the tool-notes structure to 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/c5ca7e5a-d2d5-4210-86d5-86facad4608b" />
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/a516163c-5418-4e08-aa81-808f2491af4c" />
 The group voted on them and the one with seperate flags mentioned was decided on.
-3rd December:
+#### 3rd December:
 X, X, X, X, X, X, X, and Þórunn Eir met in room V103(?) to work on the Knowledge Base. 
-10th December:
+#### 10th December:
 Sindri, Tryggvi, Ólli, Þórbergur and Arnar  met in room m110 to work on the Knowledge Base. 
 Sindri got irritated at the organization of the project and drastically changed the structure of the wiki and naming scheme. He first asked the people in the room if somebody would stop him, nobody did. He first changed the names of the pages to not use dates and instead use the lecture number, because GitHub and code editors use Lexicographical ordering. He then created files for all lectures.  
 The wiki now uses this naming scheme:  
@@ -63,7 +63,7 @@ N01 to N14 - Lecture (N)otes
 G01 to G14 - Terminology (G)lossary  
 C01 to C14 - Tools&Commands (C)ompendium  
 L01 to L14 - Online Resources (L)ibrary  
-11th December:  
+#### 11th December:  
 Þórunn questioned splitting the Terminology Glossary in our own discord server, others agreed so Sindri put a Poll wheater to have one page or more. One page won, so Sindri put all non empty glossary entires into the original main file and changed the custom sidebar to reflect that only the template and the single glossary. Sindri did not delete the Glossary entries already there to not destroy github history.  
 The wiki now uses this naming scheme:  
 N01 to N14 - Lecture (N)otes  
