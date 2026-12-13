@@ -26,8 +26,8 @@ Need Certificate Authority key to be able to claim who they are and prevent Man-
 - [Zero-knowledge proof](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#zero-knowledge-proof)
 ## Tools:
 - [LinPEAS](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#linpeas) (Linux Privilege Escalation Awesome Script) 
- [cron](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#cron)
-[gtfobins](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#gtfobins)
+- [cron](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#cron)
+- [gtfobins](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#gtfobins)
 ## Further research:
 - [eMudhra](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L05-Cryptography#the-register--emudhra-private-keys-compromised-october-2026)
 - [Password manager’s master password exception](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L05-Cryptography#research-notes-catching-a-trivial-private-key-at-issuance)
