@@ -25,9 +25,9 @@ Need Certificate Authority key to be able to claim who they are and prevent Man-
 - [Privilege Escalation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#privilege-escalation)
 - [Zero-knowledge proof](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#zero-knowledge-proof)
 ## Tools:
-- LinPEAS (Linux Privilege Escalation Awesome Script)
-- cron
-- gtfobins
+- [LinPEAS](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#linpeas) (Linux Privilege Escalation Awesome Script) 
+ [cron](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#cron)
+[gtfobins](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#gtfobins)
 ## Further research:
 - eMudhra
 - Password manager’s master password exception
