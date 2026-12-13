@@ -526,6 +526,70 @@ The terminology is based on Lecture 7, Lab 7 and the external documentation refe
 
 [Back to N07 Networks](N07-Networks) | [Back to Home](Home)
 
+
+## Web Security
+
+**Definition:** Web security focuses on protecting web applications, users and data against unauthorized access, manipulation and disclosure.
+
+### Terminology
+
+| Term | Definition | Context/Example | Related Concepts | Source |
+|---|---|---|---|---|
+| <a name="api"></a>**API (Application Programming Interface)** | An interface allowing software applications to communicate. | A website requests information from an application server. | HTTP, JSON, BOLA | [MDN API](https://developer.mozilla.org/en-US/docs/Glossary/API) |
+| <a name="attribute-injection"></a>**Attribute Injection** | Untrusted input changes the structure of an HTML attribute. | Unsafe HTML generation introduces unintended attribute content. | HTML, XSS, Output Encoding | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
+| <a name="bola"></a>**BOLA (Broken Object Level Authorization)** | An API fails to verify whether a user may access a requested object. | A user accesses another user's record. | API, IDOR, Authorization | [OWASP API Security](L08-Web-Security#owasp-api-security) |
+| <a name="broken-authentication"></a>**Broken Authentication** | Weaknesses in authentication or session management. | An application accepts an unauthorized authentication token. | Sessions, MFA, Tokens | [OWASP Top 10](L08-Web-Security#owasp-top-10) |
+| <a name="client-side-secret-exposure"></a>**Client-Side Secret Exposure** | Sensitive information is distributed to the client. | Public JavaScript contains a signing secret. | JavaScript, HMAC, Information Disclosure | [OWASP Secrets Management](L08-Web-Security#secrets-management) |
+| <a name="csp"></a>**CSP (Content Security Policy)** | A browser security policy restricting permitted content and scripts. | A website restricts which scripts may execute. | XSS, HTTP Headers | [MDN CSP](L08-Web-Security#csp) |
+| <a name="csrf"></a>**CSRF (Cross-Site Request Forgery)** | An attack causing a browser to perform an unwanted authenticated request. | A logged-in user is induced to submit an unintended request. | Cookies, SameSite, Authentication | [OWASP CSRF Prevention](L08-Web-Security#csrf-prevention) |
+| <a name="dom-xss"></a>**DOM XSS** | XSS caused by unsafe client-side processing of untrusted data. | JavaScript inserts untrusted content into an unsafe HTML location. | JavaScript, DOM, XSS | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
+| <a name="httponly"></a>**HttpOnly** | A cookie attribute preventing direct JavaScript access to the cookie. | A session cookie cannot be read through document.cookie. | Cookies, XSS, Sessions | [MDN Cookies](L08-Web-Security#cookies) |
+| <a name="idor"></a>**IDOR (Insecure Direct Object Reference)** | Unauthorized access to objects through user-controlled identifiers. | A user accesses a record belonging to another account. | BOLA, Authorization, Access Control | [OWASP IDOR Prevention](L08-Web-Security#idor-prevention) |
+| <a name="information-disclosure"></a>**Information Disclosure** | Unintended exposure of sensitive information. | HTML comments reveal confidential information. | Debugging, Source Code, Secrets | [PortSwigger](L08-Web-Security#portswigger) |
+| <a name="insecure-deserialization"></a>**Insecure Deserialization** | Unsafe reconstruction of objects from untrusted serialized data. | An application processes an unsafe serialized object. | Serialization, RCE, Input Validation | [OWASP Deserialization Prevention](L08-Web-Security#deserialization-prevention) |
+| <a name="jwt"></a>**JWT (JSON Web Token)** | A compact format for representing claims between parties. | A signed token contains identity information. | Authentication, JSON, Signatures | [RFC 7519](L08-Web-Security#rfc-7519) |
+| <a name="lfi"></a>**LFI (Local File Inclusion)** | A vulnerability allowing unintended local files to be included by an application. | An application includes a file outside its intended resources. | Path Traversal, File Access | [OWASP WSTG](L08-Web-Security#owasp-wstg) |
+| <a name="mass-assignment"></a>**Mass Assignment** | An application accepts object fields that users should not be permitted to modify. | A profile update incorrectly accepts administrative fields. | API, Authorization, Input Validation | [OWASP Mass Assignment](L08-Web-Security#mass-assignment) |
+| <a name="mfa"></a>**MFA (Multi-Factor Authentication)** | Authentication requiring multiple independent factor types. | A password is combined with a hardware security key. | Authentication, Passkeys | [OWASP MFA](L08-Web-Security#mfa) |
+| <a name="oauth-20"></a>**OAuth 2.0** | A framework for delegated authorization. | An application receives limited access to another service. | OIDC, Access Tokens, PKCE | [RFC 6749](L08-Web-Security#rfc-6749) |
+| <a name="oidc"></a>**OIDC (OpenID Connect)** | An identity layer built on OAuth 2.0. | A website uses an identity provider to authenticate users. | OAuth, SSO, Authentication | [OpenID Connect](L08-Web-Security#openid-connect) |
+| <a name="owasp"></a>**OWASP (Open Worldwide Application Security Project)** | An organization providing application security guidance and educational resources. | Developers use OWASP recommendations to improve security. | Web Security, Vulnerabilities | [OWASP Top 10](L08-Web-Security#owasp-top-10) |
+| <a name="parameterized-queries"></a>**Parameterized Queries** | Database queries separating SQL instructions from input values. | A database driver binds user input to query parameters. | SQL Injection, Databases | [OWASP SQL Injection Prevention](L08-Web-Security#sql-injection-prevention) |
+| <a name="passkeys"></a>**Passkeys** | Authentication credentials based on public-key cryptography. | A user authenticates using a device-protected credential. | WebAuthn, Authentication | [FIDO Alliance](L08-Web-Security#passkeys) |
+| <a name="password-hashing"></a>**Password Hashing** | Protecting stored passwords using suitable password-hashing algorithms. | Argon2id with a unique salt protects a stored password. | Salt, Hashing, Authentication | [OWASP Password Storage](L08-Web-Security#password-storage) |
+| <a name="path-traversal"></a>**Path Traversal** | Accessing files outside an intended directory through unsafe path handling. | A download feature fails to restrict file access. | LFI, File Permissions | [OWASP WSTG](L08-Web-Security#owasp-wstg) |
+| <a name="pkce"></a>**PKCE (Proof Key for Code Exchange)** | An OAuth mechanism protecting authorization code redemption. | A client proves that it initiated an authorization request. | OAuth, OIDC | [RFC 7636](L08-Web-Security#rfc-7636) |
+| <a name="rce"></a>**RCE (Remote Code Execution)** | Unauthorized execution of code on a remote system. | A vulnerable application executes unintended instructions. | Injection, Deserialization | [OWASP Top 10](L08-Web-Security#owasp-top-10) |
+| <a name="reflected-xss"></a>**Reflected XSS** | XSS where untrusted input is immediately returned in a response. | A search page displays input without safe output encoding. | XSS, HTML, Output Encoding | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
+| <a name="robots-txt"></a>**robots.txt** | A public file providing crawling instructions to web robots. | A website asks search engines not to crawl certain paths. | Information Disclosure, Web Crawlers | [RFC 9309](L08-Web-Security#rfc-9309) |
+| <a name="samesite"></a>**SameSite** | A cookie attribute controlling transmission in cross-site contexts. | A browser restricts cookies during certain cross-site requests. | Cookies, CSRF | [MDN Cookies](L08-Web-Security#cookies) |
+| <a name="secure-cookie"></a>**Secure Cookie** | A cookie configured to restrict transmission to secure connections. | A session cookie is transmitted over HTTPS. | TLS, HTTPS, Cookies | [MDN Cookies](L08-Web-Security#cookies) |
+| <a name="serialization"></a>**Serialization** | Converting an object into a format suitable for storage or transmission. | Application data is converted into JSON. | JSON, Deserialization | [OWASP Deserialization Prevention](L08-Web-Security#deserialization-prevention) |
+| <a name="session-cookie"></a>**Session Cookie** | A cookie used to associate requests with an application session. | A website recognizes a previously authenticated user. | Authentication, HttpOnly, SameSite | [OWASP Session Management](L08-Web-Security#session-management) |
+| <a name="sql-injection"></a>**SQL Injection (SQLi)** | A vulnerability where untrusted input changes the meaning of an SQL query. | An unsafe search function returns unintended database records. | Databases, Parameterized Queries | [OWASP SQL Injection Prevention](L08-Web-Security#sql-injection-prevention) |
+| <a name="ssrf"></a>**SSRF (Server-Side Request Forgery)** | A vulnerability allowing untrusted input to influence requests made by a server. | A server contacts an unintended internal resource. | HTTP, Network Isolation, APIs | [OWASP SSRF Prevention](L08-Web-Security#ssrf-prevention) |
+| <a name="sso"></a>**SSO (Single Sign-On)** | Authentication through a shared system used by multiple applications. | One account provides access to several services. | OIDC, Authentication | [OpenID Connect](L08-Web-Security#openid-connect) |
+| <a name="stored-xss"></a>**Stored XSS** | XSS where unsafe content is stored and later displayed to users. | A website displays an improperly handled user comment. | XSS, Databases, Output Encoding | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
+| <a name="token-forgery"></a>**Token Forgery** | Creation or modification of a token that is incorrectly accepted as authentic. | An exposed signing key compromises token integrity. | JWT, HMAC, Authentication | [OWASP Session Management](L08-Web-Security#session-management) |
+| <a name="webauthn"></a>**WebAuthn (Web Authentication)** | A web standard supporting public-key authentication. | A browser uses an authenticator to sign a server challenge. | Passkeys, Public-Key Cryptography | [W3C WebAuthn](L08-Web-Security#webauthn) |
+| <a name="xss"></a>**XSS (Cross-Site Scripting)** | A vulnerability allowing unintended scripts to execute in a user's browser. | Unsafe handling of user input introduces executable browser content. | Stored XSS, Reflected XSS, CSP | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
+
+### Course sources
+
+- [Lecture 08 – Web Security](N08-Web-Security)
+- [Lab 8 – The Glass House](N08-Web-Security#lab-8--the-glass-house)
+- [C08 Web Security – Tools & Commands](C08-Web-Security)
+- [L08 Web Security – Online Resources](L08-Web-Security)
+
+The terminology is based on Web Security course material, Lab 8 and the public documentation referenced in the table.
+
+All examples use public information or anonymized descriptions.
+
+---
+
+[Back to N08 Web Security](N08-Web-Security) | [Back to Home](Home)
+
+
 ## AI Security
 
 ### Prompts injection
