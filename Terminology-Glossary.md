@@ -783,6 +783,75 @@
 - **Related Concepts:** Encryption, Authentication, Tunnelling.
 - **Source:** [NIST VPN Guidelines](https://csrc.nist.gov/pubs/sp/800/77/r1/final)
 
+<a name="arp"></a>
+### ARP (Address Resolution Protocol)
+- **Definition:** Maps IPv4 addresses to MAC addresses on a local network.
+- **Context/Example:** A computer discovers the MAC address of its router.
+- **Related Concepts:** IP, MAC Address, ARP Poisoning.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 19.
+
+<a name="arp-poisoning"></a>
+### ARP Poisoning
+- **Definition:** Sending false ARP information to redirect local network traffic.
+- **Context/Example:** An attacker impersonates the default gateway.
+- **Related Concepts:** ARP, MITM, Dynamic ARP Inspection.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 20.
+
+<a name="mac-flooding"></a>
+### MAC Flooding
+- **Definition:** Overloading a switch's MAC address table with fake addresses.
+- **Context/Example:** A vulnerable switch may begin flooding traffic to multiple ports.
+- **Related Concepts:** Switch, MAC Address, Port Security.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 20.
+
+<a name="rogue-access-point"></a>
+### Rogue Access Point
+- **Definition:** An unauthorized wireless access point.
+- **Context/Example:** A fake public Wi-Fi network collects user information.
+- **Related Concepts:** Wi-Fi, MITM, Phishing.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 22.
+
+<a name="deauthentication"></a>
+### Deauthentication
+- **Definition:** An attack that disconnects wireless devices from an access point using forged management frames.
+- **Context/Example:** A user's Wi-Fi connection is repeatedly interrupted.
+- **Related Concepts:** Wi-Fi, DoS, Jamming.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 23.
+
+<a name="badusb"></a>
+### BadUSB
+- **Definition:** A malicious USB device that impersonates another type of device.
+- **Context/Example:** A USB drive behaves like a keyboard and enters unwanted commands.
+- **Related Concepts:** USB, Physical Security, Device Trust.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 24.
+
+<a name="802-1x"></a>
+### 802.1X
+- **Definition:** A standard for authenticating devices or users before granting network access.
+- **Context/Example:** A network switch requires authentication before allowing a connection.
+- **Related Concepts:** Authentication, Access Control, Network Security.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 25.
+
+<a name="dynamic-arp-inspection"></a>
+### Dynamic ARP Inspection
+- **Definition:** A switch security feature that validates ARP messages.
+- **Context/Example:** A switch rejects fraudulent ARP replies.
+- **Related Concepts:** ARP, ARP Poisoning, Switch.
+- **Source:** Lecture 07: Computer Networks Part 1, slide 25.
+
+<a name="longest-prefix-match"></a>
+### Longest Prefix Match
+- **Definition:** A routing rule that selects the most specific matching network prefix.
+- **Context/Example:** A matching /24 route is preferred over a /8 route.
+- **Related Concepts:** CIDR, Routing, BGP.
+- **Source:** Lecture 07: Computer Networks Part 2, slide 16.
+
+<a name="syn-cookies"></a>
+### SYN Cookies
+- **Definition:** A defence against SYN flooding that avoids storing connection state until the handshake is completed.
+- **Context/Example:** A server continues accepting legitimate connections during a SYN flood.
+- **Related Concepts:** TCP, SYN Flood, DoS.
+- **Source:** Lecture 07: Computer Networks Part 2, slide 22.
 
 ## Web Security
 
@@ -1051,6 +1120,48 @@
 - **Context/Example:** Unsafe handling of user input introduces executable browser content.
 - **Related Concepts:** Stored XSS, Reflected XSS, CSP.
 - **Source:** [OWASP XSS Prevention](L08-Web-Security#xss-prevention), Lab 8.
+
+<a name="context-aware-encoding"></a>
+### Context-Aware Encoding
+- **Definition:** Encoding untrusted data according to where it appears in a web page.
+- **Context/Example:** HTML special characters are displayed as text instead of executable code.
+- **Related Concepts:** XSS, HTML, Output Encoding.
+- **Source:** Lecture 08: Web Security, slide 17.
+
+<a name="bearer-token"></a>
+### Bearer Token
+- **Definition:** A token that grants access to whoever possesses it.
+- **Context/Example:** An application uses an access token to request protected API resources.
+- **Related Concepts:** OAuth, JWT, Authentication.
+- **Source:** Lecture 08: Web Security, slide 23.
+
+<a name="oauth-scope"></a>
+### OAuth Scope
+- **Definition:** Defines the permissions granted to an application through OAuth.
+- **Context/Example:** An application receives permission to read files but not delete them.
+- **Related Concepts:** OAuth, Authorization, Least Privilege.
+- **Source:** Lecture 08: Web Security, slide 20.
+
+<a name="consent-phishing"></a>
+### Consent Phishing
+- **Definition:** Tricking a user into granting permissions to a malicious application.
+- **Context/Example:** A user approves an application that requests access to their files.
+- **Related Concepts:** OAuth, Phishing, Consent.
+- **Source:** Lecture 08: Web Security, slide 22.
+
+<a name="sender-constrained-token"></a>
+### Sender-Constrained Token
+- **Definition:** An access token bound to a particular client or cryptographic key.
+- **Context/Example:** A stolen token cannot be used without proving possession of the associated key.
+- **Related Concepts:** OAuth, Bearer Token, Cryptography.
+- **Source:** Lecture 08: Web Security, slide 23.
+
+<a name="security-by-obscurity"></a>
+### Security by Obscurity
+- **Definition:** Relying on hiding information instead of implementing proper security controls.
+- **Context/Example:** Hiding an administrative URL without requiring authorization.
+- **Related Concepts:** Access Control, Attack Surface, robots.txt.
+- **Source:** Lecture 08: Web Security, slide 26.
 
 ## AI Security
 
