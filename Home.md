@@ -33,7 +33,7 @@ The documentation tree encompasses group decision protocol, handy templates and 
 In chronological order, it starts with oldest entries, with newest entries at the end.
 
 27th November:
-Davíð, X, X, X, X, X, and Þórunn Eir met up for the first official meeting for the Knowledge Base. 
+Davíð, Sindri, X, X, X, X, and Þórunn Eir met up for the first official meeting for the Knowledge Base. 
 The meeting's objective was to draft and agree on a structure for the knowledge base.
 
 The whiteboard layout shows the rough Knowledge Base wiki structure drafted in the meeting:
@@ -65,7 +65,7 @@ G01 to G14 - Terminology (G)lossary
 C01 to C14 - Tools&Commands (C)ompendium  
 L01 to L14 - Online Resources (L)ibrary  
 11th December:  
-Þórunn questioned splitting the Terminology Glossary in our own discord server, others agreed so Sindri put a Poll wheater to have one page or more. One page won, so Sindri put all non empty glossary entires into the original main file and changed the custom sidebar to reflect that only the template and the single glossary. Sindri did not delete the Glossary entries already there to not destroy github history.
+Þórunn questioned splitting the Terminology Glossary in our own discord server, others agreed so Sindri put a Poll wheater to have one page or more. One page won, so Sindri put all non empty glossary entires into the original main file and changed the custom sidebar to reflect that only the template and the single glossary. Sindri did not delete the Glossary entries already there to not destroy github history.  
 The wiki now uses this naming scheme:  
 N01 to N14 - Lecture (N)otes  
 Single page - Terminology Glossary  
