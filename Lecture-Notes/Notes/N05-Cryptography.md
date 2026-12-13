@@ -10,20 +10,20 @@ Need Certificate Authority key to be able to claim who they are and prevent Man-
 
 
 ## Terminology/Concepts:
-- Certificate Authority
-- Cryptographic
+- [Certificate Authority](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#certificate-authority)
+- [Cryptographic](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#cryptographic)
 - [Chain of trust](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#chain-of-trust)
 - [Encryption](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#encryption)
-- Hash
-- Man-In-The-Middle Attack
-- Message Authentication Code
-- Non-repudiation
+- [Hash](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#hash)
+- [Man-In-The-Middle Attack](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#man-in-the-middle-attack)
+- [Message Authentication Code](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#message-authentication-code)
+- [Non-repudiation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#non-repudiation)
 - [Random Number Generator](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#random-number-generator)
-- Replay attacks
-- Rainbow table
-- Signature
-- Privilege Escalation
-- Zero-knowledge proof
+- [Replay attacks](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#replay-attacks)
+- [Rainbow table](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#rainbow-table)
+- [Signature](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#signature)
+- [Privilege Escalation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#privilege-escalation)
+- [Zero-knowledge proof](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#zero-knowledge-proof)
 ## Tools:
 - LinPEAS (Linux Privilege Escalation Awesome Script)
 - cron

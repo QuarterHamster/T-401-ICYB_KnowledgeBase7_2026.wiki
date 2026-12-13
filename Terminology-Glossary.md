@@ -409,39 +409,117 @@
 ## Cryptography
 - **Definition:** The practice and study of techniques for secure communication in the presence of adversarial behavior.
 
-### Hashing
+### Certificate Authority
+- **Definition:** A trusted third party that issues digital certificates to verify the identity of entities in a network.
+- **Context/Example:** Certificate Authorities are used in SSL/TLS certificates to establish secure connections between web servers and clients.
+- **Related Concepts:** Public Key Infrastructure (PKI), Digital Certificates, Public Key Cryptography.
+- **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Certificate_authority)
 
+### Chain of Trust
+- **Definition:** A chain of trust is established by validating each component of hardware and software from the end entity up to a trusted root (such as a root certificate authority or hardware root of trust). It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility.
+- **Context/Example:** During secure boot or TLS certificate validation, each stage verifies the digital signature of the next component before loading it, ending at a pre-trusted root anchor stored in firmware or a browser trust store.
+- **Related Concepts:** Root of Trust, Public Key Infrastructure (PKI), Digital Signature, Certificate Authority, Secure Boot.
+- **Source:** Lecture 05: Cryptography; NIST SP 800-193.
+
+### Cryptographic
+- **Definition:** The practice of protecting information by converting it into a form that is unreadable without a specific key or algorithm.
+- **Context/Example:** Cryptography is used to secure data transmission over the internet, such as in SSL/TLS protocols.
+- **Related Concepts:** Encryption, Decryption, Public Key Cryptography, Symmetric Key Cryptography.
+- **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Cryptography)
+
+### Encryption
+- **Definition:** The process of transforming information in a way that, ideally, only authorized parties can decode. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext. Encryption does not itself prevent interference but denies the intelligible content to a would-be interceptor.
+- **Context/Example:** An HTTPS web session encrypts user credentials and session cookies in transit so an eavesdropper on a public Wi-Fi network sees only ciphertext rather than readable text.
+- **Related Concepts:**
+  - **Symmetric encryption:** The encryption and decryption keys are the same.
+  - **Asymmetric encryption:** The encryption key is published for anyone to use and encrypt messages. However, only the receiving party has access to the decryption key that enables messages to be read.
+- **Source:** Lecture 05: Cryptography.
+
+### Hash
+- **Definition:** The fixed-length output (also called a message digest) produced by applying a hash function to input data of arbitrary size. A cryptographic hash is deterministic for a given input and algorithm, resists reverse computation, and exhibits the avalanche effect so minor input changes produce a very different digest.
+- **Context/Example:** Software maintainers publish a SHA-256 hash alongside a downloadable installer so users can verify the downloaded file was not corrupted or tampered with.
+- **Related Concepts:** Hashing, SHA-256, Message Digest, Collision Resistance, Avalanche Effect.
+- **Source:** Lecture 05: Cryptography.
+
+### Hashing
 - **Definition:** The process of applying a hash function to input data to produce a value known as a hash or digest. Cryptographic hash functions produce fixed-length outputs regardless of the size of the input. The same input always produces the same hash when using the same hash function, while even a small modification to the input will typically produce a significantly different output. Unlike encryption, cryptographic hashing is designed to be a one-way process.
 - **Context/Example:** A system administrator can calculate and store the hash of an important configuration file. If the file is later modified, its newly calculated hash will almost certainly differ from the original hash, indicating that the integrity of the file has changed.
 - **Related Concepts:** SHA-256, Data Integrity, Cryptography, Hash Collision, One-Way Function.
 - **Source:** Lab 3: Command Line Utilities; Lecture 05: Cryptography.
 
-### SHA-256
+### Man-In-The-Middle Attack
+- **Definition:** An active attack in which an adversary secretly intercepts, relays, and potentially alters communications between two parties who believe they are communicating directly with each other.
+- **Context/Example:** On an unauthenticated or rogue Wi-Fi access point, an attacker positions themselves between a client and a server to capture session data or downgrade connections if certificate validation is bypassed.
+- **Related Concepts:** TLS/SSL, Certificate Authority, Authentication, Spoofing, Replay Attacks.
+- **Source:** OWASP / Standard Network Security Reference.
 
-- **Definition:** Secure Hash Algorithm 256-bit (SHA-256) is a cryptographic hash function belonging to the SHA-2 family. It converts input data of any supported size into a fixed-length hash value consisting of 256 bits, commonly represented using 64 hexadecimal characters. SHA-256 is designed to make recovering the original input from its hash or finding two different inputs with the same hash computationally infeasible.
-- **Context/Example:** Using sha256sum file.txt calculates the SHA-256 hash of a file. The resulting hash can be compared against a previously calculated or trusted hash to determine whether the file has been modified.
-- **Related Concepts:** Hashing, SHA-2, Data Integrity, Collision Resistance, Cryptography.
-- **Source:** Lecture 05: Cryptography.
+### Message Authentication Code
+- **Definition:** A short piece of information (authentication tag) generated using a secret key and input data to verify both data integrity and authenticity for parties that share the secret key. Unlike a plain cryptographic hash, a MAC requires knowledge of the secret key to generate or verify.
+- **Context/Example:** An API client and server share a secret key and compute an HMAC (Hash-based Message Authentication Code) over a request payload and timestamp so the receiver can confirm the message was not altered and came from a key holder.
+- **Related Concepts:** HMAC, Symmetric Cryptography, Data Integrity, Authentication, Signature.
+- **Source:** FIPS 198-1 (HMAC) / Standard Cryptography Reference.
 
+### Nonce
+- **Definition:** A "number used once" — an arbitrary or counter-based value included in a cryptographic protocol or authentication exchange so an old message cannot be reused.
+- **Context/Example:** A server issues a random nonce during a challenge-response login flow so an attacker who captures the response cannot replay it in a future session.
+- **Related Concepts:** Replay Attacks, Initialization Vector (IV), Challenge-Response Authentication, Random Number Generator.
+- **Source:** Standard Cryptography Reference.
 
-### Chain of Trust
-- **Definition:** A chain of trust is established by validating each component of hardware and software from the end entity up to the root certificate. It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility. 
-### Encryption
-- **Definition:** The process of transforming information in a way that, ideally, only authorized parties can decode. This process converts the original representation of the information, known as plaintext, into an alternative form known as ciphertext. Encryption does not itself prevent interference but denies the intelligible content to a would-be interceptor.
-- **Context/Example:** 
-- **Related Concepts:**
-  - **Symmetric encryption**: The encryption and decryption keys are the same
-  - **Asymmetric encryption**: The encryption key is published for anyone to use and encrypt messages. However, only the receiving party has access to the decryption key that enables messages to be read.
-- **Source:** 
-  - Lecture 05: Cryptography.
+### Non-repudiation
+- **Definition:** A security property providing proof of origin and integrity of data so that a sender cannot credibly deny having sent a message or performed an action, and a recipient cannot deny receiving it.
+- **Context/Example:** When a user signs a financial transaction or contract using their private cryptographic key, non-repudiation ensures they cannot later claim they did not authorize it, because only that private key could have produced a valid signature verifiable with the matching public key.
+- **Related Concepts:** Signature, Asymmetric Encryption, Public Key Infrastructure (PKI), Accountability, Auditing.
+- **Source:** ISO/IEC 27000 / Standard Information Security Reference.
+
+### Pepper
+- **Definition:** A secret, system-wide value appended to a password (often alongside a per-user salt) before hashing so that an attacker who compromises only the password database still lacks the pepper stored separately in configuration or a hardware security module.
+- **Context/Example:** An application hashes `password + salt + pepper` using Argon2 or bcrypt and stores the pepper in an environment secret or KMS rather than in the user table.
+- **Related Concepts:** Salt, Hashing, Password Storage, Key Management.
+- **Source:** OWASP Password Storage Cheat Sheet.
+
+### Privilege Escalation
+- **Definition:** A type of attack or flaw in which a user or process gains higher access permissions or capabilities than originally intended or authorized on a system. Vertical privilege escalation elevates access to a higher role (such as standard user to administrator/root), while horizontal privilege escalation accesses resources belonging to another peer user at the same privilege level.
+- **Context/Example:** A low-privilege local user exploits a misconfigured setuid binary or unpatched kernel vulnerability to spawn a root shell with full administrative control over the host.
+- **Related Concepts:** Least Privilege, Access Control, Vulnerability Exploitation, Sandboxing.
+- **Source:** NIST / OWASP Security Reference.
+
 ### Random Number Generator
 - **Definition:** A device or algorithm that generates a sequence of numbers that appear random.
-- **Context/Example:** 
-- **Related Concepts:** 
-  - **Pseudo Random Number Generator (PRNG)**: A deterministic algorithm that generates a sequence of numbers that appear random.
-  - **Cryptographically Secure Pseudo Random Number Generator (CSPRNG)**: A PRNG that is designed to be unpredictable and secure. Uses external entropy sources to enhance unpredictability.
-- **Source:** 
-    - Lecture 05: Cryptography.
+- **Context/Example:** Generating session tokens, encryption keys, or nonces requires a CSPRNG seeded with sufficient entropy so attackers cannot guess future or past keys.
+- **Related Concepts:**
+  - **Pseudo Random Number Generator (PRNG):** A deterministic algorithm that generates a sequence of numbers that appear random.
+  - **Cryptographically Secure Pseudo Random Number Generator (CSPRNG):** A PRNG that is designed to be unpredictable and secure. Uses external entropy sources to enhance unpredictability.
+- **Source:** Lecture 05: Cryptography.
+
+### Replay Attacks
+- **Definition:** A network attack in which an adversary captures valid transmitted data or authentication messages and re-transmits them later to trick the receiver into repeating an action or granting unauthorized access.
+- **Context/Example:** An attacker records a valid authentication token or payment request and replays it later; protocols counter this using timestamps, sequence numbers, or single-use nonces.
+- **Related Concepts:** Nonce, Timestamp, Man-In-The-Middle Attack, Authentication, Session Security.
+- **Source:** Standard Network Security Reference.
+
+### Salt
+- **Definition:** Random data generated per input (such as per user password) and combined with the input before hashing so identical inputs produce different hashes and precomputed lookup attacks are defeated.
+- **Context/Example:** Two users who both choose `Password123` get distinct random salts, resulting in different stored password hashes even if two users share the same password.
+- **Related Concepts:** Pepper, Hashing, Password Storage, Random Number Generator.
+- **Source:** OWASP Password Storage Cheat Sheet.
+
+### SHA-256
+- **Definition:** Secure Hash Algorithm 256-bit (SHA-256) is a cryptographic hash function belonging to the SHA-2 family. It converts input data of any supported size into a fixed-length hash value consisting of 256 bits, commonly represented using 64 hexadecimal characters. SHA-256 is designed to make recovering the original input from its hash or finding two different inputs with the same hash computationally infeasible.
+- **Context/Example:** Using `sha256sum file.txt` calculates the SHA-256 hash of a file. The resulting hash can be compared against a previously calculated or trusted hash to determine whether the file has been modified.
+- **Related Concepts:** Hashing, Hash, Data Integrity, Collision Resistance, Cryptographic.
+- **Source:** Lecture 05: Cryptography.
+
+### Signature
+- **Definition:** In cryptography (a digital signature), a mathematical scheme using asymmetric cryptography where a sender signs data with a private key so any recipient with the corresponding public key can verify authenticity, integrity, and non-repudiation.
+- **Context/Example:** A software vendor signs a release package with its private signing key, and the operating system verifies the signature using the vendor's public key before allowing installation.
+- **Related Concepts:** Asymmetric Encryption, Public Key Infrastructure (PKI), Non-repudiation, Hash, Certificate Authority.
+- **Source:** FIPS 186 / Lecture 05: Cryptography.
+
+### Zero-Knowledge Proof
+- **Definition:** A cryptographic protocol in which one party (the prover) can convince another party (the verifier) that a statement is true without revealing any information beyond the validity of the statement itself. Zero-knowledge proofs satisfy completeness, soundness, and zero-knowledge properties.
+- **Context/Example:** A user proves they know a secret access code or meet an age threshold without revealing the secret value itself to the verifying service.
+- **Related Concepts:** Authentication, Privacy, Completeness, Soundness.
+- **Source:** Lecture 05: Cryptography.
 ### Rootkit
 - **Definition:** 
     Malware that operates with high privileges (root / kernel mode)
