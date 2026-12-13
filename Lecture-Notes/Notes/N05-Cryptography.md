@@ -29,10 +29,10 @@ Need Certificate Authority key to be able to claim who they are and prevent Man-
  [cron](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#cron)
 [gtfobins](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C05-Cryptography#gtfobins)
 ## Further research:
-- eMudhra
-- Password manager’s master password exception
-- Post-quantum key exchange
-- Server’s key life cycle
+- [eMudhra](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L05-Cryptography#the-register--emudhra-private-keys-compromised-october-2026)
+- [Password manager’s master password exception](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L05-Cryptography#research-notes-catching-a-trivial-private-key-at-issuance)
+- [Post-quantum key exchange](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L05-Cryptography#nist--transition-to-post-quantum-cryptography-standards-nist-ir-8547--fips-203)
+- [Server’s key life cycle](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/L05-Cryptography#nist-sp-800-57--recommendation-for-key-management--ephemeral-keys)
 
 
 
