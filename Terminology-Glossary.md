@@ -460,135 +460,597 @@
 
 ## Networks
 
-**Definition:** Computer networks are interconnected devices that communicate and exchange information using established protocols. Network security focuses on protecting these communications, devices and resources against unauthorized access, manipulation and disruption.
+<a name="bgp"></a>
+### BGP (Border Gateway Protocol)
+- **Definition:** A protocol used to exchange routing information between networks.
+- **Context/Example:** Internet providers announce reachable IP address ranges.
+- **Related Concepts:** Routing, RPKI, BGP Hijacking.
+- **Source:** [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271)
 
-### Terminology
+<a name="bgp-hijacking"></a>
+### BGP Hijacking
+- **Definition:** Unauthorized routing announcements that redirect network traffic.
+- **Context/Example:** Traffic is redirected through an unintended network.
+- **Related Concepts:** BGP, RPKI, Routing.
+- **Source:** [RFC 4272](https://www.rfc-editor.org/rfc/rfc4272)
 
-| Term | Definition | Context/Example | Related Concepts | Source |
-|---|---|---|---|---|
-| <a name="bgp"></a>**BGP (Border Gateway Protocol)** | A routing protocol used to exchange routing information between autonomous systems. | Internet service providers announce reachable IP address ranges. | Routing, Autonomous Systems, RPKI, BGP Hijacking | [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271) |
-| <a name="bgp-hijacking"></a>**BGP Hijacking** | An unauthorized routing announcement that can redirect Internet traffic. | Traffic intended for a legitimate organization may be redirected through another network. | BGP, RPKI, Routing | [RFC 4272](https://www.rfc-editor.org/rfc/rfc4272) |
-| <a name="cgnat"></a>**CGNAT (Carrier-Grade Network Address Translation)** | NAT performed by an Internet service provider to share public IPv4 addresses among multiple customers. | Multiple households may share the same public IPv4 address. | NAT, IPv4, Routing | [RFC 6888](https://www.rfc-editor.org/rfc/rfc6888) |
-| <a name="cidr"></a>**CIDR (Classless Inter-Domain Routing)** | A method of representing IP address ranges using network prefixes. | A `/24` IPv4 network contains 256 addresses. | IP, IPv4, Subnetting, Routing | [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632) |
-| <a name="dhcp"></a>**DHCP (Dynamic Host Configuration Protocol)** | Automatically assigns IP addresses and other network settings to devices. | A laptop receives an IP address, default gateway and DNS configuration when joining a network. | IP, DNS, Rogue DHCP | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131) |
-| <a name="dkim"></a>**DKIM (DomainKeys Identified Mail)** | An email authentication mechanism that uses digital signatures to verify signed message content and the signing domain. | A receiving server verifies an email signature using a public key published in DNS. | SMTP, DNS, SPF, DMARC | [RFC 6376](https://www.rfc-editor.org/rfc/rfc6376) |
-| <a name="dmarc"></a>**DMARC (Domain-based Message Authentication, Reporting and Conformance)** | An email authentication policy that uses SPF and DKIM alignment to help prevent domain impersonation. | A domain owner publishes a policy for handling messages that fail DMARC validation. | SPF, DKIM, DNS, SMTP | [RFC 7489](https://www.rfc-editor.org/rfc/rfc7489) |
-| <a name="dns"></a>**DNS (Domain Name System)** | A distributed naming system that resolves domain names into network information. | A browser uses DNS to determine the IP address associated with a website. | IP, DNSSEC, DNS Cache Poisoning | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034) |
-| <a name="dns-cache-poisoning"></a>**DNS Cache Poisoning** | An attack that inserts false DNS information into a resolver's cache. | A legitimate domain name may resolve to an unintended server. | DNS, DNSSEC, IP Spoofing | [RFC 5452](https://www.rfc-editor.org/rfc/rfc5452) |
-| <a name="dnssec"></a>**DNSSEC (Domain Name System Security Extensions)** | Uses digital signatures to verify the authenticity and integrity of DNS information. | A validating resolver can detect forged DNS records. DNSSEC does not encrypt DNS queries. | DNS, Digital Signatures, Data Integrity | [RFC 4033](https://www.rfc-editor.org/rfc/rfc4033) |
-| <a name="firewall"></a>**Firewall** | A security mechanism that controls network traffic according to predefined rules. | A firewall blocks unauthorized incoming connections while allowing legitimate traffic. | Access Control, TCP, UDP | [NIST SP 800-41 Rev. 1](https://csrc.nist.gov/pubs/sp/800/41/r1/final) |
-| <a name="ftp"></a>**FTP (File Transfer Protocol)** | A protocol used to transfer files between networked devices. Traditional FTP is not encrypted by default. | FTP was one of the services investigated during Lab 7. | SFTP, SSH, Authentication | [RFC 959](https://www.rfc-editor.org/rfc/rfc959) |
-| <a name="hsts"></a>**HSTS (HTTP Strict Transport Security)** | A web security mechanism that instructs browsers to communicate with a website using HTTPS. | A browser upgrades HTTP requests to HTTPS for a known HSTS host. | HTTP, HTTPS, TLS, MITM | [RFC 6797](https://www.rfc-editor.org/rfc/rfc6797) |
-| <a name="http"></a><a name="http-and-https"></a>**HTTP (Hypertext Transfer Protocol)** | An application-layer protocol used to exchange information between clients and servers. | A browser sends an HTTP request to retrieve a web page. | HTTPS, TLS, Web Servers | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
-| <a name="https"></a>**HTTPS (Hypertext Transfer Protocol Secure)** | HTTP communication protected using TLS. | HTTPS protects credentials and other sensitive information exchanged with a website. | HTTP, TLS, Encryption, Digital Certificates | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) |
-| <a name="imap"></a>**IMAP (Internet Message Access Protocol)** | A protocol used to access and manage email stored on a mail server. | A user synchronizes email across multiple devices. | SMTP, POP3, TLS | [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051) |
-| <a name="iot"></a>**IoT (Internet of Things)** | Network-connected physical devices that collect, exchange or process information. | Smart cameras, sensors and smart-home hubs communicate over a network. | MQTT, Network Security, Authentication | [Lab 7 – The Inside Job](N07-Networks#lab-7--network-scanning) |
-| <a name="ip"></a>**IP (Internet Protocol)** | A network-layer protocol responsible for addressing and delivering packets between networks. | Routers use destination IP addresses to forward packets. | IPv4, CIDR, Routing, NAT | [RFC 791](https://www.rfc-editor.org/rfc/rfc791) |
-| <a name="ip-spoofing"></a>**IP Spoofing** | Falsifying the source IP address of a network packet. | An attacker may use a forged source address to disguise the origin of network traffic. | IP, UDP Amplification, Source Address Filtering | [RFC 2827](https://www.rfc-editor.org/rfc/rfc2827) |
-| <a name="ipv4"></a>**IPv4 (Internet Protocol Version 4)** | A version of IP that uses 32-bit addresses. | `192.0.2.1` is an IPv4 address reserved for documentation. | IP, CIDR, NAT, Subnetting | [RFC 791](https://www.rfc-editor.org/rfc/rfc791), [RFC 5737](https://www.rfc-editor.org/rfc/rfc5737) |
-| <a name="mac-address"></a>**MAC (Media Access Control) Address** | A link-layer address used to identify a network interface. | Ethernet uses MAC addresses to deliver frames within a local network. | Ethernet, Link Layer, IP | [Lecture 07 – Computer Networks](L07-Networks#lecture-7) |
-| <a name="mitm"></a>**Man-in-the-Middle Attack (MITM)** | An attack that intercepts or potentially modifies communication between two parties. | An attacker may attempt to observe unprotected communication between a client and server. | TLS, HTTPS, Authentication, Data Integrity | [RFC 4949](https://www.rfc-editor.org/rfc/rfc4949) |
-| <a name="mqtt"></a>**MQTT** | A lightweight publish-subscribe messaging protocol commonly used by IoT devices. | A smart-home sensor publishes measurements to an MQTT broker. | MQTT Security, IoT, Publish-Subscribe | [Mosquitto Documentation](https://mosquitto.org/documentation/) |
-| <a name="mqtt-security"></a>**MQTT Security** | Security measures for MQTT systems, including authentication, access controls and encryption. | A broker can restrict which topics individual clients are allowed to access. | MQTT, TLS, Authentication, Access Control | [Mosquitto Documentation](https://mosquitto.org/documentation/) |
-| <a name="nas"></a>**NAS (Network-Attached Storage)** | A storage device that provides file access over a network. | A household uses a NAS to share files between computers. | SMB, FTP, File Sharing | [Lab 7 – The Inside Job](N07-Networks#lab-7--network-scanning) |
-| <a name="nat"></a>**NAT (Network Address Translation)** | Translates IP addresses between networks. A common form also translates port numbers. | Multiple devices on a private network share a public IPv4 address. | IPv4, Routing, Private Networks, Ports | [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022) |
-| <a name="nat-pmp"></a>**NAT-PMP (NAT Port Mapping Protocol)** | A protocol that allows applications to request automatic port mappings from a compatible NAT gateway. | An application requests an inbound port mapping from a router. | NAT, UPnP, Port Forwarding | [RFC 6886](https://www.rfc-editor.org/rfc/rfc6886) |
-| <a name="network-scanning"></a>**Network Scanning** | The process of identifying active hosts, open ports and available network services. | Nmap was used to discover six active hosts during Lab 7. | Nmap, Host Discovery, Port Scanning, Service Enumeration | [Nmap Documentation](https://nmap.org/docs.html) |
-| <a name="pop3"></a>**POP3 (Post Office Protocol Version 3)** | A protocol used to retrieve email from a mail server. | An email client downloads messages from a mailbox. | SMTP, IMAP, TLS | [RFC 1939](https://www.rfc-editor.org/rfc/rfc1939) |
-| <a name="rogue-dhcp"></a>**Rogue DHCP** | An unauthorized DHCP server that provides network configuration to devices. | A device may receive an incorrect default gateway or DNS server address. | DHCP, DNS, MITM, DHCP Snooping | [RFC 3118](https://www.rfc-editor.org/rfc/rfc3118) |
-| <a name="rpki"></a>**RPKI (Resource Public Key Infrastructure)** | Helps verify which autonomous systems are authorized to originate specific IP address prefixes. | Network operators can identify unauthorized BGP route origins. RPKI does not validate the entire routing path. | BGP, BGP Hijacking, Digital Signatures | [RFC 6480](https://www.rfc-editor.org/rfc/rfc6480) |
-| <a name="rtsp"></a>**RTSP (Real-Time Streaming Protocol)** | An application-layer protocol used to control streaming media sessions. | A network security camera may use RTSP to provide access to a video stream. | TCP, UDP, IoT | [RFC 7826](https://www.rfc-editor.org/rfc/rfc7826) |
-| <a name="sftp"></a>**SFTP (SSH File Transfer Protocol)** | A file transfer protocol that operates over an SSH connection. | A user securely transfers files to a remote server. | SSH, FTP, Encryption | [OpenSSH SFTP Manual](https://man.openbsd.org/sftp) |
-| <a name="smb"></a>**SMB (Server Message Block)** | A protocol used to share files, folders, printers and other network resources. | A NAS can provide shared directories to authorized users. | NAS, File Sharing, Authentication | [Microsoft SMB Documentation](https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview) |
-| <a name="smtp"></a>**SMTP (Simple Mail Transfer Protocol)** | An application-layer protocol used to transfer email between mail systems. | A mail server uses SMTP to deliver outgoing email. | Email, TCP, TLS | [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321) |
-| <a name="spf"></a>**SPF (Sender Policy Framework)** | An email authentication mechanism that identifies servers authorized to send email for a domain. | A receiving mail server checks the sending server against the domain's SPF policy. | SMTP, DNS, DKIM, DMARC | [RFC 7208](https://www.rfc-editor.org/rfc/rfc7208) |
-| <a name="ssh"></a>**SSH (Secure Shell)** | A protocol providing encrypted remote access and secure network communication. | SSH was used to connect to the university jump host during Lab 7. | Encryption, Authentication, SFTP | [RFC 4251](https://www.rfc-editor.org/rfc/rfc4251) |
-| <a name="syn-flood"></a>**SYN Flood** | A denial-of-service attack that creates large numbers of incomplete TCP connections. | A server may become unable to accept legitimate connections because its resources are exhausted. | TCP, Three-Way Handshake, SYN Cookies | [RFC 4987](https://www.rfc-editor.org/rfc/rfc4987) |
-| <a name="tcp"></a>**TCP (Transmission Control Protocol)** | A connection-oriented transport protocol providing reliable and ordered data delivery. | TCP establishes connections using a three-way handshake and retransmits missing data. | UDP, SYN Flood, Ports | [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293) |
-| <a name="telnet"></a>**Telnet** | A protocol providing text-based remote communication without encryption by default. | A user connects to a legacy network service through a terminal. | SSH, TCP, Authentication | [RFC 854](https://www.rfc-editor.org/rfc/rfc854) |
-| <a name="tls"></a>**TLS (Transport Layer Security)** | A cryptographic protocol providing confidentiality, integrity and authentication for network communication. | HTTPS uses TLS to protect information exchanged between browsers and web servers. | HTTPS, Encryption, Digital Certificates | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) |
-| <a name="tor"></a>**Tor** | A privacy network that routes traffic through multiple relays using layered encryption. | Tor helps reduce the ability of individual network observers to associate users with their destinations. | Onion Routing, Privacy, Encryption, VPN | [Tor Project](https://www.torproject.org/) |
-| <a name="udp"></a>**UDP (User Datagram Protocol)** | A connectionless transport protocol without guaranteed delivery or ordering. | UDP is commonly used for low-latency applications such as real-time communication. | TCP, DNS, Ports, UDP Amplification | [RFC 768](https://www.rfc-editor.org/rfc/rfc768) |
-| <a name="udp-amplification"></a>**UDP Amplification** | A denial-of-service technique involving spoofed UDP requests and larger responses directed toward a victim. | A victim receives increased volumes of unwanted network traffic. | UDP, IP Spoofing, Denial of Service | [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732) |
-| <a name="upnp"></a>**UPnP (Universal Plug and Play)** | A collection of protocols that allows devices to discover and communicate with each other automatically. | An application can request automatic port forwarding from a compatible router. | NAT, Port Forwarding, IoT | [Lecture 07 – Computer Networks](L07-Networks#lecture-7) |
-| <a name="vpn"></a>**VPN (Virtual Private Network)** | A mechanism that creates a protected logical connection across another network. | A student uses a VPN to securely access university network resources remotely. | Encryption, Authentication, Tunnelling | [NIST SP 800-77 Rev. 1](https://csrc.nist.gov/pubs/sp/800/77/r1/final) |
+<a name="cgnat"></a>
+### CGNAT (Carrier-Grade Network Address Translation)
+- **Definition:** NAT performed by an internet service provider.
+- **Context/Example:** Multiple households share one public IPv4 address.
+- **Related Concepts:** NAT, IPv4.
+- **Source:** [RFC 6888](https://www.rfc-editor.org/rfc/rfc6888)
 
-### Course sources
+<a name="cidr"></a>
+### CIDR (Classless Inter-Domain Routing)
+- **Definition:** A method of representing IP address ranges using network prefixes.
+- **Context/Example:** A /24 IPv4 network contains 256 addresses.
+- **Related Concepts:** IP, IPv4, Subnetting.
+- **Source:** [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632)
 
-- [Lecture 07 – Computer Networks](N07-Networks)
-- [Lab 7 – Network Scanning](N07-Networks#lab-7--network-scanning)
-- [C07 Networks – Tools & Commands](C07-Networks)
-- [L07 Networks – Online Resources](L07-Networks)
+<a name="dhcp"></a>
+### DHCP (Dynamic Host Configuration Protocol)
+- **Definition:** Automatically assigns IP addresses and network settings.
+- **Context/Example:** A laptop receives an IP address when connecting to Wi-Fi.
+- **Related Concepts:** IP, DNS, Rogue DHCP.
+- **Source:** [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131)
 
-The terminology is based on Lecture 7, Lab 7 and the external documentation referenced in the table. All examples use public information or anonymized lab descriptions.
+<a name="dkim"></a>
+### DKIM (DomainKeys Identified Mail)
+- **Definition:** Uses digital signatures to verify email content and its signing domain.
+- **Context/Example:** A mail server verifies an email signature using DNS.
+- **Related Concepts:** SMTP, SPF, DMARC.
+- **Source:** [RFC 6376](https://www.rfc-editor.org/rfc/rfc6376)
 
----
+<a name="dmarc"></a>
+### DMARC
+- **Definition:** An email authentication policy using SPF and DKIM alignment.
+- **Context/Example:** A domain specifies how emails that fail authentication should be handled.
+- **Related Concepts:** SPF, DKIM, DNS.
+- **Source:** [RFC 7489](https://www.rfc-editor.org/rfc/rfc7489)
 
-[Back to N07 Networks](N07-Networks) | [Back to Home](Home)
+<a name="dns"></a>
+### DNS (Domain Name System)
+- **Definition:** Resolves domain names into IP addresses and other network information.
+- **Context/Example:** A browser looks up the IP address of a website.
+- **Related Concepts:** IP, DNSSEC, DNS Cache Poisoning.
+- **Source:** [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034)
+
+<a name="dns-cache-poisoning"></a>
+### DNS Cache Poisoning
+- **Definition:** Inserting false DNS information into a resolver's cache.
+- **Context/Example:** A legitimate domain resolves to an unintended server.
+- **Related Concepts:** DNS, DNSSEC.
+- **Source:** [RFC 5452](https://www.rfc-editor.org/rfc/rfc5452)
+
+<a name="dnssec"></a>
+### DNSSEC (Domain Name System Security Extensions)
+- **Definition:** Uses digital signatures to verify DNS information.
+- **Context/Example:** A DNS resolver detects forged records. DNSSEC does not encrypt DNS traffic.
+- **Related Concepts:** DNS, Digital Signatures.
+- **Source:** [RFC 4033](https://www.rfc-editor.org/rfc/rfc4033)
+
+<a name="firewall"></a>
+### Firewall
+- **Definition:** Controls network traffic according to security rules.
+- **Context/Example:** Blocking unauthorized incoming connections.
+- **Related Concepts:** Access Control, TCP, UDP.
+- **Source:** [NIST Firewall Guidelines](https://csrc.nist.gov/pubs/sp/800/41/r1/final)
+
+<a name="ftp"></a>
+### FTP (File Transfer Protocol)
+- **Definition:** A protocol for transferring files over a network without encryption by default.
+- **Context/Example:** Downloading files from an FTP server.
+- **Related Concepts:** SFTP, SSH.
+- **Source:** [RFC 959](https://www.rfc-editor.org/rfc/rfc959)
+
+<a name="hsts"></a>
+### HSTS (HTTP Strict Transport Security)
+- **Definition:** Instructs browsers to communicate with a website using HTTPS.
+- **Context/Example:** A browser automatically upgrades HTTP requests to HTTPS for a known HSTS host.
+- **Related Concepts:** HTTP, HTTPS, TLS.
+- **Source:** [RFC 6797](https://www.rfc-editor.org/rfc/rfc6797)
+
+<a name="http"></a>
+<a name="http-and-https"></a>
+### HTTP (Hypertext Transfer Protocol)
+- **Definition:** A protocol used to exchange information between web clients and servers.
+- **Context/Example:** A browser requests a web page.
+- **Related Concepts:** HTTPS, TLS.
+- **Source:** [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)
+
+<a name="https"></a>
+### HTTPS (Hypertext Transfer Protocol Secure)
+- **Definition:** HTTP communication protected by TLS.
+- **Context/Example:** Protecting login information sent to a website.
+- **Related Concepts:** HTTP, TLS, Encryption.
+- **Source:** [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110)
+
+<a name="imap"></a>
+### IMAP (Internet Message Access Protocol)
+- **Definition:** A protocol for accessing and managing email stored on a server.
+- **Context/Example:** Synchronizing emails between multiple devices.
+- **Related Concepts:** SMTP, POP3.
+- **Source:** [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051)
+
+<a name="iot"></a>
+### IoT (Internet of Things)
+- **Definition:** Physical devices connected to a network that exchange information.
+- **Context/Example:** Smart cameras, sensors and smart-home devices.
+- **Related Concepts:** MQTT, Network Security.
+- **Source:** Lab 7: The Inside Job.
+
+<a name="ip"></a>
+### IP (Internet Protocol)
+- **Definition:** A protocol used to address and deliver packets between networks.
+- **Context/Example:** Routers forward packets using destination IP addresses.
+- **Related Concepts:** IPv4, CIDR, NAT.
+- **Source:** [RFC 791](https://www.rfc-editor.org/rfc/rfc791)
+
+<a name="ip-spoofing"></a>
+### IP Spoofing
+- **Definition:** Falsifying the source IP address of a packet.
+- **Context/Example:** Network traffic appears to originate from another device.
+- **Related Concepts:** IP, UDP Amplification.
+- **Source:** [RFC 2827](https://www.rfc-editor.org/rfc/rfc2827)
+
+<a name="ipv4"></a>
+### IPv4 (Internet Protocol Version 4)
+- **Definition:** A version of IP that uses 32-bit addresses.
+- **Context/Example:** 192.0.2.1 is an example address reserved for documentation.
+- **Related Concepts:** IP, CIDR, NAT.
+- **Source:** [RFC 791](https://www.rfc-editor.org/rfc/rfc791), [RFC 5737](https://www.rfc-editor.org/rfc/rfc5737)
+
+<a name="mac-address"></a>
+### MAC Address (Media Access Control Address)
+- **Definition:** A link-layer address identifying a network interface.
+- **Context/Example:** Ethernet uses MAC addresses to deliver frames locally.
+- **Related Concepts:** Ethernet, IP.
+- **Source:** [Lecture 07: Computer Networks](L07-Networks#lecture-7)
+
+<a name="mitm"></a>
+### MITM (Man-in-the-Middle Attack)
+- **Definition:** Intercepting or modifying communication between two parties.
+- **Context/Example:** An attacker observes unprotected network communication.
+- **Related Concepts:** TLS, HTTPS, Authentication.
+- **Source:** [RFC 4949](https://www.rfc-editor.org/rfc/rfc4949)
+
+<a name="mqtt"></a>
+### MQTT
+- **Definition:** A lightweight publish-subscribe messaging protocol.
+- **Context/Example:** A smart-home sensor sends measurements to a broker.
+- **Related Concepts:** IoT, MQTT Security.
+- **Source:** [Mosquitto Documentation](https://mosquitto.org/documentation/)
+
+<a name="mqtt-security"></a>
+### MQTT Security
+- **Definition:** Protecting MQTT communication using authentication, permissions and encryption.
+- **Context/Example:** Restricting which topics a client can access.
+- **Related Concepts:** MQTT, TLS, Access Control.
+- **Source:** [Mosquitto Documentation](https://mosquitto.org/documentation/)
+
+<a name="nas"></a>
+### NAS (Network-Attached Storage)
+- **Definition:** A storage device that provides file access over a network.
+- **Context/Example:** Sharing files between computers in a household.
+- **Related Concepts:** SMB, FTP.
+- **Source:** Lab 7: The Inside Job.
+
+<a name="nat"></a>
+### NAT (Network Address Translation)
+- **Definition:** Translates IP addresses between networks.
+- **Context/Example:** Multiple devices share one public IPv4 address.
+- **Related Concepts:** IPv4, CGNAT, Routing.
+- **Source:** [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022)
+
+<a name="nat-pmp"></a>
+### NAT-PMP (NAT Port Mapping Protocol)
+- **Definition:** Allows applications to request automatic port mappings.
+- **Context/Example:** An application requests port forwarding from a router.
+- **Related Concepts:** NAT, UPnP.
+- **Source:** [RFC 6886](https://www.rfc-editor.org/rfc/rfc6886)
+
+<a name="network-scanning"></a>
+### Network Scanning
+- **Definition:** Identifying active devices, open ports and network services.
+- **Context/Example:** Using Nmap to discover devices during Lab 7.
+- **Related Concepts:** Nmap, Port Scanning, Host Discovery.
+- **Source:** [Nmap Documentation](https://nmap.org/docs.html)
+
+<a name="pop3"></a>
+### POP3 (Post Office Protocol Version 3)
+- **Definition:** A protocol used to retrieve emails from a server.
+- **Context/Example:** Downloading messages to an email client.
+- **Related Concepts:** SMTP, IMAP.
+- **Source:** [RFC 1939](https://www.rfc-editor.org/rfc/rfc1939)
+
+<a name="rogue-dhcp"></a>
+### Rogue DHCP
+- **Definition:** An unauthorized DHCP server providing network settings.
+- **Context/Example:** A device receives an incorrect gateway or DNS address.
+- **Related Concepts:** DHCP, DNS, MITM.
+- **Source:** [RFC 3118](https://www.rfc-editor.org/rfc/rfc3118)
+
+<a name="rpki"></a>
+### RPKI (Resource Public Key Infrastructure)
+- **Definition:** Helps verify which networks are authorized to originate IP address prefixes.
+- **Context/Example:** Detecting unauthorized BGP route origins.
+- **Related Concepts:** BGP, BGP Hijacking.
+- **Source:** [RFC 6480](https://www.rfc-editor.org/rfc/rfc6480)
+
+<a name="rtsp"></a>
+### RTSP (Real-Time Streaming Protocol)
+- **Definition:** A protocol used to control streaming media sessions.
+- **Context/Example:** Controlling a network camera's video stream.
+- **Related Concepts:** TCP, UDP, IoT.
+- **Source:** [RFC 7826](https://www.rfc-editor.org/rfc/rfc7826)
+
+<a name="sftp"></a>
+### SFTP (SSH File Transfer Protocol)
+- **Definition:** A file transfer protocol operating over SSH.
+- **Context/Example:** Securely transferring files to a remote server.
+- **Related Concepts:** SSH, FTP, Encryption.
+- **Source:** [OpenSSH SFTP Manual](https://man.openbsd.org/sftp)
+
+<a name="smb"></a>
+### SMB (Server Message Block)
+- **Definition:** A protocol used to share files, folders and printers over a network.
+- **Context/Example:** Accessing a shared network folder.
+- **Related Concepts:** NAS, File Sharing.
+- **Source:** [Microsoft SMB Documentation](https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview)
+
+<a name="smtp"></a>
+### SMTP (Simple Mail Transfer Protocol)
+- **Definition:** A protocol used to send and transfer emails.
+- **Context/Example:** A mail server delivers outgoing messages.
+- **Related Concepts:** IMAP, POP3, TLS.
+- **Source:** [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321)
+
+<a name="spf"></a>
+### SPF (Sender Policy Framework)
+- **Definition:** Identifies servers authorized to send email for a domain.
+- **Context/Example:** A receiving mail server checks the sender against an SPF policy.
+- **Related Concepts:** SMTP, DKIM, DMARC.
+- **Source:** [RFC 7208](https://www.rfc-editor.org/rfc/rfc7208)
+
+<a name="ssh"></a>
+### SSH (Secure Shell)
+- **Definition:** A protocol providing encrypted remote access and communication.
+- **Context/Example:** Securely connecting to a remote server.
+- **Related Concepts:** Encryption, Authentication, SFTP.
+- **Source:** [RFC 4251](https://www.rfc-editor.org/rfc/rfc4251)
+
+<a name="syn-flood"></a>
+### SYN Flood
+- **Definition:** A denial-of-service attack using large numbers of incomplete TCP connections.
+- **Context/Example:** A server runs out of resources for legitimate connections.
+- **Related Concepts:** TCP, SYN Cookies.
+- **Source:** [RFC 4987](https://www.rfc-editor.org/rfc/rfc4987)
+
+<a name="tcp"></a>
+### TCP (Transmission Control Protocol)
+- **Definition:** A connection-oriented protocol providing reliable and ordered data delivery.
+- **Context/Example:** TCP establishes connections using a three-way handshake.
+- **Related Concepts:** UDP, SYN Flood.
+- **Source:** [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293)
+
+<a name="telnet"></a>
+### Telnet
+- **Definition:** A protocol providing remote text-based communication without encryption by default.
+- **Context/Example:** Connecting to a legacy network service.
+- **Related Concepts:** SSH, TCP.
+- **Source:** [RFC 854](https://www.rfc-editor.org/rfc/rfc854)
+
+<a name="tls"></a>
+### TLS (Transport Layer Security)
+- **Definition:** Protects network communication using encryption, integrity checks and authentication.
+- **Context/Example:** HTTPS uses TLS to protect web traffic.
+- **Related Concepts:** HTTPS, Encryption, Certificates.
+- **Source:** [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446)
+
+<a name="tor"></a>
+### Tor
+- **Definition:** A privacy network that routes traffic through multiple relays using layered encryption.
+- **Context/Example:** Reducing the ability of network observers to track a user's destination.
+- **Related Concepts:** Onion Routing, Privacy, VPN.
+- **Source:** [Tor Project](https://www.torproject.org/)
+
+<a name="udp"></a>
+### UDP (User Datagram Protocol)
+- **Definition:** A connectionless protocol without guaranteed delivery or ordering.
+- **Context/Example:** Real-time voice and video communication.
+- **Related Concepts:** TCP, DNS, UDP Amplification.
+- **Source:** [RFC 768](https://www.rfc-editor.org/rfc/rfc768)
+
+<a name="udp-amplification"></a>
+### UDP Amplification
+- **Definition:** A denial-of-service attack using spoofed UDP requests that generate larger responses.
+- **Context/Example:** A victim receives large amounts of unwanted network traffic.
+- **Related Concepts:** UDP, IP Spoofing.
+- **Source:** [RFC 4732](https://www.rfc-editor.org/rfc/rfc4732)
+
+<a name="upnp"></a>
+### UPnP (Universal Plug and Play)
+- **Definition:** Protocols allowing network devices to discover and communicate automatically.
+- **Context/Example:** An application automatically requests port forwarding.
+- **Related Concepts:** NAT, IoT, NAT-PMP.
+- **Source:** [Lecture 07: Computer Networks](L07-Networks#lecture-7)
+
+<a name="vpn"></a>
+### VPN (Virtual Private Network)
+- **Definition:** Creates a protected logical connection across another network.
+- **Context/Example:** Securely accessing university network resources remotely.
+- **Related Concepts:** Encryption, Authentication, Tunnelling.
+- **Source:** [NIST VPN Guidelines](https://csrc.nist.gov/pubs/sp/800/77/r1/final)
 
 
 ## Web Security
 
-**Definition:** Web security focuses on protecting web applications, users and data against unauthorized access, manipulation and disclosure.
+<a name="api"></a>
+### API (Application Programming Interface)
+- **Definition:** An interface allowing software applications to communicate.
+- **Context/Example:** A website requests information from a server.
+- **Related Concepts:** HTTP, JSON, BOLA.
+- **Source:** [MDN API](https://developer.mozilla.org/en-US/docs/Glossary/API)
 
-### Terminology
+<a name="attribute-injection"></a>
+### Attribute Injection
+- **Definition:** Untrusted input changes the structure of an HTML attribute.
+- **Context/Example:** Unsafe HTML generation introduces unintended attribute content.
+- **Related Concepts:** HTML, XSS, Output Encoding.
+- **Source:** [OWASP XSS Prevention](L08-Web-Security#xss-prevention)
 
-| Term | Definition | Context/Example | Related Concepts | Source |
-|---|---|---|---|---|
-| <a name="api"></a>**API (Application Programming Interface)** | An interface allowing software applications to communicate. | A website requests information from an application server. | HTTP, JSON, BOLA | [MDN API](https://developer.mozilla.org/en-US/docs/Glossary/API) |
-| <a name="attribute-injection"></a>**Attribute Injection** | Untrusted input changes the structure of an HTML attribute. | Unsafe HTML generation introduces unintended attribute content. | HTML, XSS, Output Encoding | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
-| <a name="bola"></a>**BOLA (Broken Object Level Authorization)** | An API fails to verify whether a user may access a requested object. | A user accesses another user's record. | API, IDOR, Authorization | [OWASP API Security](L08-Web-Security#owasp-api-security) |
-| <a name="broken-authentication"></a>**Broken Authentication** | Weaknesses in authentication or session management. | An application accepts an unauthorized authentication token. | Sessions, MFA, Tokens | [OWASP Top 10](L08-Web-Security#owasp-top-10) |
-| <a name="client-side-secret-exposure"></a>**Client-Side Secret Exposure** | Sensitive information is distributed to the client. | Public JavaScript contains a signing secret. | JavaScript, HMAC, Information Disclosure | [OWASP Secrets Management](L08-Web-Security#secrets-management) |
-| <a name="csp"></a>**CSP (Content Security Policy)** | A browser security policy restricting permitted content and scripts. | A website restricts which scripts may execute. | XSS, HTTP Headers | [MDN CSP](L08-Web-Security#csp) |
-| <a name="csrf"></a>**CSRF (Cross-Site Request Forgery)** | An attack causing a browser to perform an unwanted authenticated request. | A logged-in user is induced to submit an unintended request. | Cookies, SameSite, Authentication | [OWASP CSRF Prevention](L08-Web-Security#csrf-prevention) |
-| <a name="dom-xss"></a>**DOM XSS** | XSS caused by unsafe client-side processing of untrusted data. | JavaScript inserts untrusted content into an unsafe HTML location. | JavaScript, DOM, XSS | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
-| <a name="httponly"></a>**HttpOnly** | A cookie attribute preventing direct JavaScript access to the cookie. | A session cookie cannot be read through document.cookie. | Cookies, XSS, Sessions | [MDN Cookies](L08-Web-Security#cookies) |
-| <a name="idor"></a>**IDOR (Insecure Direct Object Reference)** | Unauthorized access to objects through user-controlled identifiers. | A user accesses a record belonging to another account. | BOLA, Authorization, Access Control | [OWASP IDOR Prevention](L08-Web-Security#idor-prevention) |
-| <a name="information-disclosure"></a>**Information Disclosure** | Unintended exposure of sensitive information. | HTML comments reveal confidential information. | Debugging, Source Code, Secrets | [PortSwigger](L08-Web-Security#portswigger) |
-| <a name="insecure-deserialization"></a>**Insecure Deserialization** | Unsafe reconstruction of objects from untrusted serialized data. | An application processes an unsafe serialized object. | Serialization, RCE, Input Validation | [OWASP Deserialization Prevention](L08-Web-Security#deserialization-prevention) |
-| <a name="jwt"></a>**JWT (JSON Web Token)** | A compact format for representing claims between parties. | A signed token contains identity information. | Authentication, JSON, Signatures | [RFC 7519](L08-Web-Security#rfc-7519) |
-| <a name="lfi"></a>**LFI (Local File Inclusion)** | A vulnerability allowing unintended local files to be included by an application. | An application includes a file outside its intended resources. | Path Traversal, File Access | [OWASP WSTG](L08-Web-Security#owasp-wstg) |
-| <a name="mass-assignment"></a>**Mass Assignment** | An application accepts object fields that users should not be permitted to modify. | A profile update incorrectly accepts administrative fields. | API, Authorization, Input Validation | [OWASP Mass Assignment](L08-Web-Security#mass-assignment) |
-| <a name="mfa"></a>**MFA (Multi-Factor Authentication)** | Authentication requiring multiple independent factor types. | A password is combined with a hardware security key. | Authentication, Passkeys | [OWASP MFA](L08-Web-Security#mfa) |
-| <a name="oauth-20"></a>**OAuth 2.0** | A framework for delegated authorization. | An application receives limited access to another service. | OIDC, Access Tokens, PKCE | [RFC 6749](L08-Web-Security#rfc-6749) |
-| <a name="oidc"></a>**OIDC (OpenID Connect)** | An identity layer built on OAuth 2.0. | A website uses an identity provider to authenticate users. | OAuth, SSO, Authentication | [OpenID Connect](L08-Web-Security#openid-connect) |
-| <a name="owasp"></a>**OWASP (Open Worldwide Application Security Project)** | An organization providing application security guidance and educational resources. | Developers use OWASP recommendations to improve security. | Web Security, Vulnerabilities | [OWASP Top 10](L08-Web-Security#owasp-top-10) |
-| <a name="parameterized-queries"></a>**Parameterized Queries** | Database queries separating SQL instructions from input values. | A database driver binds user input to query parameters. | SQL Injection, Databases | [OWASP SQL Injection Prevention](L08-Web-Security#sql-injection-prevention) |
-| <a name="passkeys"></a>**Passkeys** | Authentication credentials based on public-key cryptography. | A user authenticates using a device-protected credential. | WebAuthn, Authentication | [FIDO Alliance](L08-Web-Security#passkeys) |
-| <a name="password-hashing"></a>**Password Hashing** | Protecting stored passwords using suitable password-hashing algorithms. | Argon2id with a unique salt protects a stored password. | Salt, Hashing, Authentication | [OWASP Password Storage](L08-Web-Security#password-storage) |
-| <a name="path-traversal"></a>**Path Traversal** | Accessing files outside an intended directory through unsafe path handling. | A download feature fails to restrict file access. | LFI, File Permissions | [OWASP WSTG](L08-Web-Security#owasp-wstg) |
-| <a name="pkce"></a>**PKCE (Proof Key for Code Exchange)** | An OAuth mechanism protecting authorization code redemption. | A client proves that it initiated an authorization request. | OAuth, OIDC | [RFC 7636](L08-Web-Security#rfc-7636) |
-| <a name="rce"></a>**RCE (Remote Code Execution)** | Unauthorized execution of code on a remote system. | A vulnerable application executes unintended instructions. | Injection, Deserialization | [OWASP Top 10](L08-Web-Security#owasp-top-10) |
-| <a name="reflected-xss"></a>**Reflected XSS** | XSS where untrusted input is immediately returned in a response. | A search page displays input without safe output encoding. | XSS, HTML, Output Encoding | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
-| <a name="robots-txt"></a>**robots.txt** | A public file providing crawling instructions to web robots. | A website asks search engines not to crawl certain paths. | Information Disclosure, Web Crawlers | [RFC 9309](L08-Web-Security#rfc-9309) |
-| <a name="samesite"></a>**SameSite** | A cookie attribute controlling transmission in cross-site contexts. | A browser restricts cookies during certain cross-site requests. | Cookies, CSRF | [MDN Cookies](L08-Web-Security#cookies) |
-| <a name="secure-cookie"></a>**Secure Cookie** | A cookie configured to restrict transmission to secure connections. | A session cookie is transmitted over HTTPS. | TLS, HTTPS, Cookies | [MDN Cookies](L08-Web-Security#cookies) |
-| <a name="serialization"></a>**Serialization** | Converting an object into a format suitable for storage or transmission. | Application data is converted into JSON. | JSON, Deserialization | [OWASP Deserialization Prevention](L08-Web-Security#deserialization-prevention) |
-| <a name="session-cookie"></a>**Session Cookie** | A cookie used to associate requests with an application session. | A website recognizes a previously authenticated user. | Authentication, HttpOnly, SameSite | [OWASP Session Management](L08-Web-Security#session-management) |
-| <a name="sql-injection"></a>**SQL Injection (SQLi)** | A vulnerability where untrusted input changes the meaning of an SQL query. | An unsafe search function returns unintended database records. | Databases, Parameterized Queries | [OWASP SQL Injection Prevention](L08-Web-Security#sql-injection-prevention) |
-| <a name="ssrf"></a>**SSRF (Server-Side Request Forgery)** | A vulnerability allowing untrusted input to influence requests made by a server. | A server contacts an unintended internal resource. | HTTP, Network Isolation, APIs | [OWASP SSRF Prevention](L08-Web-Security#ssrf-prevention) |
-| <a name="sso"></a>**SSO (Single Sign-On)** | Authentication through a shared system used by multiple applications. | One account provides access to several services. | OIDC, Authentication | [OpenID Connect](L08-Web-Security#openid-connect) |
-| <a name="stored-xss"></a>**Stored XSS** | XSS where unsafe content is stored and later displayed to users. | A website displays an improperly handled user comment. | XSS, Databases, Output Encoding | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
-| <a name="token-forgery"></a>**Token Forgery** | Creation or modification of a token that is incorrectly accepted as authentic. | An exposed signing key compromises token integrity. | JWT, HMAC, Authentication | [OWASP Session Management](L08-Web-Security#session-management) |
-| <a name="webauthn"></a>**WebAuthn (Web Authentication)** | A web standard supporting public-key authentication. | A browser uses an authenticator to sign a server challenge. | Passkeys, Public-Key Cryptography | [W3C WebAuthn](L08-Web-Security#webauthn) |
-| <a name="xss"></a>**XSS (Cross-Site Scripting)** | A vulnerability allowing unintended scripts to execute in a user's browser. | Unsafe handling of user input introduces executable browser content. | Stored XSS, Reflected XSS, CSP | [OWASP XSS Prevention](L08-Web-Security#xss-prevention) |
+<a name="bola"></a>
+### BOLA (Broken Object Level Authorization)
+- **Definition:** An API fails to check whether a user may access a requested object.
+- **Context/Example:** A user accesses another user's record.
+- **Related Concepts:** API, IDOR, Authorization.
+- **Source:** [OWASP API Security](L08-Web-Security#owasp-api-security)
 
-### Course sources
+<a name="broken-authentication"></a>
+### Broken Authentication
+- **Definition:** Weaknesses in authentication or session management.
+- **Context/Example:** An application accepts an unauthorized authentication token.
+- **Related Concepts:** Sessions, MFA, Tokens.
+- **Source:** [OWASP Top 10](L08-Web-Security#owasp-top-10)
 
-- [Lecture 08 – Web Security](N08-Web-Security)
-- [Lab 8 – The Glass House](N08-Web-Security#lab-8--the-glass-house)
-- [C08 Web Security – Tools & Commands](C08-Web-Security)
-- [L08 Web Security – Online Resources](L08-Web-Security)
+<a name="client-side-secret-exposure"></a>
+### Client-Side Secret Exposure
+- **Definition:** Sensitive information is exposed through client-side code.
+- **Context/Example:** A signing secret is stored in public JavaScript.
+- **Related Concepts:** JavaScript, HMAC, Information Disclosure.
+- **Source:** [OWASP Secrets Management](L08-Web-Security#secrets-management), Lab 8.
 
-The terminology is based on Web Security course material, Lab 8 and the public documentation referenced in the table.
+<a name="csp"></a>
+### CSP (Content Security Policy)
+- **Definition:** A browser security policy restricting permitted content and scripts.
+- **Context/Example:** A website restricts which scripts can execute.
+- **Related Concepts:** XSS, HTTP Headers.
+- **Source:** [MDN CSP](L08-Web-Security#csp)
 
-All examples use public information or anonymized descriptions.
+<a name="csrf"></a>
+### CSRF (Cross-Site Request Forgery)
+- **Definition:** Tricks a user's browser into performing an unwanted authenticated request.
+- **Context/Example:** A logged-in user unknowingly submits an unwanted request.
+- **Related Concepts:** Cookies, SameSite, Authentication.
+- **Source:** [OWASP CSRF Prevention](L08-Web-Security#csrf-prevention)
 
----
+<a name="dom-xss"></a>
+### DOM XSS
+- **Definition:** XSS caused by unsafe processing of input in client-side JavaScript.
+- **Context/Example:** JavaScript inserts untrusted content into an unsafe HTML location.
+- **Related Concepts:** JavaScript, DOM, XSS.
+- **Source:** [OWASP XSS Prevention](L08-Web-Security#xss-prevention)
 
-[Back to N08 Web Security](N08-Web-Security) | [Back to Home](Home)
+<a name="httponly"></a>
+### HttpOnly
+- **Definition:** A cookie attribute preventing direct JavaScript access to a cookie.
+- **Context/Example:** JavaScript cannot directly read a protected session cookie.
+- **Related Concepts:** Cookies, XSS, Sessions.
+- **Source:** [MDN Cookies](L08-Web-Security#cookies)
 
+<a name="idor"></a>
+### IDOR (Insecure Direct Object Reference)
+- **Definition:** Unauthorized access to objects through user-controlled identifiers.
+- **Context/Example:** A user accesses another account's records.
+- **Related Concepts:** BOLA, Authorization, Access Control.
+- **Source:** [OWASP IDOR Prevention](L08-Web-Security#idor-prevention), Lab 8.
+
+<a name="information-disclosure"></a>
+### Information Disclosure
+- **Definition:** Unintended exposure of sensitive information.
+- **Context/Example:** HTML comments or debug messages reveal confidential information.
+- **Related Concepts:** Debugging, Source Code, Secrets.
+- **Source:** [PortSwigger](L08-Web-Security#portswigger), Lab 8.
+
+<a name="insecure-deserialization"></a>
+### Insecure Deserialization
+- **Definition:** Unsafe reconstruction of objects from untrusted serialized data.
+- **Context/Example:** An application processes an unsafe serialized object.
+- **Related Concepts:** Serialization, RCE, Input Validation.
+- **Source:** [OWASP Deserialization Prevention](L08-Web-Security#deserialization-prevention)
+
+<a name="jwt"></a>
+### JWT (JSON Web Token)
+- **Definition:** A compact format used to represent claims between parties.
+- **Context/Example:** A signed token contains a user's identity information.
+- **Related Concepts:** Authentication, JSON, Signatures.
+- **Source:** [RFC 7519](L08-Web-Security#rfc-7519)
+
+<a name="lfi"></a>
+### LFI (Local File Inclusion)
+- **Definition:** A vulnerability allowing an application to include unintended local files.
+- **Context/Example:** An application includes a file outside its intended resources.
+- **Related Concepts:** Path Traversal, File Access.
+- **Source:** [OWASP WSTG](L08-Web-Security#owasp-wstg), Lab 8.
+
+<a name="mass-assignment"></a>
+### Mass Assignment
+- **Definition:** An application accepts fields that users should not be allowed to modify.
+- **Context/Example:** A profile update incorrectly accepts administrative fields.
+- **Related Concepts:** API, Authorization, Input Validation.
+- **Source:** [OWASP Mass Assignment](L08-Web-Security#mass-assignment), Lab 8.
+
+<a name="mfa"></a>
+### MFA (Multi-Factor Authentication)
+- **Definition:** Authentication using multiple independent factor types.
+- **Context/Example:** Using a password and a hardware security key.
+- **Related Concepts:** Authentication, Passkeys.
+- **Source:** [OWASP MFA](L08-Web-Security#mfa)
+
+<a name="oauth-20"></a>
+### OAuth 2.0
+- **Definition:** A framework allowing applications to receive delegated access.
+- **Context/Example:** An application receives limited access to another service.
+- **Related Concepts:** OIDC, Access Tokens, PKCE.
+- **Source:** [RFC 6749](L08-Web-Security#rfc-6749)
+
+<a name="oidc"></a>
+### OIDC (OpenID Connect)
+- **Definition:** An authentication layer built on OAuth 2.0.
+- **Context/Example:** Signing into a website using an identity provider.
+- **Related Concepts:** OAuth, SSO, Authentication.
+- **Source:** [OpenID Connect](L08-Web-Security#openid-connect)
+
+<a name="owasp"></a>
+### OWASP (Open Worldwide Application Security Project)
+- **Definition:** An organization providing application security guidance and resources.
+- **Context/Example:** Developers use the OWASP Top 10 to understand common security risks.
+- **Related Concepts:** Web Security, Vulnerabilities.
+- **Source:** [OWASP Top 10](L08-Web-Security#owasp-top-10)
+
+<a name="parameterized-queries"></a>
+### Parameterized Queries
+- **Definition:** Database queries that separate SQL instructions from user input.
+- **Context/Example:** A database driver treats user input as data rather than SQL instructions.
+- **Related Concepts:** SQL Injection, Databases.
+- **Source:** [OWASP SQL Injection Prevention](L08-Web-Security#sql-injection-prevention)
+
+<a name="passkeys"></a>
+### Passkeys
+- **Definition:** Authentication credentials based on public-key cryptography.
+- **Context/Example:** Signing into an account using a device-protected credential.
+- **Related Concepts:** WebAuthn, Authentication.
+- **Source:** [FIDO Alliance](L08-Web-Security#passkeys)
+
+<a name="password-hashing"></a>
+### Password Hashing
+- **Definition:** Protecting stored passwords using suitable one-way password-hashing algorithms.
+- **Context/Example:** Using Argon2id with a unique salt.
+- **Related Concepts:** Salt, Hashing, Authentication.
+- **Source:** [OWASP Password Storage](L08-Web-Security#password-storage)
+
+<a name="path-traversal"></a>
+### Path Traversal
+- **Definition:** Accessing files outside an intended directory through unsafe path handling.
+- **Context/Example:** A download feature fails to restrict file access.
+- **Related Concepts:** LFI, File Permissions.
+- **Source:** [OWASP WSTG](L08-Web-Security#owasp-wstg), Lab 8.
+
+<a name="pkce"></a>
+### PKCE (Proof Key for Code Exchange)
+- **Definition:** An OAuth mechanism protecting authorization code redemption.
+- **Context/Example:** A client proves that it initiated an authorization request.
+- **Related Concepts:** OAuth, OIDC.
+- **Source:** [RFC 7636](L08-Web-Security#rfc-7636)
+
+<a name="rce"></a>
+### RCE (Remote Code Execution)
+- **Definition:** Unauthorized execution of code on a remote system.
+- **Context/Example:** A vulnerable application executes unintended instructions.
+- **Related Concepts:** Injection, Deserialization.
+- **Source:** [OWASP Top 10](L08-Web-Security#owasp-top-10)
+
+<a name="reflected-xss"></a>
+### Reflected XSS
+- **Definition:** XSS where unsafe input is immediately returned in a web response.
+- **Context/Example:** A search page displays input without safe output encoding.
+- **Related Concepts:** XSS, HTML, Output Encoding.
+- **Source:** [OWASP XSS Prevention](L08-Web-Security#xss-prevention), Lab 8.
+
+<a name="robots-txt"></a>
+### robots.txt
+- **Definition:** A public file containing instructions for web crawlers.
+- **Context/Example:** A website asks search engines not to crawl certain pages.
+- **Related Concepts:** Information Disclosure, Web Crawlers.
+- **Source:** [RFC 9309](L08-Web-Security#rfc-9309), Lab 8.
+
+<a name="samesite"></a>
+### SameSite
+- **Definition:** A cookie attribute controlling when cookies are sent in cross-site requests.
+- **Context/Example:** A browser restricts cookies during certain cross-site requests.
+- **Related Concepts:** Cookies, CSRF.
+- **Source:** [MDN Cookies](L08-Web-Security#cookies)
+
+<a name="secure-cookie"></a>
+### Secure Cookie
+- **Definition:** A cookie configured to be transmitted over secure connections.
+- **Context/Example:** A session cookie is sent over HTTPS.
+- **Related Concepts:** TLS, HTTPS, Cookies.
+- **Source:** [MDN Cookies](L08-Web-Security#cookies)
+
+<a name="serialization"></a>
+### Serialization
+- **Definition:** Converting an object into a format suitable for storage or transmission.
+- **Context/Example:** Converting application data into JSON.
+- **Related Concepts:** JSON, Deserialization.
+- **Source:** [OWASP Deserialization Prevention](L08-Web-Security#deserialization-prevention)
+
+<a name="session-cookie"></a>
+### Session Cookie
+- **Definition:** A cookie used to associate requests with an application session.
+- **Context/Example:** A website remembers that a user is logged in.
+- **Related Concepts:** Authentication, HttpOnly, SameSite.
+- **Source:** [OWASP Session Management](L08-Web-Security#session-management)
+
+<a name="sql-injection"></a>
+### SQL Injection (SQLi)
+- **Definition:** A vulnerability where untrusted input changes the meaning of an SQL query.
+- **Context/Example:** An unsafe search function returns unintended database records.
+- **Related Concepts:** Databases, Parameterized Queries.
+- **Source:** [OWASP SQL Injection Prevention](L08-Web-Security#sql-injection-prevention), Lab 8.
+
+<a name="ssrf"></a>
+### SSRF (Server-Side Request Forgery)
+- **Definition:** A vulnerability allowing untrusted input to influence requests made by a server.
+- **Context/Example:** A server contacts an unintended internal resource.
+- **Related Concepts:** HTTP, APIs, Network Isolation.
+- **Source:** [OWASP SSRF Prevention](L08-Web-Security#ssrf-prevention)
+
+<a name="sso"></a>
+### SSO (Single Sign-On)
+- **Definition:** Authentication through a shared system used by multiple applications.
+- **Context/Example:** Using one account to access several services.
+- **Related Concepts:** OIDC, Authentication.
+- **Source:** [OpenID Connect](L08-Web-Security#openid-connect)
+
+<a name="stored-xss"></a>
+### Stored XSS
+- **Definition:** XSS where unsafe content is stored and later displayed to users.
+- **Context/Example:** A website displays an improperly handled user comment.
+- **Related Concepts:** XSS, Databases, Output Encoding.
+- **Source:** [OWASP XSS Prevention](L08-Web-Security#xss-prevention), Lab 8.
+
+<a name="token-forgery"></a>
+### Token Forgery
+- **Definition:** Creating or modifying a token that is incorrectly accepted as authentic.
+- **Context/Example:** An exposed signing key compromises authentication tokens.
+- **Related Concepts:** JWT, HMAC, Authentication.
+- **Source:** [OWASP Session Management](L08-Web-Security#session-management), Lab 8.
+
+<a name="webauthn"></a>
+### WebAuthn (Web Authentication)
+- **Definition:** A web standard supporting public-key authentication.
+- **Context/Example:** A browser uses an authenticator to sign a server challenge.
+- **Related Concepts:** Passkeys, Public-Key Cryptography.
+- **Source:** [W3C WebAuthn](L08-Web-Security#webauthn)
+
+<a name="xss"></a>
+### XSS (Cross-Site Scripting)
+- **Definition:** A vulnerability allowing unintended scripts to execute in a user's browser.
+- **Context/Example:** Unsafe handling of user input introduces executable browser content.
+- **Related Concepts:** Stored XSS, Reflected XSS, CSP.
+- **Source:** [OWASP XSS Prevention](L08-Web-Security#xss-prevention), Lab 8.
 
 ## AI Security
 
