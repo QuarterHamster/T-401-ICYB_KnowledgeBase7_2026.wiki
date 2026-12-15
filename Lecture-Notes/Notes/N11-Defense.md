@@ -1,5 +1,3 @@
-This is a template of lecture notes. 
-
 # 7th December Topic: Principles of Defense
 
 ## Short summary:
@@ -58,9 +56,10 @@ Specific tools were not discussed in this lecture, rather concepts and contexts 
 |  | ubuntu.com/security/notices |  |
 
 ## Further research:
-- A topic we were pointed to in further readings
-- Another topic we were pointed to in further readings
+- Zero Trust architecture ("never trust, always verify").
+- [BeyondCorp: A New Approach to Enterprise Security — Ward & Beyer](https://research.google/pubs/pub43231/). Basically Google's implementation of Zero Trust, verifying both users and devices before granting access.
+- Device trust and device inventory.
+- Access proxies and Core Security Design Principles.
+- Single points of failure, incident response and recovery.
 
-
-
-Bæta í Threat, Vulnerability og Cost/Impact glæra 6
+**Key takeaway:** Zero Trust does not eliminate trust; it relocates trust from the network perimeter to verified identities, devices and centralized access controls.
