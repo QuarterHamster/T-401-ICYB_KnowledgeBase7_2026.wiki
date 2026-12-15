@@ -61,5 +61,3 @@ Specific tools were not discussed in this lecture, rather concepts and contexts 
 - Device trust and device inventory.
 - Access proxies and Core Security Design Principles.
 - Single points of failure, incident response and recovery.
-
-**Key takeaway:** Zero Trust does not eliminate trust; it relocates trust from the network perimeter to verified identities, devices and centralized access controls.
