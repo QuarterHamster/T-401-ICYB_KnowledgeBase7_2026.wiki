@@ -1,5 +1,3 @@
-This is a template of lecture notes. 
-
 # 9th December Topic: AI Agents
 
 ## Short summary:
