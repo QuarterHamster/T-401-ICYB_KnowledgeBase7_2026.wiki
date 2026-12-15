@@ -11,7 +11,7 @@ In this lecture, we learned more about how AI (LLM's) works, how AI models are t
 - ML (Machine Learning)
 - DL (Deep Learning)
 - LLM (Large Language Model)
-- - Reinforcement Learning
+- Reinforcement Learning
 - RLHF (Reinforcement Learning from Human Feedback)
 - Evolutionary Programming
 - Genetic Algorithms
