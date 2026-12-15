@@ -1,0 +1,12 @@
+# Our Reflection
+### Week One – Details Left Unhashed
+The most effective way to communicate and make decisions as a group was to meet face-to-face. It is quite a task to get 10 students to meet up after school, which we managed to do on Friday of the first week. While the abstract structure of what we were going to do was decided, no concrete templates were made. Because of our lack of experience with GitHub and GitHub Wiki (in hindsight, we should have used GitHub Issues instead of Trello), templates were created late, and there was a general lack of direction. We initially used the dates of the lectures, which caused confusion later on because the early naming scheme made navigating the wiki obtuse due to lexicographical sorting. However, we did eventually switch to using lecture numbers plus their titles by the end of the course. Discord was used for most of our communication; while convenient, it did not build trust, leaving the group atomized rather than working as a collaborative effort.
+
+### Week Two – Work Left Undone
+While the material itself (Cybersecurity) was interesting and often fun to work with, the high-intensity schedule of lecture, quiz, and lab left many of us exhausted by the end of the day. As a result, we had little interest in working on the Knowledge Base, which led to procrastination. At this point in time, we still did not feel the pressure, nor did we understand how much work was left undone.
+
+### Week Three – A Collection of Individual Notes
+After the second week, we received a review of our wiki, and it was not stellar. We were missing a lot of material, and very few members had made meaningful contributions at that point. Because of how incomplete the Knowledge Base was, we all ended up making our own cheat sheets instead of forging a collaborative one. In the end, the Knowledge Base was simply a collection of individual notes, stapled together and published. 
+
+### Conclusion
+The group's biggest obstacle was our lack of experience with organization at this scale, as well as not fully understanding what a Knowledge Base even was. We treated it not as a repository to gather and share information, but as a chore of an assignment worth 10% of our grade. In the future, we will be much better equipped to collaborate and share information effectively.
