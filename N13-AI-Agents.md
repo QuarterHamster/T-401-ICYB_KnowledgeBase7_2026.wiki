@@ -11,7 +11,6 @@ In this lecture, we learned more about how AI (LLM's) works, how AI models are t
 - LLM (Large Language Model)
 - Reinforcement Learning
 - RLHF (Reinforcement Learning from Human Feedback)
-- Evolutionary Programming
 - Genetic Algorithms
 - HITL (Human in the Loop)
 - RAG (Retrieval-Augmented Generation)
