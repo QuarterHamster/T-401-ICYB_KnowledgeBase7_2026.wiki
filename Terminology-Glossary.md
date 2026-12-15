@@ -1655,6 +1655,68 @@
 - **Related Concepts:** LLM, GUI, CLI, AI Agents.
 - **Source:** Lecture 13: AI Agents.
 
+## Binary Exploitation
+
+### Double Free
+- **Definition:** Freeing the same block of heap memory twice.
+- **Context/Example:** The second free corrupts the allocator's free lists, so two later allocations can get the same memory, which can lead to an arbitrary write.
+- **Related Concepts:** Use-After-Free (UAF), Memory Safety.
+- **Source:** Lecture 10 further study questions (Canvas); MITRE CWE-415.
+
+### Gadget
+- **Definition:** A short sequence of instructions already in a program that ends with a ret instruction.
+- **Context/Example:** A gadget like pop rdi; ret loads a value from the stack into RDI. ROPgadget lists all gadgets in a binary.
+- **Related Concepts:** ROP (Return-Oriented Programming), ROPgadget.
+- **Source:** Lecture 10: Binary Exploitation, slides 10, 15.
+
+### RBP
+- **Definition:** The x86-64 base pointer register. It marks the base of the current stack frame and is used to access the function's variables.
+- **Context/Example:** In a stack overflow, the input passes the saved RBP before it reaches the saved return address.
+- **Related Concepts:** RSP, RIP, Stack.
+- **Source:** Lecture 10: Binary Exploitation, slides 4–5.
+
+### Ret2Win
+- **Definition:** A simple buffer-overflow technique that overwrites the saved return address with the address of another function in the program, the "win" function.
+- **Context/Example:** In the lecture, 40 bytes of 'A' filled the buffer and the saved RBP, and the address of reachMe followed. The program then called reachMe, which it never calls on its own. In CTFs the win function prints the flag.
+- **Related Concepts:** Stack Smashing, RIP, ROP (Return-Oriented Programming).
+- **Source:** Lecture 10: Binary Exploitation, slides 13–15, 25–28.
+
+### RIP
+- **Definition:** The x86-64 instruction pointer register. It holds the address of the next instruction the CPU will execute.
+- **Context/Example:** Whoever controls the value loaded into RIP controls where the program goes next. Addresses are written in little-endian byte order in the payload.
+- **Related Concepts:** RSP, RBP, Ret2Win.
+- **Source:** Lecture 10: Binary Exploitation, slides 4, 9.
+
+### ROP (Return-Oriented Programming)
+- **Definition:** An exploitation technique that chains gadgets through return addresses on the stack, running the attacker's logic without injecting new code.
+- **Context/Example:** Real attackers combine Ret2Win-style control of the return address with ROP to gain code execution. Because ROP only reuses existing code, it gets past NX/DEP.
+- **Related Concepts:** Gadget, Ret2Win, Buffer Overflow, ASLR and DEP/NX.
+- **Source:** Lecture 10: Binary Exploitation, slide 15.
+
+### RSP
+- **Definition:** The x86-64 stack pointer register. It points to the top of the stack, where data is pushed and popped.
+- **Context/Example:** In GDB, x/20gx $rsp shows the 20 values at the top of the stack.
+- **Related Concepts:** RBP, RIP, Stack.
+- **Source:** Lecture 10: Binary Exploitation, slide 4.
+
+### Stack
+- **Definition:** The memory region that holds function calls: return addresses, saved registers and local variables. On Linux it grows downwards.
+- **Context/Example:** A local buffer sits below the saved RBP and return address, so writing past its end reaches them.
+- **Related Concepts:** RSP, RBP, Stack Smashing.
+- **Source:** Lecture 10: Binary Exploitation, slides 4, 7.
+
+### Stack Smashing
+- **Definition:** Overflowing a buffer on the stack to overwrite data next to it, such as the saved return address.
+- **Context/Example:** The lecture's program kept a 32-character buffer but read up to 512 characters, so long input overwrote the return address. Stack canaries detect this and stop the program.
+- **Related Concepts:** Buffer Overflow, ASLR and DEP/NX; Ret2Win.
+- **Source:** Lecture 10: Binary Exploitation, slides 16–17; MITRE CWE-121.
+
+### Use-After-Free (UAF)
+- **Definition:** Using a pointer after the memory it points to has been freed.
+- **Context/Example:** The attacker gets controlled data allocated in the freed spot, such as a fake function pointer, and the program then calls it.
+- **Related Concepts:** Double Free, Memory Safety.
+- **Source:** Lecture 10 further study questions (Canvas); MITRE CWE-416.
+
 ## Phishing and AI
 
 ### Adversarial Example
