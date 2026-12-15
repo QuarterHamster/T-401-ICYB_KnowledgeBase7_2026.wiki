@@ -61,3 +61,4 @@ Specific tools were not discussed in this lecture, rather concepts and contexts 
 - Device trust and device inventory.
 - Access proxies and Core Security Design Principles.
 - Single points of failure, incident response and recovery.
+- The further study question on BeyondCorp is answered in [L11 – Defense](L11-Defense#further-research--study-notes).
