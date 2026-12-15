@@ -45,16 +45,16 @@ In this lecture, we learned more about how AI (LLM's) works, how AI models are t
 
 ## Further research:
 
-- [Hugging Face Datasets](https://huggingface.co/datasets) – A repository of publicly accessible datasets used for training and evaluating AI models.
-- [Understanding and Counting Tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens) – Explains how AI models process text through tokens and how token usage relates to computational costs.
-- **FREEHAND: The Bitter Lesson Comes to Agent Harnesses** – A research paper demonstrating how less restrictive agent harnesses can improve the performance, speed and cost efficiency of advanced AI models.
-- **AI Training Data Quality** – How the accuracy, reliability, diversity and maintenance of training data influence AI performance and trustworthiness.
-- **Human Involvement in AI Training** – How human feedback, data annotation and expert evaluation are used to improve AI models and their responses.
-- **Levels of AI Agent Autonomy** – The different levels of independence in AI agents and how increased autonomy introduces additional security risks.
-- **Security of Third-Party AI Agents** – Security risks associated with untrusted AI agents, including backdoors, excessive permissions and software supply chain attacks.
-- **AI-Assisted Software Development** – The use of AI agents to generate, modify and test code, and the importance of reviewing generated code for errors and vulnerabilities.
-- **Artificial Intelligence vs. Natural Language User Interfaces** – Exploring the distinction between intelligent decision-making and systems that simplify human interaction with computers through natural language.
-- **Icelandic Language Models** – The development of AI models trained on Icelandic-language datasets and the challenges associated with training models for languages with limited training data.
+- [Hugging Face Datasets](https://huggingface.co/datasets) - A repository of publicly accessible datasets used for training and evaluating AI models.
+- [Understanding and Counting Tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens) - Explains how AI models process text through tokens and how token usage relates to computational costs.
+- **FREEHAND: The Bitter Lesson Comes to Agent Harnesses** - A research paper demonstrating how less restrictive agent harnesses can improve the performance, speed and cost efficiency of advanced AI models.
+- **AI Training Data Quality** - How the accuracy, reliability, diversity and maintenance of training data influence AI performance and trustworthiness.
+- **Human Involvement in AI Training** - How human feedback, data annotation and expert evaluation are used to improve AI models and their responses.
+- **Levels of AI Agent Autonomy** - The different levels of independence in AI agents and how increased autonomy introduces additional security risks.
+- **Security of Third-Party AI Agents** - Security risks associated with untrusted AI agents, including backdoors, excessive permissions and software supply chain attacks.
+- **AI-Assisted Software Development** - The use of AI agents to generate, modify and test code, and the importance of reviewing generated code for errors and vulnerabilities.
+- **Artificial Intelligence vs. Natural Language User Interfaces** - Exploring the distinction between intelligent decision-making and systems that simplify human interaction with computers through natural language.
+- **Icelandic Language Models** - The development of AI models trained on Icelandic-language datasets and the challenges associated with training models for languages with limited training data.
 
 
 
