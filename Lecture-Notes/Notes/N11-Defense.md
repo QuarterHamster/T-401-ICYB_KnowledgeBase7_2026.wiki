@@ -56,9 +56,24 @@ Specific tools were not discussed in this lecture, rather concepts and contexts 
 |  | ubuntu.com/security/notices |  |
 
 ## Further research:
-- Zero Trust architecture ("never trust, always verify").
-- [BeyondCorp: A New Approach to Enterprise Security — Ward & Beyer](https://research.google/pubs/pub43231/). Basically Google's implementation of Zero Trust, verifying both users and devices before granting access.
-- Device trust and device inventory.
-- Access proxies and Core Security Design Principles.
-- Single points of failure, incident response and recovery.
-- The further study question on BeyondCorp is answered in [L11 – Defense](L11-Defense#further-research--study-notes).
+- [BeyondCorp: A New Approach to Enterprise Security — Ward & Beyer](https://research.google/pubs/pub43231/)
+(Basically Google's implementation of Zero Trust, verifying both users and devices before granting access.)
+
+#### What makes BeyondCorp trust a device? On what evidence?
+- A unique device identity, verified through a device certificate.
+- Information collected through a central device inventory.
+- Device security posture, including OS version, installed patches and security configuration.
+- Devices are assigned trust levels based on this evidence, determining which resources they may access.
+
+#### Which principle does the proxy embody, and which does it violate?
+- **Complete Mediation:** Every access request must pass through an authorization check.
+- **Least Common Mechanism:** The shared proxy introduces a common dependency across otherwise independent services, increasing the potential impact of failure or compromise.
+
+#### What new single point of failure does this create?
+- The access proxy and its supporting authentication and authorization infrastructure become critical dependencies.
+- If unavailable, legitimate users may lose access to corporate resources.
+- If compromised, access controls across multiple services may be affected.
+
+#### How does this affect incident response and recovery?
+- **Incident response:** Centralized logging simplifies investigation, while centralized access control enables rapid revocation of compromised users and devices.
+- **Recovery:** Redundant proxies, failover mechanisms and independent administrative access are needed to restore services without relying entirely on the affected infrastructure.
