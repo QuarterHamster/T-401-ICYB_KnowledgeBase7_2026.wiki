@@ -46,7 +46,7 @@ Following the lecture, the day's task was the second day of Lab 11, where we wer
 
 
 ## Tools:
-Specific tools were not discussed in this lecture, rather concepts and contexts within which tools could be used. This then applies to all tools we know in bash and from this course, and they can be found directly in the Tools & Commands Compendium.
+Specific tools were not discussed in this lecture, rather concepts and contexts within which tools could be used. This then applies to all tools in bash. The tools we learned in this course can be found directly in the Tools & Commands Compendium.
 
 ## Information channels in security - to stay informed:
 | Advisories and news | Tool specific watch | Leak monitors
