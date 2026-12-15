@@ -18,3 +18,14 @@
 | CERT-IS | [cert.is](https://www.cert.is/) | Iceland's national computer security incident response team; publishes advisories and receives vulnerability reports. | Staying informed and coordinated disclosure (slides 28, 33). | Advisories, Iceland, Disclosure |
 | CISA — Cybersecurity Advisories | [cisa.gov](https://www.cisa.gov/news-events/cybersecurity-advisories) | US government advisories on current threats and vulnerabilities. | Staying informed (slide 33). | Advisories, Threat Intelligence |
 | Have I Been Pwned | [haveibeenpwned.com](https://haveibeenpwned.com/) | Checks whether your email address appears in known data breaches. | Leak monitoring (slide 33). | Breaches, Leak Monitoring |
+
+---
+
+### Further Research / Study Notes
+- **Question / Prompt:** Read Ward & Beyer, BeyondCorp. What makes it trust a device, and on what evidence? Which design principle does the access proxy embody, and which does it violate? What new single point of failure does it create, and how does that affect incident response and recovery? (Lecture 11, slide 36)
+- **Key Takeaway:**
+  - **Device trust:** only managed devices get access. Each one is listed in a device inventory database and identified by a device certificate. Its trust tier comes from its current state, such as patch level and configuration, and is re-checked over time, not granted once.
+  - **Principles:** the access proxy embodies **complete mediation**, since every request is authenticated and authorised, with no trusted internal network. It works against **economy of mechanism**: all access now runs through one large, complex shared system (proxy, inventory, trust inference, access rules).
+  - **Single point of failure:** the access proxy and the systems behind it. If they go down, nobody can reach anything, which is an availability incident. If they are compromised, the attacker controls all access.
+  - **Incident response and recovery:** the proxy logs every request, giving one audit trail and one place to revoke a user or device. But responders depend on it too, so it needs redundancy and a tested break-glass path, or recovery is blocked by the very system that failed.
+- **Sources:** [BeyondCorp (Ward & Beyer)](https://research.google/pubs/pub43231/); Lecture 11, slides 10–11, 32, 36.
