@@ -41,10 +41,6 @@
 ## YARA
 
 - A pattern-matching tool used in malware detection, digital forensics and cybersecurity investigations. It scans files or process memory using predefined rules to identify suspicious patterns.
-
-## YARA
-
-- A pattern-matching tool used in malware detection, digital forensics and cybersecurity investigations. It scans files or process memory using predefined rules to identify suspicious patterns.
 - -r : Recursively scans subdirectories
 - -s : Displays strings that matched a rule
 - -c : Displays the number of matches
