@@ -30,18 +30,18 @@ In this lecture, we learned more about how AI (LLM's) works, how AI models are t
 
 
 ## Tools:
-- [ChatGPT]()
-- [Claude]()
-- [Deepseek]()
-- [Hugging face]()
-- [OpenClaw]()
-- [SWE-agent]
-- [Aider]
-- [CyberGym]
-- [ARTEX]
-- [YARA]
-- [Ansible]
-- [Github]
+- [ChatGPT](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#chatgpt)
+- [Claude](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#claude)
+- [Deepseek](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#deepseek)
+- [Hugging face](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#hugging-face)
+- [OpenClaw](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#openclaw)
+- [SWE-agent](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#swe-agent)
+- [Aider](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#aider)
+- [CyberGym](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#cybergym)
+- [ARTEX](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#artex)
+- [YARA](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#yara)
+- [Ansible](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#ansible)
+- [Github](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#github)
 
 ## Further research:
 - [Hugging Face Datasets](https://huggingface.co/datasets?utm_source=chatgpt.com) – Sources and structure of AI training data (slide 17).
