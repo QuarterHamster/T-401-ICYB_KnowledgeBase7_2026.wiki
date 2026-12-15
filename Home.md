@@ -22,7 +22,7 @@ Small introduction blablabla
 | Arnar Karlsson (arnar1234) | arnark25 | Introduction |
 | 6| |  |
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L7 Networks & L8 Web Security |
-| 9| |  |
+| Einar Friðfinnur Alfreðsson | einara224 | L6 OSINT  |
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
 
 ---
