@@ -1442,11 +1442,209 @@
 - **Context/Example:** John sends in a legitamite prompt and gets flagged
 - **Source:** Lecture 9 slides
 
+
+## OSINT, OPSEC & Networks (Part 1)
+
+<a name=802.1X></a>
+### 802.1X
+* **Definition:** A network access control standard that requires a device to authenticate at a switch port or wireless access point before being granted local network access.
+* **Context/Example:** Prevents someone from unplugging a classroom workstation's Ethernet cable, plugging in a personal laptop, and immediately accessing the internal LAN.
+* **Related Concepts:** Switch, Port Security, Authentication, Layer 2.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=ARP></a>
+### ARP (Address Resolution Protocol)
+* **Definition:** A local-link protocol that resolves an IPv4 address to a hardware MAC address by broadcasting a query on the LAN without built-in authentication.
+* **Context/Example:** A host asks "Who has 192.168.1.1?" and caches whichever reply arrives.
+* **Related Concepts:** MAC Address, ARP Poisoning, Dynamic ARP Inspection (DAI).
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=ARP_Poisoning></a>
+### ARP Poisoning
+* **Definition:** A Layer 2 Man-in-the-Middle attack in which an attacker sends unsolicited ARP replies to associate their MAC address with another host's IP address (such as the default gateway).
+* **Context/Example:** Victim traffic intended for the router is redirected through the attacker's machine, enabling interception or modification.
+* **Related Concepts:** ARP, MITM, Dynamic ARP Inspection (DAI).
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=BadUSB></a>
+### BadUSB
+* **Definition:** A physical-layer attack in which a USB device disguises itself as a trusted Human Interface Device (such as a keyboard) to inject keystrokes and execute commands automatically when plugged in.
+* **Context/Example:** Dropping modified USB flash drives in a company parking lot hoping an employee plugs one into a work computer.
+* **Related Concepts:** Physical Layer, Implicit Trust, Least Privilege.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=CT></a>
+### Certificate Transparency (CT)
+* **Definition:** A public logging framework requiring publicly trusted Certificate Authorities to record every issued TLS certificate in an append-only log.
+* **Context/Example:** Searching `%.target.is` on `crt.sh` reveals subdomains and internal or staging hostnames passively without sending packets to the target.
+* **Related Concepts:** OSINT, TLS, Certificate Authority, Passive Reconnaissance.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Deauthentication_Attack></a>
+### Deauthentication Attack
+* **Definition:** A wireless Layer 2 attack that sends spoofed deauthentication management frames to disconnect clients from a legitimate Wi-Fi access point.
+* **Context/Example:** Used to disrupt connectivity, force clients to reconnect so a handshake can be captured, or steer clients toward a rogue access point with the same SSID.
+* **Related Concepts:** Rogue Access Point, Wi-Fi (802.11), Denial of Service.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=Doxing></a>
+### Doxing
+* **Definition:** The practice of aggregating disparate publicly available data points to uncover and publish an individual's real-world identity, address, or private details, typically to intimidate or endanger them.
+* **Context/Example:** Combining a username, forum posts, and image EXIF data to locate a target's home address.
+* **Related Concepts:** OSINT, OPSEC, Metadata.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Dynamic_ARP></a>
+### Dynamic ARP Inspection (DAI)
+* **Definition:** A switch security control that validates ARP packets against a trusted IP-to-MAC binding table and drops forged ARP replies.
+* **Context/Example:** Mitigates ARP poisoning on managed enterprise switches.
+* **Related Concepts:** ARP, ARP Poisoning, Switch, Port Security.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=EXIF></a>
+### EXIF Metadata
+* **Definition:** Exchangeable Image File Format metadata embedded inside image files, which can include camera model, timestamps, and GPS coordinates.
+* **Context/Example:** Running `exiftool` on an unsanitised photo reveals when and where it was taken.
+* **Related Concepts:** OSINT, Metadata, Geolocation, Document Sanitation.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Google_Dorking></a>
+### Google Dorking
+* **Definition:** Using advanced search engine operators to filter public search indexes for specific domains, file types, or unintentionally exposed directories.
+* **Context/Example:** Querying `site:linkedin.com "project manager"`, `filetype:pdf "confidential"`, or `intitle:"index of"`.
+* **Related Concepts:** OSINT, Passive Reconnaissance, Information Disclosure.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=MAC_Flooding></a>
+### MAC Flooding
+* **Definition:** A Layer 2 attack that overwhelms a switch's MAC address table with forged source MAC addresses, forcing the switch to fail open and broadcast frames to all ports.
+* **Context/Example:** Allows an attacker connected to one switch port to sniff traffic intended for other ports on the LAN.
+* **Related Concepts:** Switch, Port Security, Fail-Safe Defaults.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=OPSEC></a>
+### OPSEC (Operational Security)
+* **Definition:** The process of protecting individual pieces of information that, if combined, could reveal an investigator's or organization's identity, location, or intentions.
+* **Context/Example:** Using an isolated VM or Tails OS with a dedicated browser and never logging into personal accounts during an investigation.
+* **Related Concepts:** OSINT, Reciprocal Surveillance, Sock Puppet, Tails OS.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=OSINT></a>
+### OSINT (Open Source Intelligence)
+* **Definition:** The practice of collecting, analyzing, and making decisions on information that is publicly available (free or sold) and legally accessible, without hacking or stealing restricted data.
+* **Context/Example:** Mapping an organization's mail provider and SaaS suppliers from public DNS `MX` and `TXT/SPF` records.
+* **Related Concepts:** OPSEC, Passive Reconnaissance, Grey Literature, Google Dorking.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Packet_Switching></a>
+### Packet Switching
+* **Definition:** A network delivery method in which data is broken into packets that may traverse different routes across interconnected networks and are reassembled at the destination.
+* **Context/Example:** Packets from the same stream can follow different paths between Autonomous Systems before reaching the receiver.
+* **Related Concepts:** Router, Autonomous System, Internet Protocol.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=Port_Security></a>
+### Port Security
+* **Definition:** A switch feature that restricts the number of MAC addresses a physical port is permitted to learn, preventing MAC table exhaustion.
+* **Context/Example:** Mitigates MAC flooding attacks on managed LAN switches.
+* **Related Concepts:** Switch, MAC Flooding, 802.1X.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=Reciprocal_Surveillance></a>
+### Reciprocal Surveillance
+* **Definition:** The risk that a target under investigation monitors its own server logs (IP address, User-Agent, Referrer) and detects who is looking at its systems and from where.
+* **Context/Example:** Visiting a target's web server directly from a home IP reveals the investigator's network address in the target's access logs.
+* **Related Concepts:** OPSEC, OSINT, Tails OS, VPN.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Rogue_Access_Point></a>
+### Rogue Access Point
+* **Definition:** An unauthorized wireless access point—often mimicking a legitimate public or corporate SSID—set up to intercept, monitor, or manipulate client traffic.
+* **Context/Example:** Parking near a café and broadcasting a hotspot named `Starbucks-Guest` to capture cleartext credentials or spoof DNS.
+* **Related Concepts:** Deauthentication Attack, Evil Twin, VPN.
+* **Source:** Lecture 06b: Computer Networks (Part 1).
+
+<a name=Sock_Puppet></a>
+### Sock Puppet
+* **Definition:** A fabricated online persona (often with an AI-generated photo and isolated browser profile) used during OSINT investigations so target platforms do not notify the target of the investigator's real identity.
+* **Context/Example:** Preventing LinkedIn from alerting a target that a real employee viewed their profile (note: sock puppets are prohibited in passive-only Lab 6).
+* **Related Concepts:** OPSEC, OSINT, Cross-Contamination.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Tails_OS>
+### Tails OS
+* **Definition:** An amnesic live operating system booted from a USB stick that leaves no trace on the host machine and routes all network traffic through Tor.
+* **Context/Example:** Used for high-OPSEC investigations where host isolation and IP masking are required.
+* **Related Concepts:** OPSEC, Tor, Virtualization.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT).
+
+<a name=Router></a>
+### Router
+* **Definition:** A Layer 3 network device that forwards packets between different networks using destination IP addresses and a forwarding table.
+* **Context/Example:** Looks up the next hop for a packet using longest prefix match rather than storing the entire path across the Internet.
+* **Related Concepts:** IP, Routing, Longest Prefix Match, Switch.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 5.
+
+<a name=HomeRouter></a>
+### Home Router
+* **Definition:** A consumer networking device that combines a switch, wireless access point (AP), router, NAT, and firewall into a single unit.
+* **Context/Example:** Connects a home LAN (laptops, phones, printers) to an ISP and the wider Internet.
+* **Related Concepts:** Switch, Router, NAT, Firewall.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 5.
+
+<a name=Switch></a>
+### Switch
+* **Definition:** A Layer 2 network device that forwards frames only to the specific physical port associated with the destination MAC address.
+* **Context/Example:** Uses a MAC address table to isolate LAN traffic per port unless overwhelmed by a MAC flooding attack, which causes it to fail open and broadcast to all ports.
+* **Related Concepts:** MAC Address, MAC Flooding, Port Security, Dynamic ARP Inspection.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 5.
+
+<a name=Socket></a>
+### Socket
+* **Definition:** The combination of an IP address and a port number identifying one communication endpoint for an application connection.
+* **Context/Example:** A web server listening on `10.137.0.5:80` or `ss -tunlp` displaying active listening sockets on a host.
+* **Related Concepts:** IP, Port, TCP, UDP.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 11.
+
+<a name=TechStack_and_Fingerprint></a>
+### Technology Stack Fingerprinting
+* **Definition:** Passive OSINT techniques used to identify the software, frameworks, and versions a target runs based on what it publicly serves. * **Context/Example:** Inspecting HTTP response headers (`Server`, `X-Powered-By`, cookie names), HTML (`generator` meta tags, `/wp-content/`, `/static/js/`), `Wappalyzer` output, or job ads (e.g., "expert in AWS").
+* **Related Concepts:** OSINT, Passive Reconnaissance, Attack Surface.
+* **Source:** Lecture 06a: Open Source Intelligence (OSINT), slide 18.
+
+<a name=AS></a>
+### Autonomous System (AS)
+* **Definition:** An independently operated network (or collection of IP networks) on the Internet that exchanges routing information with other networks.
+* **Context/Example:** Internet Service Providers (ISPs) and large organizations operate as Autonomous Systems interconnected via Internet eXchanges (IXs) and peering/transit links using BGP.
+* **Related Concepts:** Internet eXchange (IX), BGP, Routing, Router.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 6.
+
+<a name=IX></a>
+### Internet eXchange (IX)
+* **Definition:** A physical interconnection point where multiple Autonomous Systems (AS) and ISPs connect to exchange network traffic directly.
+* **Context/Example:** Allows regional networks to route traffic between each other without sending it through distant third-party transit providers.
+* **Related Concepts:** Autonomous System (AS), Routing, Packet Switching.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 6.
 ### Dual-Use Technology
 - **Definition:** Technology that can be used for both beneficial and malicious purposes.
 - **Context/Example:** AI security agents being used for authorized security assessments or unauthorized cyberattacks.
 - **Related Concepts:** AI Security, AI Agents, Penetration Testing.
 - **Source:** Lecture 13: AI Agents.
+
+<a name=OSIModel></a>
+### OSI Model (Open Systems Interconnection Model)
+* **Definition:** A 7-layer conceptual reference model describing network communication from physical transmission to user applications: (1) Physical, (2) Data Link, (3) Network, (4) Transport, (5) Session, (6) Presentation, and (7) Application.
+* **Context/Example:** Used to locate where protocols and attacks operate—for example, ARP poisoning at Layer 2 (Data Link) versus IP routing at Layer 3 (Network).
+* **Related Concepts:** TCP/IP Reference Model, Layering, Protocol.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 7.
+
+<a name=TCP/IP></a>
+### TCP/IP Reference Model
+* **Definition:** The practical 4-layer networking model used on the Internet, consisting of the Link, Internet, Transport, and Application layers.
+* **Context/Example:** Unlike the 7-layer OSI model, the TCP/IP model does not represent Physical, Session, or Presentation as separate layers.
+* **Related Concepts:** OSI Model, IP, TCP, UDP.
+* **Source:** Lecture 06b: Computer Networks (Part 1), slide 7.
+
 
 ### Backdoor
 - **Definition:** A hidden mechanism that allows normal security or authentication controls to be bypassed.
