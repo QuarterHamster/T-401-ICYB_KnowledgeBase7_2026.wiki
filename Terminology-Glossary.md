@@ -1373,12 +1373,6 @@
 - **Related Concepts:** AI Agent, Tool Calling, Agent Harness.
 - **Source:** Lecture 13: AI Agents.
 
-### Agent Loop
-- **Definition:** A repeated execution process where an AI model selects actions, receives results and determines what to do next.
-- **Context/Example:** A coding agent repeatedly modifies and tests a program until the assigned task is completed.
-- **Related Concepts:** AI Agent, Tool Calling, Agent Harness.
-- **Source:** Lecture 13: AI Agents.
-
 ## Tokens and Computational Resources
 
 ### Tokenization
