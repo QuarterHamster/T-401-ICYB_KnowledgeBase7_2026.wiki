@@ -42,7 +42,7 @@
 [[Tools & Commands Compendium Template|Tools-n-Commands-Compendium-Template]]  
 **Compendium**  
 [[C01-Introduction|C01-Introduction]]  
-[[C02-VirtualizationC|C02-Virtualization]]  
+[[C02-Virtualization|C02-Virtualization]]  
 [[C03-CLI|C03-CLI]]  
 [[C04-OS|C04-OS]]  
 [[C05-Cryptography|C05-Cryptography]]  

@@ -23,12 +23,12 @@ All lecture notes, including terms related to the lectures and the commands & to
 [[N13-AI Agents|N13-AI Agents]]  
 [[N14-Phishing|N14-Phishing]]
 ### Terminology Glossary
-All terms and their definitions we come across and would like to document. This page is thought of as an endpoint, no links to other pages are from here. 
-[[Terminology Glossary Template|Terminology-Glossary-Template]]
+All terms and their definitions we come across and would like to document. This page is thought of as an endpoint, no links to other pages are from here.  
+[[Terminology Glossary Template|Terminology-Glossary-Template]]  
 **Glossary**  
-[[Terminology Glossary|Terminology-Glossary]]
-### Online Resources Library
-The online resources we come across and would like to document in addition to further research in our studies. 
+[[Terminology Glossary|Terminology-Glossary]]  
+### Online Resources Library 
+The online resources we come across and would like to document in addition to further research in our studies.  
 [[Online Resources Library Template|Online-Resources-Library-Template]]  
 **Library**  
 [[L01-Introduction|L01-Introduction]]  
@@ -64,29 +64,19 @@ All tools and commands which were featured in the lecture or used in the labs.
 [[C11-Defense|C11-Defense]]  
 [[C12-Threat Modelling|C12-Threat Modelling]]  
 [[C13-AI Agents|C13-AI Agents]]  
-[[C14-Phishing|C14-Phishing]]  
+[[C14-Phishing|C14-Phishing]]
 ## The team
-| Member (git username)| ID | Lecture |
+| Member (git username) | ID | Lecture |
 | --- | --- | --- |
-<<<<<<< HEAD
-| Sindri Freysson (QuarterHamster) | sindrif25 | Cryptography|
-| Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
-| Tryggvi Þór Bogason (Tryggos)| tryggvi25 | Operating System|
-| Davíð Einar Ingólfsson | davidi23 | L3 CLI and L13 AI agents |
-| Arnar Karlsson (arnar1234) | arnark25 | Introduction |
-| Guðjón Bjarki Árnason (GudjonBjarki)| gudjona25 | Binary Exploitation  |
-| Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L7 Networks & L8 Web Security |
-| Einar Friðfinnur Alfreðsson | einara224 | L6 OSINT  |
-=======
-| Sindri Freysson (QuarterHamster) | sindrif25 | L05 Cryptography, Sidebar, Reflections|
+| Sindri Freysson (QuarterHamster) | sindrif25 | L05 Cryptography, Sidebar, Reflections |
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | L02 Virtualization |
-| Tryggvi Þór Bogason (Tryggos)| tryggvi25 | L04 Operating System|
-| Davíð Einar Ingólfsson | davidi23 | L03 CLI and L13 AI agents |
+| Tryggvi Þór Bogason (Tryggos) | tryggvi25 | L04 Operating System |
+| Davíð Einar Ingólfsson (DavidEinar1) | davidi23 | L03 CLI and L13 AI agents |
 | Arnar Karlsson (arnar1234) | arnark25 | L01 Introduction |
-| Guðjón Bjarki Árnason (GudjonBjarki)| gudjona25 | L10 Binary Exploitation  |
+| Guðjón Bjarki Árnason (GudjonBjarki) | gudjona25 | L10 Binary Exploitation |
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L07 Networks & L08 Web Security |
+| Einar Friðfinnur Alfreðsson | einara224 | L6 OSINT  |
 | Sigurður Jóhann Andrésson (Pinguleader) | sigurdura18 | L14 Phishing |
->>>>>>> master
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
 
 ---
