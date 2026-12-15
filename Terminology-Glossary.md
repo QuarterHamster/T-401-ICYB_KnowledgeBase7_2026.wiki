@@ -1657,3 +1657,107 @@
 - **Context/Example:** Asking an AI assistant to summarize a document instead of manually navigating application menus.
 - **Related Concepts:** LLM, GUI, CLI, AI Agents.
 - **Source:** Lecture 13: AI Agents.
+
+## Phishing and AI
+
+### Adversarial Example
+- **Definition:** An input deliberately modified so that an ML model makes a wrong decision, while the input still serves its purpose.
+- **Context/Example:** A phishing page with a slightly altered PayPal logo that a logo-based detector no longer matches to PayPal, while people still see PayPal.
+- **Related Concepts:** Adversarial Machine Learning, Perturbation, Evasion Attack.
+- **Source:** Lecture 14: AI and Phishing, slides 39, 59–62.
+
+### Adversarial Logo
+- **Definition:** A brand logo altered just enough that a logo discriminator fails to match it to its brand, while people still recognise it.
+- **Context/Example:** Lee et al. crafted adversarial logos with generative adversarial perturbations and reached an evasion rate of up to 95%. In two user studies, people could not reliably tell them from the originals.
+- **Related Concepts:** Generative Adversarial Perturbation, LogoMorph, Reference-Based Phishing Detector.
+- **Source:** Lecture 14: AI and Phishing, slides 39–45; Lee et al., ESORICS 2023.
+
+### Adversarial Machine Learning (AML)
+- **Definition:** The study of attacks against ML models and of defences against those attacks.
+- **Context/Example:** A typical AML paper proposes an attack, trains its own model on a benchmark dataset and shows the attack breaks it. Real attackers, by contrast, mostly use cheap tactics.
+- **Related Concepts:** Adversarial Example, Evasion Attack, Data Poisoning.
+- **Source:** Lecture 14: AI and Phishing, slides 59–62; Apruzzese et al., SaTML 2023.
+
+### Blocklist
+- **Definition:** A list of known malicious URLs or domains that browsers and filters check to block access.
+- **Context/Example:** PhishTank keeps a community-reported list of phishing URLs. A phishing page becomes useless as soon as it is listed, so phishers must keep making new ones.
+- **Related Concepts:** Phishing Website Detection, Phishing.
+- **Source:** Lecture 14: AI and Phishing, slides 6–9, 25–26.
+
+### Delayed Rendering Attack
+- **Definition:** An evasion technique where key page elements, such as the logo, are first shown pixelated or behind a "curtain" and only fully rendered after a visual detector has taken its screenshot.
+- **Context/Example:** With pixelation-style perturbations, state-of-the-art visual detectors' detection rate fell from 100% to 0%. About 70% of the adversarial pages were trusted by participants.
+- **Related Concepts:** Reference-Based Phishing Detector, Evasion Attack.
+- **Source:** Lecture 14: AI and Phishing, slides 76–87; Yuan et al., EuroS&P 2026.
+
+### Diffusion Model
+- **Definition:** A generative deep-learning model that creates images by learning to reverse a gradual noising process.
+- **Context/Example:** LogoMorph uses an adversarial diffusion model to change image logos while keeping their meaning.
+- **Related Concepts:** LogoMorph, Adversarial Logo, Deep Learning (DL).
+- **Source:** Lecture 14: AI and Phishing, slide 47; Hao et al., USENIX Security 2024.
+
+### Evasion Attack
+- **Definition:** An attack at prediction time that modifies a malicious sample so a trained detector classifies it as benign.
+- **Context/Example:** Changing a phishing page's URL from a random string to "legitimate123.weebly.com", or perturbing its HTML, so a feature-based detector lets it through.
+- **Related Concepts:** Adversarial Example, Perturbation, Evasion-Space.
+- **Source:** Lecture 14: AI and Phishing, slides 30–36; Apruzzese et al., ACSAC 2022.
+
+### Evasion-Space
+- **Definition:** Where in the detection pipeline an attacker introduces a perturbation: in the website itself, in the data the detector preprocesses, or directly in the feature vector.
+- **Context/Example:** SpacePhish argues that a phisher controls their own website but not the detector, so website changes are the most realistic. Realistic attacks still lowered detector accuracy by about 3–10%.
+- **Related Concepts:** Evasion Attack, Feature-Based Phishing Detector, Threat Model.
+- **Source:** Lecture 14: AI and Phishing, slides 30–36; Apruzzese et al., ACSAC 2022.
+
+### False Positive
+- **Definition:** A benign item wrongly flagged as malicious.
+- **Context/Example:** Reference-based detectors treat a page with no brand match as benign to avoid false positives. An adversarial logo that lowers the logo discriminator's confidence makes the detector default to "unknown webpage".
+- **Related Concepts:** Reference-Based Phishing Detector, Phishing Website Detection.
+- **Source:** Lecture 14: AI and Phishing, slides 16, 38, 40.
+
+### Feature-Based Phishing Detector
+- **Definition:** An ML detector that turns a webpage into a set of features (URL, HTML, reputation) and classifies it with a trained model.
+- **Context/Example:** Long URLs, many elements hosted on another domain, or a new domain not indexed by Google point to phishing. Random forests, logistic regression and CNNs all perform well on such features.
+- **Related Concepts:** Phishing Website Detection, Machine Learning (ML), Evasion-Space.
+- **Source:** Lecture 14: AI and Phishing, slides 12–14, 22–23; Apruzzese et al., ACSAC 2022.
+
+### Generative Adversarial Perturbation (GAP)
+- **Definition:** A technique where a generator network learns to produce small perturbations that make a target model misclassify an input.
+- **Context/Example:** Used to craft adversarial logos automatically, minimally altered yet misleading the logo discriminator.
+- **Related Concepts:** Adversarial Logo, Perturbation, Deep Learning (DL).
+- **Source:** Lecture 14: AI and Phishing, slides 41–42; Lee et al., ESORICS 2023.
+
+### LogoMorph
+- **Definition:** An attack that alters a phishing page's logo while keeping its meaning, using alternate fonts for text logos and an adversarial diffusion model for image logos, so the whole visual detection system judges the page benign.
+- **Context/Example:** It bypassed three state-of-the-art visual detectors end-to-end and transferred to Phishpedia. In a user study (N=150), people detected the phishing pages only about 59% of the time.
+- **Related Concepts:** Adversarial Logo, Diffusion Model, Transferability.
+- **Source:** Lecture 14: AI and Phishing, slides 46–55, 65–74; Hao et al., USENIX Security 2024.
+
+### Perturbation
+- **Definition:** A small, deliberate change to an input, made to change a model's output.
+- **Context/Example:** Adding elements to a phishing page's HTML, or changing a few pixels of its logo.
+- **Related Concepts:** Adversarial Example, Evasion Attack.
+- **Source:** Lecture 14: AI and Phishing, slides 32–33, 39.
+
+### Phishing
+- **Definition:** A social-engineering attack where the attacker poses as a trusted entity to trick people into giving up credentials or other sensitive data, often through a fake website.
+- **Context/Example:** A copy of PayPal's login page hosted on another domain. Landing on the page is not enough; the victim must still submit their credentials.
+- **Related Concepts:** Consent Phishing, Phishing Website Detection, Blocklist.
+- **Source:** Lecture 14: AI and Phishing, slides 25–28; CISA, "Recognize and Report Phishing".
+
+### Phishing Website Detection (PWD)
+- **Definition:** Automatically deciding whether a webpage is phishing or benign, using blocklists or data-driven methods such as ML (ML-PWD).
+- **Context/Example:** Popular products and browsers, such as Google Chrome, use ML-based phishing detectors.
+- **Related Concepts:** Blocklist, Feature-Based Phishing Detector, Reference-Based Phishing Detector.
+- **Source:** Lecture 14: AI and Phishing, slides 10–12.
+
+### Reference-Based Phishing Detector
+- **Definition:** A visual detector that checks whether a page looks like a brand in its reference list and, if so, whether it is hosted on that brand's domain. A match on the wrong domain means phishing.
+- **Context/Example:** Phishpedia and PhishIntention. They only protect brands in the reference list, such as PayPal, Amazon or Google.
+- **Related Concepts:** Phishing Website Detection, False Positive, Adversarial Logo.
+- **Source:** Lecture 14: AI and Phishing, slides 15–20, 37.
+
+### Transferability
+- **Definition:** When an adversarial example crafted against one model also fools another model it was not built for.
+- **Context/Example:** LogoMorph's logos also evaded Phishpedia, which uses a different logic. When attacker and defender use the same model, adversarial logos are about 100% effective.
+- **Related Concepts:** Adversarial Example, LogoMorph.
+- **Source:** Lecture 14: AI and Phishing, slides 44, 53–55.
