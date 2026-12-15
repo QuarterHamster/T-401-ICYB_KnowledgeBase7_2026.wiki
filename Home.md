@@ -20,7 +20,7 @@ Small introduction blablabla
 | Tryggvi Þór Bogason (Tryggos)| tryggvi25 | Operating System|
 | Davíð Einar Ingólfsson | davidi23 | CLI (Command line interface) |
 | Arnar Karlsson (arnar1234) | arnark25 | Introduction |
-| 6| |  |
+| Guðjón Bjarki Árnason (GudjonBjarki)| gudjona25 | Binary Exploitation  |
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L7 Networks & L8 Web Security |
 | 9| |  |
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
