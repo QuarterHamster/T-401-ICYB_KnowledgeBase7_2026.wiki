@@ -1761,3 +1761,76 @@
 - **Context/Example:** LogoMorph's logos also evaded Phishpedia, which uses a different logic. When attacker and defender use the same model, adversarial logos are about 100% effective.
 - **Related Concepts:** Adversarial Example, LogoMorph.
 - **Source:** Lecture 14: AI and Phishing, slides 44, 53–55.
+
+## Threat Modelling
+
+<a name="Asset"></a>
+### Asset
+* **Definition:** Anything of value that you are trying to protect, such as money, user accounts, sensitive files, or a service remaining available.
+* **Context/Example:** In Lab 11, assets include ward banners/flags, user databases, and the uptime of all 11 graded gameplay services.
+* **Related Concepts:** Threat, Adversary, Control, CIA Triad.
+* **Source:** Lecture 12: Threat Modelling, slide 2.
+
+<a name="Threat"></a>
+### Threat
+* **Definition:** What could go wrong or happen to an asset (for example, unauthorized disclosure, tampering, or service downtime).
+* **Context/Example:** An attacker reading another customer's order export via an IDOR vulnerability or taking a service offline with a DoS attack.
+* **Related Concepts:** Asset, Adversary, STRIDE, Risk.
+* **Source:** Lecture 12: Threat Modelling, slide 2.
+
+<a name="Adversary"></a>
+### Adversary
+* **Definition:** The actor who would carry out a threat; a threat with nobody behind it is an accident, not an attack.
+* **Context/Example:** Naming whether a control defends against opportunistic Internet scanners, rival CTF teams, or an insider helps evaluate whether the control is proportional.
+* **Related Concepts:** Asset, Threat, Control, Threat Model.
+* **Source:** Lecture 12: Threat Modelling, slide 2.
+
+<a name="Control"></a>
+### Control
+* **Definition:** A measure put in place to address a threat; every control performs one of three jobs: it prevents, it notices (detects), or it lets you recover afterwards (corrects).
+* **Context/Example:** Automatic updates are a preventive control, access logs are a detective control, and tested backups are a corrective control.
+* **Related Concepts:** Preventive Control, Detective Control, Corrective Control, Defense in Depth.
+* **Source:** Lecture 12: Threat Modelling, slide 2.
+
+<a name="Trust_Boundary"></a>
+### Trust Boundary
+* **Definition:** A boundary where data, code, or builds cross from an external or untrusted entity into a trusted system or execution context.
+* **Context/Example:** Turning on automatic updates crosses a trust boundary because you trust a vendor's build to arrive unaltered and without malicious changes.
+* **Related Concepts:** Threat Modelling, Supply Chain, Complete Mediation.
+* **Source:** Lecture 12: Threat Modelling, slide 3.
+
+<a name="Attack_Surface"></a>
+### Attack Surface
+* **Definition:** The sum of all paths where an attacker can enter a system or extract data, together with the valuable data and the code that protects those paths and data.
+* **Context/Example:** Web forms, HTTP headers, cookies, APIs, open network ports, local files, and user roles all form part of an application's attack surface.
+* **Related Concepts:** Threat Modelling, Least Privilege, OWASP ZAP.
+* **Source:** [OWASP Attack Surface Analysis Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html).
+
+<a name="Preventive_Control"></a>
+### Preventive Control
+* **Definition:** A security control designed to stop an attack or failure from happening in the first place.
+* **Context/Example:** Default-deny firewalls, software patches, encryption, parameterized SQL queries, and multi-factor authentication (MFA).
+* **Related Concepts:** Control, Detective Control, Corrective Control, Defense in Depth.
+* **Source:** Lecture 11: Defense in Depth; Lecture 12: Threat Modelling, slide 5.
+
+<a name="Detective_Control"></a>
+### Detective Control
+* **Definition:** A security control that notices and records an attack or anomaly while or after it happens.
+* **Context/Example:** An Intrusion Detection System (IDS), `auditd` rules, file integrity checks, or application access logs that someone actually reads.
+* **Related Concepts:** Control, Preventive Control, Corrective Control, Logging.
+* **Source:** Lecture 11: Defense in Depth; Lecture 12: Threat Modelling, slide 5.
+
+<a name="Corrective_Control"></a>
+### Corrective Control
+* **Definition:** A security control that enables recovery and restoration after a breach or failure has occurred.
+* **Context/Example:** Offline backups paired with a tested restore procedure, resetting compromised credentials, or reverting to a clean VM snapshot.
+* **Related Concepts:** Control, Preventive Control, Detective Control, Availability.
+* **Source:** Lecture 11: Defense in Depth; Lecture 12: Threat Modelling, slide 5.
+
+<a name="STRIDE"></a>
+### STRIDE
+* **Definition:** A six-category threat modelling checklist—**S**poofing, **T**ampering, **R**epudiation, **I**nformation disclosure, **D**enial of service, and **E**levation of privilege—used to identify what a control does not protect against.
+* **Context/Example:** When evaluating a habit such as automatic updates, STRIDE helps check whether each threat category is still exposed.
+* **Related Concepts:** Threat Modelling, CIA Triad, Trust Boundary.
+* **Source:** Lecture 12: Threat Modelling, slide 5.
+
