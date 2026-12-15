@@ -20,7 +20,6 @@ Need Certificate Authority key to be able to claim who they are and prevent Man-
 - [Non-repudiation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#non-repudiation)
 - [Random Number Generator](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#random-number-generator)
 - [Replay attacks](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#replay-attacks)
-- [Rainbow table](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#rainbow-table)
 - [Signature](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#signature)
 - [Privilege Escalation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#privilege-escalation)
 - [Zero-knowledge proof](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#zero-knowledge-proof)
