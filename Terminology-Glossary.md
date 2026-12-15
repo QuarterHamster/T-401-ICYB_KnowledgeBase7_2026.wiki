@@ -1867,7 +1867,7 @@
 
 ### Compliance Standards
 - **Definition:** Industry-specific standards an organisation must meet when handling certain kinds of data.
-- **Context/Example:** PCI-DLecture 11: Principles of Defense, slide for payment cards, HIPAA for US medical data, and SOC 2 audits for service providers such as SaaS and cloud.
+- **Context/Example:** PCI-DSS for payment cards, HIPAA for US medical data, and SOC 2 audits for service providers such as SaaS and cloud.
 - **Related Concepts:** Security Frameworks and Standards, EU Security Regulations.
 - **Source:** Lecture 11: Principles of Defense, slide 21.
 
