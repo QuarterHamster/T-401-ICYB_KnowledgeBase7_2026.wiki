@@ -28,10 +28,6 @@
 
 - An AI-powered pair programming tool that operates through the command-line interface. It allows developers to generate, modify, review and debug source code using large language models.
 
-## Aider
-
-- An AI-powered pair programming tool that operates through the command-line interface. It allows developers to generate, modify, review and debug source code using large language models.
-
 ## CyberGym
 
 - A cybersecurity benchmarking framework designed to evaluate the capabilities of AI agents using real-world software vulnerabilities. It allows researchers to measure and compare agent performance.
