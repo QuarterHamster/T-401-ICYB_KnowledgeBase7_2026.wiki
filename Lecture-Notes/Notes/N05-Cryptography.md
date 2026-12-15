@@ -1,12 +1,19 @@
 # 27th November Topic: Cryptography
-## Short summary:
-Never roll your own crypto.  
-A general-purpose hash is designed to be cheap. Use a vetted password hash function implementation, and its defaults.  
-Do not invent your own Random Number Generator, because it's much more likely to make mistakes.  
-Use asymmetric encryption to agree on a shared key.
-Use symmetric encryption for the data.  
-Hashing functions have a lifetime due to escalation of computation.  
-Need Certificate Authority key to be able to claim who they are and prevent Man-In-The-Middle Attack.  
+## Short summary
+
+The lecture covered cryptography basics, including never rolling your own crypto, using vetted password hash functions, and using asymmetric encryption for key agreement. It also covered hashing function limitations and the need for a Certificate Authority for secure communication.
+
+* Never roll your own crypto.
+* A general-purpose hash is designed to be cheap. Use a vetted password hash function implementation and its defaults.
+* Do not invent your own Random Number Generator, because mistakes are much more likely.
+* Use asymmetric encryption to agree on a shared key.
+* Use symmetric encryption for the data.
+* Hashing functions have a lifetime due to the escalation of computation.
+* A Certificate Authority key is needed to claim identity and prevent a Man-in-the-Middle attack.
+
+## Lab 5 summary
+
+The lab covered privilege escalation through three attack vectors: `sudo`, SUID, and `cron`. The goal was to find the flags in a Debian virtual machine, though the `sudo` exploit was powerful enough to let you find where the flags were stored.
 
 
 ## Terminology/Concepts:
