@@ -1325,25 +1325,25 @@
 - **Related Concepts:** AI Agent, Human Oversight, Automation.
 - **Source:** Lecture 13: AI Agents.
 
-### Level 1: Chatbot
+#### Level 1: Chatbot
 - **Definition:** An AI system that responds to user questions without independently using external tools.
 - **Context/Example:** A basic chatbot explaining a cybersecurity concept.
 - **Related Concepts:** LLM, Agent Autonomy.
 - **Source:** Lecture 13: AI Agents.
 
-### Level 2: Tool-User
+#### Level 2: Tool-User
 - **Definition:** An AI agent capable of calling external tools when required by a user request.
 - **Context/Example:** An AI assistant using a search engine to retrieve information.
 - **Related Concepts:** Tool Calling, MCP, Agent Autonomy.
 - **Source:** Lecture 13: AI Agents.
 
-### Level 3: Task Solver
+#### Level 3: Task Solver
 - **Definition:** An AI agent capable of independently completing a predefined task through multiple actions.
 - **Context/Example:** A coding agent fixing a programming error and running unit tests.
 - **Related Concepts:** Coding Agents, Agent Loop, Automation.
 - **Source:** Lecture 13: AI Agents.
 
-### Level 4: Autonomous Agent
+#### Level 4: Autonomous Agent
 - **Definition:** An AI agent capable of establishing goals and performing tasks proactively with limited human intervention.
 - **Context/Example:** An agent periodically checking outstanding tasks and notifying its user when attention is required.
 - **Related Concepts:** Agent Autonomy, Agent Loop, Automation.
