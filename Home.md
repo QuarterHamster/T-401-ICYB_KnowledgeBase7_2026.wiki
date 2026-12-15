@@ -72,7 +72,7 @@ All tools and commands which were featured in the lecture or used in the labs.
 | Sindri Freysson (QuarterHamster) | sindrif25 | Cryptography|
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
 | Tryggvi Þór Bogason (Tryggos)| tryggvi25 | Operating System|
-| Davíð Einar Ingólfsson | davidi23 | L3 CLI and L13 AI agents |
+| Davíð Einar Ingólfsson (DavidEinar1) | davidi23 | L3 CLI and L13 AI agents |
 | Arnar Karlsson (arnar1234) | arnark25 | Introduction |
 | Guðjón Bjarki Árnason (GudjonBjarki)| gudjona25 | Binary Exploitation  |
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L7 Networks & L8 Web Security |
