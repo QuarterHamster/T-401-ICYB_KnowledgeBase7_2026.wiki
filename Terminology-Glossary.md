@@ -1241,6 +1241,39 @@
 - **Related Concepts:** Access Control, Attack Surface, robots.txt.
 - **Source:** Lecture 08: Web Security, slide 26.
 
+## Artificial Intelligence and Machine Learning
+
+### AI (Artifical intelligence)
+- **Definition:** A field in computer science for developing systems that can process input and make decisions based on processing. 
+- **Context/Example:** Recognizing images, generating text or making decisions based on collected data.
+- **Related Concepts:** Machine Learning, Deep Learning, LLM.
+- **Source:** Lecture 13: AI Agents.
+
+### Machine Learning (ML)
+- **Definition:** A subset of AI in which computer systems learn patterns from data rather than relying entirely on explicitly programmed rules.
+- **Context/Example:** Training a model to classify emails as legitimate or spam.
+- **Related Concepts:** AI, Deep Learning, Training Data.
+- **Source:** Lecture 13: AI Agents.
+
+### Deep learning (DL)
+- **Definition:** A subset of machine learning that uses neural networks with multiple layers to learn complex patterns.
+- **Context/Example:** Recognizing objects in photographs or processing natural language.
+- **Related Concepts:** Machine Learning, Neural Networks, LLM.
+- **Source:** Lecture 13: AI Agents.
+
+### Large Language Model (LLM)
+- **Definition:** An AI model trained on large quantities of data to process and generate language by predicting tokens.
+- **Context/Example:** ChatGPT generating an explanation of a programming concept.
+- **Related Concepts:** Deep Learning, Tokenization, Generative AI.
+- **Source:** Lecture 13: AI Agents.
+
+### Reinforcement Learning (RL)
+- **Definition:** A machine learning technique where a system learns which actions to perform through rewards and penalties.
+- **Context/Example:** Training an AI to play a game by rewarding successful decisions.
+- **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
+- **Source:** Lecture 13: AI Agents.
+
+
 ## AI Security
 
 ### Prompts injection
