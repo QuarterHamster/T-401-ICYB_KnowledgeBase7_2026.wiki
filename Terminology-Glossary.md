@@ -1821,6 +1821,182 @@
 - **Related Concepts:** Adversarial Example, LogoMorph.
 - **Source:** Lecture 14: AI and Phishing, slides 44, 53–55.
 
+## Principles of Defense
+
+### 3-2-1 Backup Rule
+- **Definition:** Keep 3 copies of your data, on 2 different media types, with 1 copy offsite and offline.
+- **Context/Example:** Ransomware targets backups first, so one copy must be unreachable from the network. Immutable backups cannot be changed or deleted, even by an administrator, for a set period.
+- **Related Concepts:** Recovery Point Objective (RPO), Corrective Control, Availability.
+- **Source:** Lecture 11: Principles of Defense, slide 25.
+
+### Administrative Layer
+- **Definition:** The defense-in-depth layer made of policies and procedures: people, technology management and operations.
+- **Context/Example:** MFA, password policies and training; patch management and risk assessment; the principle of least privilege.
+- **Related Concepts:** Physical Layer, Technical Layer, Defense in Depth.
+- **Source:** Lecture 11: Principles of Defense, slide 13.
+
+### Availability
+- **Definition:** Systems work when they are needed. One of the three goals of the CIA triad.
+- **Context/Example:** An attacker can take availability away without reading anything, through floods, resource exhaustion or a failing dependency. Rate limits, spare capacity, redundancy and failover keep it up.
+- **Related Concepts:** Confidentiality, Integrity, RTO, RPO.
+- **Source:** Lecture 11: Principles of Defense, slide 4, 24.
+
+### Bug Bounty
+- **Definition:** Crowdsourced security testing where companies pay independent researchers to find and report vulnerabilities; the "gig economy" of security.
+- **Context/Example:** You find it, you report it, they reproduce it, they pay. Platforms include HackerOne, Bugcrowd, Intigriti and Defend Iceland. With no programme, use coordinated disclosure: tell the owner (or CERT-IS) first, and publish after a deadline, usually 90 days.
+- **Related Concepts:** Rules of Engagement, Capture the Flag (CTF).
+- **Source:** Lecture 11: Principles of Defense, slide 28.
+
+### Capture the Flag (CTF)
+- **Definition:** A cybersecurity competition where participants solve challenges to find a hidden string of text, the "flag".
+- **Context/Example:** Jeopardy style sorts challenges by topic and difficulty and suits beginners. Attack-defense has teams defend their own server while attacking others, as in Lab 11.
+- **Related Concepts:** Bug Bounty, Rules of Engagement.
+- **Source:** Lecture 11: Principles of Defense, slide 27.
+
+### Chain of Custody
+- **Definition:** The documented handling of evidence from collection onwards, so it can be used in legal action.
+- **Context/Example:** Don't just reboot a breached server; preserve the evidence first. Logs should leave the host as they are written, to an append-only store.
+- **Related Concepts:** Incident Response Plan (IRP), Detective Control.
+- **Source:** Lecture 11: Principles of Defense, slide 23.
+
+### Complete Mediation
+- **Definition:** Every access must be checked against the access control rules, even inside the internal network, with no blind caching of permissions.
+- **Context/Example:** Zero Trust is complete mediation at network scale: every request is checked, not just once at the door.
+- **Related Concepts:** Zero Trust, Fail-Safe Defaults.
+- **Source:** Lecture 11: Principles of Defense, slide 11, 32.
+
+### Compliance Standards
+- **Definition:** Industry-specific standards an organisation must meet when handling certain kinds of data.
+- **Context/Example:** PCI-DLecture 11: Principles of Defense, slide for payment cards, HIPAA for US medical data, and SOC 2 audits for service providers such as SaaS and cloud.
+- **Related Concepts:** Security Frameworks and Standards, EU Security Regulations.
+- **Source:** Lecture 11: Principles of Defense, slide 21.
+
+### Confidentiality
+- **Definition:** Only authorized parties can access the data. One of the three goals of the CIA triad.
+- **Context/Example:** Hard drive encryption keeps a stolen laptop's data confidential.
+- **Related Concepts:** Integrity, Availability.
+- **Source:** Lecture 11: Principles of Defense, slide 4, 13.
+
+### Economy of Mechanism
+- **Definition:** Keep the security design simple, because complexity hides vulnerabilities.
+- **Context/Example:** One of Saltzer and Schroeder's design principles (1975).
+- **Related Concepts:** Open Design, Complete Mediation, Fail-Safe Defaults.
+- **Source:** Lecture 11: Principles of Defense, slide 11.
+
+### EU Security Regulations (GDPR, NIS2, CRA, DORA)
+- **Definition:** EU laws on data protection and cybersecurity, which apply in Iceland through EEA membership.
+- **Context/Example:** GDPR: privacy, consent and heavy fines for breaches. NIS2: mandatory security for essential entities such as energy, transport and health. CRA: security requirements for software and IoT products on the EU market. DORA: IT resilience for financial entities and their suppliers.
+- **Related Concepts:** Compliance Standards, Security Frameworks and Standards.
+- **Source:** Lecture 11: Principles of Defense, slide 20.
+
+### Fail-Safe Defaults
+- **Definition:** Access decisions are based on permission rather than exclusion: the default is "deny".
+- **Context/Example:** A firewall should block all traffic by default and only allow what is needed.
+- **Related Concepts:** Principle of Least Privilege (PoLP), Complete Mediation.
+- **Source:** Lecture 11: Principles of Defense, slide 10.
+
+### Incident Response Plan (IRP)
+- **Definition:** A prepared plan for what to do when a breach happens: the "fire drill".
+- **Context/Example:** It answers who to call and what to turn off. It starts from the assumption that you will be, or already are, breached.
+- **Related Concepts:** Chain of Custody, Security Checklist, Corrective Control.
+- **Source:** Lecture 11: Principles of Defense, slide 23.
+
+### Integrity
+- **Definition:** Data is trustworthy and unaltered. One of the three goals of the CIA triad.
+- **Context/Example:** Hashing and append-only logs help show that data or evidence has not been changed.
+- **Related Concepts:** Confidentiality, Availability, Hashing.
+- **Source:** Lecture 11: Principles of Defense, slide 4.
+
+### Open Design
+- **Definition:** Security should not depend on keeping the implementation secret.
+- **Context/Example:** Avoid security by obscurity: the design can be public, only keys stay secret.
+- **Related Concepts:** Security by Obscurity, Economy of Mechanism.
+- **Source:** Lecture 11: Principles of Defense, slide 11.
+
+### Physical Layer
+- **Definition:** The defense-in-depth layer that protects the hardware and premises.
+- **Context/Example:** Locks, cameras and guards. If a laptop is stolen (physical layer fails), disk encryption in the data layer still protects it.
+- **Related Concepts:** Technical Layer, Administrative Layer.
+- **Source:** Lecture 11: Principles of Defense, slide 13.
+
+### Psychological Acceptability
+- **Definition:** Security measures must be easy enough to use, or users will bypass them.
+- **Context/Example:** The most secure computer is unplugged and buried in concrete, and it is useless.
+- **Related Concepts:** Economy of Mechanism.
+- **Source:** Lecture 11: Principles of Defense, slide 5.
+
+### Recovery Point Objective (RPO)
+- **Definition:** How much data the organisation may lose in an outage, which decides how often to back up.
+- **Context/Example:** An RPO of one hour means backups at least every hour.
+- **Related Concepts:** Recovery Time Objective (RTO), 3-2-1 Backup Rule, Availability.
+- **Source:** Lecture 11: Principles of Defense, slide 24.
+
+### Recovery Time Objective (RTO)
+- **Definition:** How long a system may be down, which decides how quickly it must be restored.
+- **Context/Example:** A short RTO needs failover or fast, tested restores.
+- **Related Concepts:** Recovery Point Objective (RPO), Availability.
+- **Source:** Lecture 11: Principles of Defense, slide 24.
+
+### Risk Acceptance
+- **Definition:** Choosing to live with a risk because the fix costs more than the impact. Management signs off on it.
+- **Context/Example:** Leaving a low-impact issue unfixed because fixing it would cost more than it could ever lose.
+- **Related Concepts:** Risk Formula, Risk Mitigation, Risk Avoidance, Risk Transfer.
+- **Source:** Lecture 11: Principles of Defense, slide 7.
+
+### Risk Avoidance
+- **Definition:** Removing a risk by stopping the risky activity.
+- **Context/Example:** "We will not store credit card numbers."
+- **Related Concepts:** Risk Formula, Risk Mitigation, Risk Acceptance, Risk Transfer.
+- **Source:** Lecture 11: Principles of Defense, slide 7.
+
+### Risk Formula
+- **Definition:** Risk = Likelihood × Impact, where Likelihood = Threat × Vulnerability.
+- **Context/Example:** Threat: who attacks (a script kiddie, a nation state, an insider). Vulnerability: where we are weak (an unpatched bug). Impact: what we lose (data, fines, reputation). Risk is managed, not eliminated.
+- **Related Concepts:** Risk Mitigation, Risk Avoidance, Risk Acceptance, Risk Transfer.
+- **Source:** Lecture 11: Principles of Defense, slide 6.
+
+### Risk Mitigation
+- **Definition:** Reducing a risk's likelihood or impact to an acceptable level.
+- **Context/Example:** Patching a vulnerable server lowers likelihood; backups lower impact. Defense costs should not exceed the asset's value.
+- **Related Concepts:** Risk Formula, Risk Avoidance, Risk Acceptance, Risk Transfer.
+- **Source:** Lecture 11: Principles of Defense, slide 7, 8.
+
+### Risk Transfer
+- **Definition:** Moving a risk to a third party.
+- **Context/Example:** Buying cyber insurance, or using a cloud provider that takes on part of the risk.
+- **Related Concepts:** Risk Formula, Risk Mitigation, Risk Avoidance, Risk Acceptance.
+- **Source:** Lecture 11: Principles of Defense, slide 7.
+
+### Rules of Engagement
+- **Definition:** The scope and conditions under which security testing is allowed. The difference between hacking and crime is scope.
+- **Context/Example:** A bug bounty policy might say "only test *.dev.example.com" and "do not perform DDoS". In Iceland, articles 228 and 257 of the General Penal Code (19/1940) criminalise unauthorised access to and damage of data.
+- **Related Concepts:** Bug Bounty, Capture the Flag (CTF).
+- **Source:** Lecture 11: Principles of Defense, slide 29, 30.
+
+### Security Checklist
+- **Definition:** A written procedure that sets the expected steps and outcome, so they can be audited, trained and improved after mistakes.
+- **Context/Example:** Critical in real-time situations such as an incident, where people need to react quickly. Widely used in critical industries.
+- **Related Concepts:** Incident Response Plan (IRP), Security Frameworks and Standards.
+- **Source:** Lecture 11: Principles of Defense, slide 18.
+
+### Security Frameworks and Standards
+- **Definition:** Established blueprints for running and implementing security, so you don't reinvent the wheel.
+- **Context/Example:** For organisations: ISO/IEC 27000 (information security management) and NIST CSF (Identify, Protect, Detect, Respond, Recover). For developers and ops: CIS Controls and OWASP.
+- **Related Concepts:** Compliance Standards, EU Security Regulations, Security Checklist.
+- **Source:** Lecture 11: Principles of Defense, slide 19.
+
+### Technical Layer
+- **Definition:** The defense-in-depth layer made of technology controls: network, host, application and data.
+- **Context/Example:** Firewalls, DMZ, VPN and intrusion detection; antivirus and monitoring; input validation and secure code; authorization, encryption, hashing and backups.
+- **Related Concepts:** Physical Layer, Administrative Layer.
+- **Source:** Lecture 11: Principles of Defense, slide 13.
+
+### Zero Trust
+- **Definition:** A security model with no trusted "inside" network: never trust, always verify. Every request is authenticated, authorised and encrypted.
+- **Context/Example:** It replaces the outdated "castle and moat" model, because of cloud and remote work. It is enforced with short-lived scoped tokens and passkeys instead of passwords.
+- **Related Concepts:** Complete Mediation, Principle of Least Privilege (PoLP).
+- **Source:** Lecture 11: Principles of Defense, slide 32.
+
 ## Threat Modelling
 
 <a name="Asset"></a>
