@@ -23,7 +23,7 @@ After the final exam, we patched the missing material, finalized the Home page, 
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L07 Networks & L08 Web Security |
 | Einar Friðfinnur Alfreðsson | einara24 | L6 OSINT, L12 Threat Modeling  |
 | Sigurður Jóhann Andrésson (Pinguleader) | sigurdura18 | L14 Phishing |
-| Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
+| Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense, miscellaneous |
 
 ### Individual Contributions
 - **Sigurður Jóhann Andrésson (Pinguleader):** Covered Lecture 14 (AI and Phishing): the lecture notes (N14), tools (C14), online resources (L14) and the "Phishing and AI" terms in the Terminology Glossary.
