@@ -7,8 +7,7 @@ Insert a short summary of the lecture and the assignment. First about the lectur
 Fx: We finished the subject of network smth smth..
 In today's assignment we scanned a network for IP number, for which at vital tool was gobusters. (No more tools mentioned here! See subsection below!!!)
 
-The lecture went over topics economics of defense, defense design principles, defense in depth, standards (and regulations), defense frameworks, checklist, incident response and recovery  CTFs and Bug Bounties
-
+The lecture went over topics economics of defense, defense design principles, defense in depth, standards (and EU/EEA regulations), defense frameworks, checklist, incident response and recovery, CTFs and Bug Bounties. The recurring theme is that we as defenders should not only wear belts, but suspenders as well. 
 ## Terminology/Concepts:
 - DNS (Domain Name Service)
 - IP (Internet Protocol
