@@ -1273,6 +1273,150 @@
 - **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
 - **Source:** Lecture 13: AI Agents.
 
+### Reinforcement Learning (RL)
+- **Definition:** A machine learning technique where a system learns which actions to perform through rewards and penalties.
+- **Context/Example:** Training an AI to play a game by rewarding successful decisions.
+- **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
+- **Source:** Lecture 13: AI Agents.
+
+### Reinforcement Learning (RL)
+- **Definition:** A machine learning technique where a system learns which actions to perform through rewards and penalties.
+- **Context/Example:** Training an AI to play a game by rewarding successful decisions.
+- **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
+- **Source:** Lecture 13: AI Agents.
+
+## AI Training and Data
+
+### Training Data
+- **Definition:** Information used during the training process to teach an AI model patterns and relationships.
+- **Context/Example:** Training an LLM using books, websites, source code and public records.
+- **Related Concepts:** Machine Learning, Data Annotation, Fine-Tuning.
+- **Source:** Lecture 13: AI Agents.
+
+### Data Annotation
+- **Definition:** The process of labeling, categorizing or evaluating data to make it useful for AI training.
+- **Context/Example:** A language specialist identifying incorrect Icelandic translations produced by an AI model.
+- **Related Concepts:** Training Data, HITL, Supervised Learning.
+- **Source:** Lecture 13: AI Agents.
+
+### Reinforcement Learning from Human Feedback (RLHF)
+- **Definition:** A training technique that uses human feedback to guide an AI model towards preferred behavior.
+- **Context/Example:** Human reviewers rank model responses according to their quality and helpfulness.
+- **Related Concepts:** Reinforcement Learning, Human in the Loop, AI Alignment.
+- **Source:** Lecture 13: AI Agents.
+
+### Human in the Loop (HITL)
+- **Definition:** An approach where humans participate in the training, evaluation or operation of an automated system.
+- **Context/Example:** A human reviewing an AI-generated decision before it is approved.
+- **Related Concepts:** RLHF, Data Annotation, Human Oversight.
+- **Source:** Lecture 13: AI Agents.
+
+### A/B Testing
+- **Definition:** A method of comparing two versions of a system or response to determine which performs better.
+- **Context/Example:** Presenting two AI-generated answers to human reviewers and recording which answer they prefer.
+- **Related Concepts:** HITL, Model Evaluation, Feedback Learning.
+- **Source:** Lecture 13: AI Agents.
+
+## AI Agents and Automation
+
+### AI Agent
+- **Definition:** A system in which an AI model dynamically determines the actions and control flow of an application.
+- **Context/Example:** An AI agent selecting appropriate tools to complete a software development task.
+- **Related Concepts:** LLM, Agent Loop, Agent Autonomy.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Harness
+- **Definition:** The software infrastructure surrounding an AI model that manages its tools, memory, execution and interactions with its environment.
+- **Context/Example:** A harness providing a coding agent with controlled access to files and testing tools.
+- **Related Concepts:** AI Agent, Agent Loop, MCP.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Autonomy
+- **Definition:** The degree to which an AI agent can make decisions and perform tasks independently of human intervention.
+- **Context/Example:** A chatbot answering individual questions has less autonomy than an agent independently completing tasks.
+- **Related Concepts:** AI Agent, Human Oversight, Automation.
+- **Source:** Lecture 13: AI Agents.
+
+### Level 1: Chatbot
+- **Definition:** An AI system that responds to user questions without independently using external tools.
+- **Context/Example:** A basic chatbot explaining a cybersecurity concept.
+- **Related Concepts:** LLM, Agent Autonomy.
+- **Source:** Lecture 13: AI Agents.
+
+### Level 2: Tool-User
+- **Definition:** An AI agent capable of calling external tools when required by a user request.
+- **Context/Example:** An AI assistant using a search engine to retrieve information.
+- **Related Concepts:** Tool Calling, MCP, Agent Autonomy.
+- **Source:** Lecture 13: AI Agents.
+
+### Level 3: Task Solver
+- **Definition:** An AI agent capable of independently completing a predefined task through multiple actions.
+- **Context/Example:** A coding agent fixing a programming error and running unit tests.
+- **Related Concepts:** Coding Agents, Agent Loop, Automation.
+- **Source:** Lecture 13: AI Agents.
+
+### Level 4: Autonomous Agent
+- **Definition:** An AI agent capable of establishing goals and performing tasks proactively with limited human intervention.
+- **Context/Example:** An agent periodically checking outstanding tasks and notifying its user when attention is required.
+- **Related Concepts:** Agent Autonomy, Agent Loop, Automation.
+- **Source:** Lecture 13: AI Agents.
+
+### Level 5: Self-Improving Agent
+- **Definition:** An AI agent designed to improve its own capabilities or behavior over time.
+- **Context/Example:** An agent evaluating its previous performance and adjusting its working methods.
+- **Related Concepts:** Autonomous Agents, Feedback Learning.
+- **Source:** Lecture 13: AI Agents.
+
+### Coding Agents
+- **Definition:** AI agents designed to perform software development tasks such as writing, modifying, debugging and testing code.
+- **Context/Example:** An agent examining a code repository and proposing a bug fix.
+- **Related Concepts:** AI Agent, Agent Harness, Software Development.
+- **Source:** Lecture 13: AI Agents.
+
+### Multi-Agent Systems
+- **Definition:** Systems containing multiple agents that cooperate or perform specialized tasks towards a shared objective.
+- **Context/Example:** One agent plans software changes while another reviews and tests them.
+- **Related Concepts:** AI Agent, Agent Harness, Shared State.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Loop
+- **Definition:** A repeated execution process where an AI model selects actions, receives results and determines what to do next.
+- **Context/Example:** A coding agent repeatedly modifies and tests a program until the assigned task is completed.
+- **Related Concepts:** AI Agent, Tool Calling, Agent Harness.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Loop
+- **Definition:** A repeated execution process where an AI model selects actions, receives results and determines what to do next.
+- **Context/Example:** A coding agent repeatedly modifies and tests a program until the assigned task is completed.
+- **Related Concepts:** AI Agent, Tool Calling, Agent Harness.
+- **Source:** Lecture 13: AI Agents.
+
+## Tokens and Computational Resources
+
+### Tokenization
+- **Definition:** The process of dividing text into smaller units called tokens that an AI model can process.
+- **Context/Example:** A sentence being divided into words, parts of words and punctuation.
+- **Related Concepts:** LLM, Input Tokens, Output Tokens.
+- **Source:** Lecture 13: AI Agents.
+
+### Input Tokens
+- **Definition:** Tokens representing the information supplied to an AI model for processing.
+- **Context/Example:** The tokens representing a user's question and relevant conversation history.
+- **Related Concepts:** Tokenization, Context Window, Output Tokens.
+- **Source:** Lecture 13: AI Agents.
+
+### Output Tokens
+- **Definition:** Tokens generated by an AI model while processing a request and producing a response.
+- **Context/Example:** The tokens generated when an AI assistant writes an explanation.
+- **Related Concepts:** Tokenization, Input Tokens, LLM.
+- **Source:** Lecture 13: AI Agents.
+
+### Token Usage and Computational Costs
+- **Definition:** The measurement of tokens processed and generated by an AI model as an approximate indicator of resource consumption.
+- **Context/Example:** AI providers using token counts to determine usage costs, monitor demand and detect excessive looping.
+- **Related Concepts:** Input Tokens, Output Tokens, GPU, Agent Loop.
+- **Source:** Lecture 13: AI Agents.
+
 
 ## AI Security
 
@@ -1316,6 +1460,22 @@
 - **Context/Example:** John sends in a legitamite prompt and gets flagged
 - **Source:** Lecture 9 slides
 
+### Dual-Use Technology
+- **Definition:** Technology that can be used for both beneficial and malicious purposes.
+- **Context/Example:** AI security agents being used for authorized security assessments or unauthorized cyberattacks.
+- **Related Concepts:** AI Security, AI Agents, Penetration Testing.
+- **Source:** Lecture 13: AI Agents.
 
+### Backdoor
+- **Definition:** A hidden mechanism that allows normal security or authentication controls to be bypassed.
+- **Context/Example:** An untrusted software repository containing hidden code that grants unauthorized access to a computer.
+- **Related Concepts:** Malware, Supply Chain Attacks, Unauthorized Access.
+- **Source:** Lecture 13: AI Agents.
+
+### Natural Language User Interface (NLUI)
+- **Definition:** A user interface that allows people to interact with computer systems using ordinary human language instead of predefined commands.
+- **Context/Example:** Asking an AI assistant to summarize a document instead of manually navigating application menus.
+- **Related Concepts:** LLM, GUI, CLI, AI Agents.
+- **Source:** Lecture 13: AI Agents.
 
 
