@@ -10,3 +10,6 @@ After the second week, we received a review of our wiki, and it was not stellar 
 
 ### Conclusion
 After the final exam, we patched the missing material, finalized the Home page, and wrote this reflection. Despite the difficulties caused by circumstances of our own making and forces outside our control, we have made major improvements to the Knowledge Base and grown as individuals. In the end, the group's biggest obstacle was our lack of experience with organization at this scale, as well as not fully understanding what a Knowledge Base even was. We treated it not as a repository to gather and share information, but as a chore of an assignment worth 10% of our grade. In the future, we will be much better equipped to collaborate and share information effectively. A better strategy would be to divide the 10 members into smaller subgroups, each collectively responsible for a specific task (such as templates, lectures, or the sidebar), and have them cross-examine and hold each other accountable. Randomizing the subgroup members would also ensure that everybody gets to know each other, building mutual understanding and trust.
+
+### Individual Contributions
+- **Sigurður Jóhann Andrésson (Pinguleader):** Covered Lecture 14 (AI and Phishing): the lecture notes (N14), tools (C14), online resources (L14) and the "Phishing and AI" terms in the Terminology Glossary.
