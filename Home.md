@@ -75,7 +75,7 @@ All tools and commands which were featured in the lecture or used in the labs.
 | Arnar Karlsson (arnar1234) | arnark25 | L01 Introduction |
 | Guðjón Bjarki Árnason (GudjonBjarki) | gudjona25 | L10 Binary Exploitation |
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L07 Networks & L08 Web Security |
-| Einar Friðfinnur Alfreðsson | einara224 | L6 OSINT, L12 Threat Modeling  |
+| Einar Friðfinnur Alfreðsson | einara24 | L6 OSINT, L12 Threat Modeling  |
 | Sigurður Jóhann Andrésson (Pinguleader) | sigurdura18 | L14 Phishing |
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
 
