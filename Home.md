@@ -23,10 +23,10 @@ All lecture notes, including terms related to the lectures and the commands & to
 [[N13-AI Agents|N13-AI Agents]]  
 [[N14-Phishing|N14-Phishing]]
 ### Terminology Glossary
-All terms and their definitions we come across and would like to document. This page is thought of as an endpoint, no links to other pages are from here. 
-[[Terminology Glossary Template|Terminology-Glossary-Template]]
+All terms and their definitions we come across and would like to document. This page is thought of as an endpoint, no links to other pages are from here.  
+[[Terminology Glossary Template|Terminology-Glossary-Template]]  
 **Glossary**  
-[[Terminology Glossary|Terminology-Glossary]]
+[[Terminology Glossary|Terminology-Glossary]]  
 ### Online Resources Library
 The online resources we come across and would like to document in addition to further research in our studies. 
 [[Online Resources Library Template|Online-Resources-Library-Template]]  
