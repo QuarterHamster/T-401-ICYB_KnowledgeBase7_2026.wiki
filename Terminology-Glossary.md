@@ -419,7 +419,7 @@
 - **Definition:** A chain of trust is established by validating each component of hardware and software from the end entity up to a trusted root (such as a root certificate authority or hardware root of trust). It is intended to ensure that only trusted software and hardware can be used while still retaining flexibility.
 - **Context/Example:** During secure boot or TLS certificate validation, each stage verifies the digital signature of the next component before loading it, ending at a pre-trusted root anchor stored in firmware or a browser trust store.
 - **Related Concepts:** Root of Trust, Public Key Infrastructure (PKI), Digital Signature, Certificate Authority, Secure Boot.
-- **Source:** Lecture 05: Cryptography; NIST SP 800-193.
+- **Source:** Lecture 05: Cryptography / [Let's Encrypt](https://letsencrypt.org/certificates/).
 
 ### Cryptographic
 - **Definition:** The practice of protecting information by converting it into a form that is unreadable without a specific key or algorithm.
@@ -445,43 +445,43 @@
 - **Definition:** The process of applying a hash function to input data to produce a value known as a hash or digest. Cryptographic hash functions produce fixed-length outputs regardless of the size of the input. The same input always produces the same hash when using the same hash function, while even a small modification to the input will typically produce a significantly different output. Unlike encryption, cryptographic hashing is designed to be a one-way process.
 - **Context/Example:** A system administrator can calculate and store the hash of an important configuration file. If the file is later modified, its newly calculated hash will almost certainly differ from the original hash, indicating that the integrity of the file has changed.
 - **Related Concepts:** SHA-256, Data Integrity, Cryptography, Hash Collision, One-Way Function.
-- **Source:** Lab 3: Command Line Utilities; Lecture 05: Cryptography.
+- **Source:** Lab 3: Command Line Utilities / Lecture 05: Cryptography.
 
 ### Man-In-The-Middle Attack
 - **Definition:** An active attack in which an adversary secretly intercepts, relays, and potentially alters communications between two parties who believe they are communicating directly with each other.
 - **Context/Example:** On an unauthenticated or rogue Wi-Fi access point, an attacker positions themselves between a client and a server to capture session data or downgrade connections if certificate validation is bypassed.
 - **Related Concepts:** TLS/SSL, Certificate Authority, Authentication, Spoofing, Replay Attacks.
-- **Source:** OWASP / Standard Network Security Reference.
+- **Source:** [IBM, What is a man-in-the-middle (MITM) attack?](https://www.ibm.com/think/topics/man-in-the-middle).
 
 ### Message Authentication Code
 - **Definition:** A short piece of information (authentication tag) generated using a secret key and input data to verify both data integrity and authenticity for parties that share the secret key. Unlike a plain cryptographic hash, a MAC requires knowledge of the secret key to generate or verify.
 - **Context/Example:** An API client and server share a secret key and compute an HMAC (Hash-based Message Authentication Code) over a request payload and timestamp so the receiver can confirm the message was not altered and came from a key holder.
 - **Related Concepts:** HMAC, Symmetric Cryptography, Data Integrity, Authentication, Signature.
-- **Source:** FIPS 198-1 (HMAC) / Standard Cryptography Reference.
+- **Source:** [NIST SP 800-224](https://csrc.nist.gov/pubs/sp/800/224/ipd)/ [A Graduate Course in Applied Cryptography,page 233](https://toc.cryptobook.us/book.pdf#page=233).
 
 ### Nonce
 - **Definition:** A "number used once" — an arbitrary or counter-based value included in a cryptographic protocol or authentication exchange so an old message cannot be reused.
 - **Context/Example:** A server issues a random nonce during a challenge-response login flow so an attacker who captures the response cannot replay it in a future session.
 - **Related Concepts:** Replay Attacks, Initialization Vector (IV), Challenge-Response Authentication, Random Number Generator.
-- **Source:** Standard Cryptography Reference.
+- **Source:** [NIST](https://csrc.nist.gov/glossary/term/nonce)
 
 ### Non-repudiation
 - **Definition:** A security property providing proof of origin and integrity of data so that a sender cannot credibly deny having sent a message or performed an action, and a recipient cannot deny receiving it.
 - **Context/Example:** When a user signs a financial transaction or contract using their private cryptographic key, non-repudiation ensures they cannot later claim they did not authorize it, because only that private key could have produced a valid signature verifiable with the matching public key.
 - **Related Concepts:** Signature, Asymmetric Encryption, Public Key Infrastructure (PKI), Accountability, Auditing.
-- **Source:** ISO/IEC 27000 / Standard Information Security Reference.
+- **Source:** [A Graduate Course in Applied Cryptography,page 544](https://toc.cryptobook.us/book.pdf#page=544) / Lecture 05: Cryptography.
 
 ### Pepper
 - **Definition:** A secret, system-wide value appended to a password (often alongside a per-user salt) before hashing so that an attacker who compromises only the password database still lacks the pepper stored separately in configuration or a hardware security module.
 - **Context/Example:** An application hashes `password + salt + pepper` using Argon2 or bcrypt and stores the pepper in an environment secret or KMS rather than in the user table.
 - **Related Concepts:** Salt, Hashing, Password Storage, Key Management.
-- **Source:** OWASP Password Storage Cheat Sheet.
+- **Source:** [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html).
 
 ### Privilege Escalation
-- **Definition:** A type of attack or flaw in which a user or process gains higher access permissions or capabilities than originally intended or authorized on a system. Vertical privilege escalation elevates access to a higher role (such as standard user to administrator/root), while horizontal privilege escalation accesses resources belonging to another peer user at the same privilege level.
-- **Context/Example:** A low-privilege local user exploits a misconfigured setuid binary or unpatched kernel vulnerability to spawn a root shell with full administrative control over the host.
-- **Related Concepts:** Least Privilege, Access Control, Vulnerability Exploitation, Sandboxing.
-- **Source:** NIST / OWASP Security Reference.
+- **Definition:** A cyberattack technique in which a threat actor alters or elevates their permissions inside a target system after gaining initial access—typically by raising the privileges of a compromised low-level account or taking over a higher-privilege account. IBM categorizes this into **vertical privilege escalation** (privilege elevation from lower to higher permissions, such as basic user to administrator/root) and **horizontal privilege escalation** (lateral movement to another account with a similar permission level to expand reach).
+- **Context/Example:** After compromising a lower-privilege account (such as via phishing or stolen credentials), an attacker may exploit software flaws like a buffer overflow, abuse misconfigured permissions or `sudo` rights on Linux, or use techniques such as Windows UAC bypass or DLL hijacking to gain higher-level or root access.
+- **Related Concepts:** Principle of Least Privilege, Access Control, Vulnerability Exploitation, Lateral Movement, Multifactor Authentication (MFA).
+- **Source:** [IBM, What is privilege escalation?](https://www.ibm.com/think/topics/privilege-escalation)
 
 ### Random Number Generator
 - **Definition:** A device or algorithm that generates a sequence of numbers that appear random.
@@ -495,25 +495,25 @@
 - **Definition:** A network attack in which an adversary captures valid transmitted data or authentication messages and re-transmits them later to trick the receiver into repeating an action or granting unauthorized access.
 - **Context/Example:** An attacker records a valid authentication token or payment request and replays it later; protocols counter this using timestamps, sequence numbers, or single-use nonces.
 - **Related Concepts:** Nonce, Timestamp, Man-In-The-Middle Attack, Authentication, Session Security.
-- **Source:** Standard Network Security Reference.
+- **Source:** Lecture 05: Cryptography.
 
 ### Salt
 - **Definition:** Random data generated per input (such as per user password) and combined with the input before hashing so identical inputs produce different hashes and precomputed lookup attacks are defeated.
 - **Context/Example:** Two users who both choose `Password123` get distinct random salts, resulting in different stored password hashes even if two users share the same password.
 - **Related Concepts:** Pepper, Hashing, Password Storage, Random Number Generator.
-- **Source:** OWASP Password Storage Cheat Sheet.
+- **Source:** [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html).
 
 ### SHA-256
 - **Definition:** Secure Hash Algorithm 256-bit (SHA-256) is a cryptographic hash function belonging to the SHA-2 family. It converts input data of any supported size into a fixed-length hash value consisting of 256 bits, commonly represented using 64 hexadecimal characters. SHA-256 is designed to make recovering the original input from its hash or finding two different inputs with the same hash computationally infeasible.
 - **Context/Example:** Using `sha256sum file.txt` calculates the SHA-256 hash of a file. The resulting hash can be compared against a previously calculated or trusted hash to determine whether the file has been modified.
 - **Related Concepts:** Hashing, Hash, Data Integrity, Collision Resistance, Cryptographic.
-- **Source:** Lecture 05: Cryptography.
+- **Source:** [RFC 6234](https://www.rfc-editor.org/info/rfc6234/#section-4.1)Lecture 05: Cryptography.
 
 ### Signature
 - **Definition:** In cryptography (a digital signature), a mathematical scheme using asymmetric cryptography where a sender signs data with a private key so any recipient with the corresponding public key can verify authenticity, integrity, and non-repudiation.
 - **Context/Example:** A software vendor signs a release package with its private signing key, and the operating system verifies the signature using the vendor's public key before allowing installation.
 - **Related Concepts:** Asymmetric Encryption, Public Key Infrastructure (PKI), Non-repudiation, Hash, Certificate Authority.
-- **Source:** FIPS 186 / Lecture 05: Cryptography.
+- **Source:** [A Graduate Course in Applied Cryptography,page 542](https://toc.cryptobook.us/book.pdf#page=542) / Lecture 05: Cryptography.
 
 ### Zero-Knowledge Proof
 - **Definition:** A cryptographic protocol in which one party (the prover) can convince another party (the verifier) that a statement is true without revealing any information beyond the validity of the statement itself. Zero-knowledge proofs satisfy completeness, soundness, and zero-knowledge properties.
@@ -1241,6 +1241,165 @@
 - **Related Concepts:** Access Control, Attack Surface, robots.txt.
 - **Source:** Lecture 08: Web Security, slide 26.
 
+## Artificial Intelligence and Machine Learning
+
+### AI (Artifical intelligence)
+- **Definition:** A field in computer science for developing systems that can process input and make decisions based on processing. 
+- **Context/Example:** Recognizing images, generating text or making decisions based on collected data.
+- **Related Concepts:** Machine Learning, Deep Learning, LLM.
+- **Source:** Lecture 13: AI Agents.
+
+### Machine Learning (ML)
+- **Definition:** A subset of AI in which computer systems learn patterns from data rather than relying entirely on explicitly programmed rules.
+- **Context/Example:** Training a model to classify emails as legitimate or spam.
+- **Related Concepts:** AI, Deep Learning, Training Data.
+- **Source:** Lecture 13: AI Agents.
+
+### Deep learning (DL)
+- **Definition:** A subset of machine learning that uses neural networks with multiple layers to learn complex patterns.
+- **Context/Example:** Recognizing objects in photographs or processing natural language.
+- **Related Concepts:** Machine Learning, Neural Networks, LLM.
+- **Source:** Lecture 13: AI Agents.
+
+### Large Language Model (LLM)
+- **Definition:** An AI model trained on large quantities of data to process and generate language by predicting tokens.
+- **Context/Example:** ChatGPT generating an explanation of a programming concept.
+- **Related Concepts:** Deep Learning, Tokenization, Generative AI.
+- **Source:** Lecture 13: AI Agents.
+
+### Reinforcement Learning (RL)
+- **Definition:** A machine learning technique where a system learns which actions to perform through rewards and penalties.
+- **Context/Example:** Training an AI to play a game by rewarding successful decisions.
+- **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
+- **Source:** Lecture 13: AI Agents.
+
+## AI Training and Data
+
+### Training Data
+- **Definition:** Information used during the training process to teach an AI model patterns and relationships.
+- **Context/Example:** Training an LLM using books, websites, source code and public records.
+- **Related Concepts:** Machine Learning, Data Annotation, Fine-Tuning.
+- **Source:** Lecture 13: AI Agents.
+
+### Data Annotation
+- **Definition:** The process of labeling, categorizing or evaluating data to make it useful for AI training.
+- **Context/Example:** A language specialist identifying incorrect Icelandic translations produced by an AI model.
+- **Related Concepts:** Training Data, HITL, Supervised Learning.
+- **Source:** Lecture 13: AI Agents.
+
+### Reinforcement Learning from Human Feedback (RLHF)
+- **Definition:** A training technique that uses human feedback to guide an AI model towards preferred behavior.
+- **Context/Example:** Human reviewers rank model responses according to their quality and helpfulness.
+- **Related Concepts:** Reinforcement Learning, Human in the Loop, AI Alignment.
+- **Source:** Lecture 13: AI Agents.
+
+### Human in the Loop (HITL)
+- **Definition:** An approach where humans participate in the training, evaluation or operation of an automated system.
+- **Context/Example:** A human reviewing an AI-generated decision before it is approved.
+- **Related Concepts:** RLHF, Data Annotation, Human Oversight.
+- **Source:** Lecture 13: AI Agents.
+
+### A/B Testing
+- **Definition:** A method of comparing two versions of a system or response to determine which performs better.
+- **Context/Example:** Presenting two AI-generated answers to human reviewers and recording which answer they prefer.
+- **Related Concepts:** HITL, Model Evaluation, Feedback Learning.
+- **Source:** Lecture 13: AI Agents.
+
+## AI Agents and Automation
+
+### AI Agent
+- **Definition:** A system in which an AI model dynamically determines the actions and control flow of an application.
+- **Context/Example:** An AI agent selecting appropriate tools to complete a software development task.
+- **Related Concepts:** LLM, Agent Loop, Agent Autonomy.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Harness
+- **Definition:** The software infrastructure surrounding an AI model that manages its tools, memory, execution and interactions with its environment.
+- **Context/Example:** A harness providing a coding agent with controlled access to files and testing tools.
+- **Related Concepts:** AI Agent, Agent Loop, MCP.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Autonomy
+- **Definition:** The degree to which an AI agent can make decisions and perform tasks independently of human intervention.
+- **Context/Example:** A chatbot answering individual questions has less autonomy than an agent independently completing tasks.
+- **Related Concepts:** AI Agent, Human Oversight, Automation.
+- **Source:** Lecture 13: AI Agents.
+
+#### Level 1: Chatbot
+- **Definition:** An AI system that responds to user questions without independently using external tools.
+- **Context/Example:** A basic chatbot explaining a cybersecurity concept.
+- **Related Concepts:** LLM, Agent Autonomy.
+- **Source:** Lecture 13: AI Agents.
+
+#### Level 2: Tool-User
+- **Definition:** An AI agent capable of calling external tools when required by a user request.
+- **Context/Example:** An AI assistant using a search engine to retrieve information.
+- **Related Concepts:** Tool Calling, MCP, Agent Autonomy.
+- **Source:** Lecture 13: AI Agents.
+
+#### Level 3: Task Solver
+- **Definition:** An AI agent capable of independently completing a predefined task through multiple actions.
+- **Context/Example:** A coding agent fixing a programming error and running unit tests.
+- **Related Concepts:** Coding Agents, Agent Loop, Automation.
+- **Source:** Lecture 13: AI Agents.
+
+#### Level 4: Autonomous Agent
+- **Definition:** An AI agent capable of establishing goals and performing tasks proactively with limited human intervention.
+- **Context/Example:** An agent periodically checking outstanding tasks and notifying its user when attention is required.
+- **Related Concepts:** Agent Autonomy, Agent Loop, Automation.
+- **Source:** Lecture 13: AI Agents.
+
+#### Level 5: Self-Improving Agent
+- **Definition:** An AI agent designed to improve its own capabilities or behavior over time.
+- **Context/Example:** An agent evaluating its previous performance and adjusting its working methods.
+- **Related Concepts:** Autonomous Agents, Feedback Learning.
+- **Source:** Lecture 13: AI Agents.
+
+### Coding Agents
+- **Definition:** AI agents designed to perform software development tasks such as writing, modifying, debugging and testing code.
+- **Context/Example:** An agent examining a code repository and proposing a bug fix.
+- **Related Concepts:** AI Agent, Agent Harness, Software Development.
+- **Source:** Lecture 13: AI Agents.
+
+### Multi-Agent Systems
+- **Definition:** Systems containing multiple agents that cooperate or perform specialized tasks towards a shared objective.
+- **Context/Example:** One agent plans software changes while another reviews and tests them.
+- **Related Concepts:** AI Agent, Agent Harness, Shared State.
+- **Source:** Lecture 13: AI Agents.
+
+### Agent Loop
+- **Definition:** A repeated execution process where an AI model selects actions, receives results and determines what to do next.
+- **Context/Example:** A coding agent repeatedly modifies and tests a program until the assigned task is completed.
+- **Related Concepts:** AI Agent, Tool Calling, Agent Harness.
+- **Source:** Lecture 13: AI Agents.
+
+## Tokens and Computational Resources
+
+### Tokenization
+- **Definition:** The process of dividing text into smaller units called tokens that an AI model can process.
+- **Context/Example:** A sentence being divided into words, parts of words and punctuation.
+- **Related Concepts:** LLM, Input Tokens, Output Tokens.
+- **Source:** Lecture 13: AI Agents.
+
+### Input Tokens
+- **Definition:** Tokens representing the information supplied to an AI model for processing.
+- **Context/Example:** The tokens representing a user's question and relevant conversation history.
+- **Related Concepts:** Tokenization, Context Window, Output Tokens.
+- **Source:** Lecture 13: AI Agents.
+
+### Output Tokens
+- **Definition:** Tokens generated by an AI model while processing a request and producing a response.
+- **Context/Example:** The tokens generated when an AI assistant writes an explanation.
+- **Related Concepts:** Tokenization, Input Tokens, LLM.
+- **Source:** Lecture 13: AI Agents.
+
+### Token Usage and Computational Costs
+- **Definition:** The measurement of tokens processed and generated by an AI model as an approximate indicator of resource consumption.
+- **Context/Example:** AI providers using token counts to determine usage costs, monitor demand and detect excessive looping.
+- **Related Concepts:** Input Tokens, Output Tokens, GPU, Agent Loop.
+- **Source:** Lecture 13: AI Agents.
+
+
 ## AI Security
 
 ### Prompts injection
@@ -1466,7 +1625,11 @@
 * **Context/Example:** Allows regional networks to route traffic between each other without sending it through distant third-party transit providers.
 * **Related Concepts:** Autonomous System (AS), Routing, Packet Switching.
 * **Source:** Lecture 06b: Computer Networks (Part 1), slide 6.
-
+### Dual-Use Technology
+- **Definition:** Technology that can be used for both beneficial and malicious purposes.
+- **Context/Example:** AI security agents being used for authorized security assessments or unauthorized cyberattacks.
+- **Related Concepts:** AI Security, AI Agents, Penetration Testing.
+- **Source:** Lecture 13: AI Agents.
 
 <a name=OSIModel></a>
 ### OSI Model (Open Systems Interconnection Model)
@@ -1481,3 +1644,16 @@
 * **Context/Example:** Unlike the 7-layer OSI model, the TCP/IP model does not represent Physical, Session, or Presentation as separate layers.
 * **Related Concepts:** OSI Model, IP, TCP, UDP.
 * **Source:** Lecture 06b: Computer Networks (Part 1), slide 7.
+
+
+### Backdoor
+- **Definition:** A hidden mechanism that allows normal security or authentication controls to be bypassed.
+- **Context/Example:** An untrusted software repository containing hidden code that grants unauthorized access to a computer.
+- **Related Concepts:** Malware, Supply Chain Attacks, Unauthorized Access.
+- **Source:** Lecture 13: AI Agents.
+
+### Natural Language User Interface (NLUI)
+- **Definition:** A user interface that allows people to interact with computer systems using ordinary human language instead of predefined commands.
+- **Context/Example:** Asking an AI assistant to summarize a document instead of manually navigating application menus.
+- **Related Concepts:** LLM, GUI, CLI, AI Agents.
+- **Source:** Lecture 13: AI Agents.

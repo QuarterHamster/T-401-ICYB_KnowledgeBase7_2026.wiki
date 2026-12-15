@@ -18,9 +18,9 @@ Small introduction blablabla
 | Sindri Freysson (QuarterHamster) | sindrif25 | Cryptography|
 | Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | Virtualization |
 | Tryggvi Þór Bogason (Tryggos)| tryggvi25 | Operating System|
-| Davíð Einar Ingólfsson | davidi23 | CLI (Command line interface) |
+| Davíð Einar Ingólfsson | davidi23 | L3 CLI and L13 AI agents |
 | Arnar Karlsson (arnar1234) | arnark25 | Introduction |
-| 6| |  |
+| Guðjón Bjarki Árnason (GudjonBjarki)| gudjona25 | Binary Exploitation  |
 | Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L7 Networks & L8 Web Security |
 | Einar Friðfinnur Alfreðsson | einara224 | L6 OSINT  |
 | Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
