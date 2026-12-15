@@ -13,3 +13,4 @@ After the final exam, we patched the missing material, finalized the Home page, 
 
 ### Individual Contributions
 - **Sigurður Jóhann Andrésson (Pinguleader):** Covered Lecture 14 (AI and Phishing): the lecture notes (N14), tools (C14), online resources (L14) and the "Phishing and AI" terms in the Terminology Glossary.
+- **Sindri Freysson (QuarterHamster):** Covered Lecture 5 (Cryptography): the lecture notes (N05), tools (C05), online resources (L05) and the "Cryptography" terms in the Terminology Glossary. Made the custom sidebar for navigation, wrote the Group Reflection (this page), restructured the wiki to N, C, L naming scheme and worked on the home page. 
