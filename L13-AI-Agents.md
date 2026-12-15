@@ -1,6 +1,11 @@
 |Path|Description|
 |----|-----------|
 |https://arxiv.org/pdf/2612.02442| A research paper demonstrating how less restrictive agent harnesses can improve the performance, speed and cost efficiency of advanced AI models.|
+|https://github.com/sunblaze-ucb/cybergym| CyberGym: a benchmark that tests AI agents on real-world software vulnerabilities (Lecture 13 slides, coding agents)|
+|https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens| OpenAI – Understanding and counting tokens: what a token is and how usage is measured (Lecture 13 slides)|
+|https://huggingface.co/datasets| Hugging Face Datasets: public datasets used to train and evaluate AI models (Lecture 13 slides)|
+|https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-Finance-v1| An example of agentic training data, used in the lecture to show what training data looks like (Lecture 13 slides)|
+|https://www.government.is/news/article/2023-03-14-Head-start-for-Icelandic/| Government of Iceland – Head start for Icelandic: the agreement with OpenAI on Icelandic language support (Lecture 13 slides)|
 
 ---
 
