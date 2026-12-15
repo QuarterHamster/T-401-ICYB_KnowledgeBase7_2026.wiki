@@ -44,9 +44,9 @@ In this lecture, we learned more about how AI (LLM's) works, how AI models are t
 - [Github](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/C13-AI-Agents#github)
 
 ## Further research:
-- [Hugging Face Datasets](https://huggingface.co/datasets?utm_source=chatgpt.com) – Sources and structure of AI training data (slide 17).
-- [Understanding and Counting Tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens?utm_source=chatgpt.com) – Tokenization and measurement of AI usage (slide 27).
-- FREEHAND: The Bitter Lesson Comes to Agent Harnesses – Research into the design and effectiveness of AI agent harnesses (slide 37).
+- [Hugging Face Datasets](https://huggingface.co/datasets?utm_source=chatgpt.com) – Sources and structure of AI training data.
+- [Understanding and Counting Tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens?utm_source=chatgpt.com) – Tokenization and measurement of AI usage.
+- FREEHAND: The Bitter Lesson Comes to Agent Harnesses – Research into the design and effectiveness of AI agent harnesses.
 - Quality, accuracy, reliability and maintenance of AI training data.
 - Human involvement in AI training and evaluation.
 - Different levels of AI agent autonomy and their associated security risks.
