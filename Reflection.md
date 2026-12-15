@@ -11,6 +11,20 @@ After the second week, we received a review of our wiki, and it was not stellar 
 ### Conclusion
 After the final exam, we patched the missing material, finalized the Home page, and wrote this reflection. Despite the difficulties caused by circumstances of our own making and forces outside our control, we have made major improvements to the Knowledge Base and grown as individuals. In the end, the group's biggest obstacle was our lack of experience with organization at this scale, as well as not fully understanding what a Knowledge Base even was. We treated it not as a repository to gather and share information, but as a chore of an assignment worth 10% of our grade. In the future, we will be much better equipped to collaborate and share information effectively. A better strategy would be to divide the 10 members into smaller subgroups, each collectively responsible for a specific task (such as templates, lectures, or the sidebar), and have them cross-examine and hold each other accountable. Randomizing the subgroup members would also ensure that everybody gets to know each other, building mutual understanding and trust.
 
+### Team members
+| Member (git username) | ID | Lecture |
+| --- | --- | --- |
+| Sindri Freysson (QuarterHamster) | sindrif25 | L05 Cryptography, Sidebar, Reflections |
+| Þórbergur Egill Yngvason (Tobbi222) | thorbergur25 | L02 Virtualization |
+| Tryggvi Þór Bogason (Tryggos) | tryggvi25 | L04 Operating System |
+| Davíð Einar Ingólfsson (DavidEinar1) | davidi23 | L03 CLI and L13 AI agents |
+| Arnar Karlsson (arnar1234) | arnark25 | L01 Introduction |
+| Guðjón Bjarki Árnason (GudjonBjarki) | gudjona25 | L10 Binary Exploitation |
+| Óli Viðar Sigurbjörnsson Woods (Olli2881) | olis25 | L07 Networks & L08 Web Security |
+| Einar Friðfinnur Alfreðsson | einara224 | L6 OSINT, L12 Threat Modeling  |
+| Sigurður Jóhann Andrésson (Pinguleader) | sigurdura18 | L14 Phishing |
+| Þórunn Eir Pétursdóttir (thorunneir) | thorunn25 | L11 Defense |
+
 ### Individual Contributions
 - **Sigurður Jóhann Andrésson (Pinguleader):** Covered Lecture 14 (AI and Phishing): the lecture notes (N14), tools (C14), online resources (L14) and the "Phishing and AI" terms in the Terminology Glossary.
 - **Sindri Freysson (QuarterHamster):** Covered Lecture 5 (Cryptography): the lecture notes (N05), tools (C05), online resources (L05) and the "Cryptography" terms in the Terminology Glossary. Made the custom sidebar for navigation, wrote the Group Reflection (this page), restructured the wiki to N, C, L naming scheme and worked on the home page. 
