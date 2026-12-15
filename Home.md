@@ -54,7 +54,7 @@ The following images were also taken as examples of the tool-notes structure to 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/a516163c-5418-4e08-aa81-808f2491af4c" />
 The group voted on them and the one with seperate flags mentioned was decided on.
 #### 3rd December:
-X, X, X, X, X, X, X, and Þórunn Eir met in room V103(?) to work on the Knowledge Base. 
+X, X, X, X, X, X, Davíð, and Þórunn Eir met in room V103(?) to work on the Knowledge Base. 
 #### 10th December:
 Sindri, Tryggvi, Ólli, Þórbergur and Arnar  met in room m110 to work on the Knowledge Base. 
 Sindri got irritated at the organization of the project and drastically changed the structure of the wiki and naming scheme. He first asked the people in the room if somebody would stop him, nobody did. He first changed the names of the pages to not use dates and instead use the lecture number, because GitHub and code editors use Lexicographical ordering. He then created files for all lectures.  
