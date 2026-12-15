@@ -36,8 +36,7 @@ Following the lecture, the day's task was the second day of Lab 11, where we wer
 - CTF (Capture the Flag)
 - Bug Bounties/Gig Economy of Security
 - Rules of Engagement in Security/legality
-- Zero Trust
-Risk
+- Zero Trust (never trust, always verify)
 - Risk formula
 - Risk likelihood formula
 - Risk mitigation/reduction
@@ -47,25 +46,16 @@ Risk
 
 
 ## Tools:
-- mosquito_sub
-- gobuster
-- nman
-- curl
-- telnet
-- ftp
-- smbclient
-- grep
-- ls
+Specific tools were not discussed in this lecture, rather concepts and contexts within which tools could be used. This then applies to all tools we know in bash and from this course, and they can be found directly in the Tools & Commands Compendium.
 
 ## Information channels in security - to stay informed:
-
-
-#### What is happening - advisories and news
-cert.is
-cisa.gov/news-events/cybersecurity-advisories
-thehackernews.com
-krebsonsecurity.com
-
+| Advisories and news | Tool specific watch | Leak monitors
+| --- | --- | --- |
+| cert.is | cve.org | haveibeenpwned.com |
+| cisa.gov/news-events/cybersecurity-advisories | nvd.nist.gov | some VPN services |
+| thehackernews.com | opencve.io | breach alerts via password manager |
+| krebsonsecurity.com | msrc.microsoft.com/update-guide |  |
+|  | ubuntu.com/security/notices |  |
 
 ## Further research:
 - A topic we were pointed to in further readings
