@@ -7,40 +7,40 @@ Following the lecture, the day's task was the second day of Lab 11, where we wer
 
 
 ## Terminology/Concepts:
-- Confidentiality
-- Integrity
-- Availability
-- Psychological Acceptability
-- Principle of least privilege
-- Fail-Safe Defaults
-- Economy of Mechanism
-- Complete Mediation
-- Open Design
-- Physical layer
-- Technical layer
-- Administrative layer
-- Preventive controls
-- Detective Controls
-- Corrective controls
-- Checklists in Defense
-- Key technical regulatory frameworks
-- Key technical framework standards
-- Key technically relevant compliance standards
-- IRP (Incident Response Plan)
-- Chain of Custody
-- RPO (Recovery Point Objective)
-- RTO (Recovery Time Objective)
-- The 3-2-1 Rule
-- CTF (Capture the Flag)
-- Bug Bounties/Gig Economy of Security
-- Rules of Engagement in Security/legality
-- Zero Trust (never trust, always verify)
-- Risk formula
-- Risk likelihood formula
-- Risk mitigation/reduction
-- Risk avoidance
-- Risk acceptance
-- Risk transfer
+- [Confidentiality](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#confidentiality)
+- [Integrity](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#integrity)
+- [Availability](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#availability)
+- [Psychological Acceptability](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#psychological-acceptability)
+- [Principle of least privilege](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#principle-of-least-privilege-polp)
+- [Fail-Safe Defaults](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#fail-safe-defaults)
+- [Economy of Mechanism](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#economy-of-mechanism)
+- [Complete Mediation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#complete-mediation)
+- [Open Design](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#open-design)
+- [Physical layer](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#physical-layer)
+- [Technical layer](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#technical-layer)
+- [Administrative layer](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#administrative-layer)
+- [Preventive controls](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#preventive-control)
+- [Detective Controls](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#detective-control)
+- [Corrective controls](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#corrective-control)
+- [Checklists in Defense](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#security-checklist)
+- [Key technical regulatory frameworks](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#eu-security-regulations-gdpr-nis2-cra-dora)
+- [Key technical framework standards](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#security-frameworks-and-standards)
+- [Key technically relevant compliance standards](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#compliance-standards)
+- [IRP (Incident Response Plan)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#incident-response-plan-irp)
+- [Chain of Custody](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#chain-of-custody)
+- [RPO (Recovery Point Objective)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#recovery-point-objective-rpo)
+- [RTO (Recovery Time Objective)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#recovery-time-objective-rto)
+- [The 3-2-1 Rule](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#3-2-1-backup-rule)
+- [CTF (Capture the Flag)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#capture-the-flag-ctf)
+- [Bug Bounties/Gig Economy of Security](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#bug-bounty)
+- [Rules of Engagement in Security/legality](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#rules-of-engagement)
+- [Zero Trust (never trust, always verify)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#zero-trust)
+- [Risk formula](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#risk-formula)
+- [Risk likelihood formula](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#risk-formula)
+- [Risk mitigation/reduction](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#risk-mitigation)
+- [Risk avoidance](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#risk-avoidance)
+- [Risk acceptance](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#risk-acceptance)
+- [Risk transfer](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#risk-transfer)
 
 
 ## Tools:
