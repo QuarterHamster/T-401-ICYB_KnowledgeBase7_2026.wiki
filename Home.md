@@ -27,8 +27,8 @@ All terms and their definitions we come across and would like to document. This 
 [[Terminology Glossary Template|Terminology-Glossary-Template]]  
 **Glossary**  
 [[Terminology Glossary|Terminology-Glossary]]  
-### Online Resources Library
-The online resources we come across and would like to document in addition to further research in our studies. 
+### Online Resources Library 
+The online resources we come across and would like to document in addition to further research in our studies.  
 [[Online Resources Library Template|Online-Resources-Library-Template]]  
 **Library**  
 [[L01-Introduction|L01-Introduction]]  
