@@ -1349,7 +1349,7 @@
 - **Related Concepts:** Agent Autonomy, Agent Loop, Automation.
 - **Source:** Lecture 13: AI Agents.
 
-### Level 5: Self-Improving Agent
+#### Level 5: Self-Improving Agent
 - **Definition:** An AI agent designed to improve its own capabilities or behavior over time.
 - **Context/Example:** An agent evaluating its previous performance and adjusting its working methods.
 - **Related Concepts:** Autonomous Agents, Feedback Learning.
