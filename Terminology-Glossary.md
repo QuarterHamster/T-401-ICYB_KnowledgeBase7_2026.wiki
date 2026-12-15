@@ -1273,18 +1273,6 @@
 - **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
 - **Source:** Lecture 13: AI Agents.
 
-### Reinforcement Learning (RL)
-- **Definition:** A machine learning technique where a system learns which actions to perform through rewards and penalties.
-- **Context/Example:** Training an AI to play a game by rewarding successful decisions.
-- **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
-- **Source:** Lecture 13: AI Agents.
-
-### Reinforcement Learning (RL)
-- **Definition:** A machine learning technique where a system learns which actions to perform through rewards and penalties.
-- **Context/Example:** Training an AI to play a game by rewarding successful decisions.
-- **Related Concepts:** Machine Learning, Feedback Learning, RLHF.
-- **Source:** Lecture 13: AI Agents.
-
 ## AI Training and Data
 
 ### Training Data
