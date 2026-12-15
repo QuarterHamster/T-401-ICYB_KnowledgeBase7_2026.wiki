@@ -5,49 +5,43 @@ In this lecture, we learned more about how AI (LLM's) works, how AI models are t
 
 
 ## Terminology/Concepts:
-- AI (Artificial Intelligence)
-- ML (Machine Learning)
-- DL (Deep Learning)
-- LLM (Large Language Model)
-- Reinforcement Learning
-- RLHF (Reinforcement Learning from Human Feedback)
-- Genetic Algorithms
-- HITL (Human in the Loop)
-- RAG (Retrieval-Augmented Generation)
-- Training Data
-- Data Annotation
-- Supervised Fine-Tuning (SFT)
-- A/B Testing
-- AI Agent
-- Agent Harness
-- Agent Autonomy
-- Coding Agents
-- Multi-Agent Systems
-- Agent Loop
-- Tokenization
-- Input and Output Tokens
-- Token Usage and Computational Costs
-- MCP (Model Context Protocol)
-- Real-Time Programming
-- Dual-Use Technology
-- Backdoors
-- Natural Language User Interface (NLUI)
-
+- [AI (Artificial Intelligence)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#ai-artifical-intelligence)
+- [ML (Machine Learning)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#machine-learning-ml)
+- [DL (Deep Learning)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#deep-learning-dl)
+- [LLM (Large Language Model)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#large-language-model-llm)
+- [Reinforcement Learning](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#reinforcement-learning-rl)
+- [RLHF (Reinforcement Learning from Human Feedback)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#reinforcement-learning-from-human-feedback-rlhf)
+- [HITL (Human in the Loop)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#human-in-the-loop-hitl)
+- [Training Data](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#training-data)
+- [Data Annotation](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#data-annotation)
+- [A/B Testing](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#ab-testing)
+- [AI Agent](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#ai-agent)
+- [Agent Harness](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#agent-harness)
+- [Agent Autonomy](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#agent-autonomy)
+- [Coding Agents](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#coding-agents)
+- [Multi-Agent Systems](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#multi-agent-systems)
+- [Agent Loop](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#agent-loop)
+- [Tokenization](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#tokenization)
+- [Input and Output Tokens](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#input-tokens)
+- [Token Usage and Computational Costs](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#token-usage-and-computational-costs)
+- [Dual-Use Technology](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#dual-use-technology)
+- [Backdoors](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#backdoor)
+- [Natural Language User Interface (NLUI)](https://github.com/QuarterHamster/T-401-ICYB_KnowledgeBase7_2026/wiki/Terminology-Glossary#natural-language-user-interface-nlui)
 
 
 ## Tools:
-- ChatGPT
-- Claude
-- Deepseek
-- Hugging face
-- OpenClaw
-- SWE-agent
-- Aider
-- CyberGym
-- ARTEX
-- YARA
-- Ansible
-- Github
+- [ChatGPT]()
+- [Claude]()
+- [Deepseek]()
+- [Hugging face]()
+- [OpenClaw]()
+- [SWE-agent]
+- [Aider]
+- [CyberGym]
+- [ARTEX]
+- [YARA]
+- [Ansible]
+- [Github]
 
 ## Further research:
 - [Hugging Face Datasets](https://huggingface.co/datasets?utm_source=chatgpt.com) – Sources and structure of AI training data (slide 17).
